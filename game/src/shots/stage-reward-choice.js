@@ -15,7 +15,7 @@ export function stageRewardChoice() {
   ];
   run.reward = {
     gold: 24,
-    cards: ["wane-3", "moon-3", "ember-9"],
+    cards: ["wane-3", "tempo-12", "ember-9-moonlit"],
     charm: null, tonic: null,
   };
   run.screen = "reward";

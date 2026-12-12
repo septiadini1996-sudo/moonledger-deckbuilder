@@ -14,6 +14,6 @@ export function heroStandView(run) {
       <div class="hp-bar"><div class="hp-fill" style="width:${pct}%;background:linear-gradient(90deg,#2e7d6b,#4da88a)"></div>
         <div class="hp-text">${run.hp}/${run.maxHp}</div></div>
       <div class="ward-line">${mark("shield", 17)} WARD ${combat.ward}${combat.strength ? ` · ${mark("swords", 16)} +${combat.strength}` : ""}</div>
-      <div class="incoming-line">${incoming > 0 ? `${incoming} COMING` : "THE MOON IS QUIET"}</div>
+      <div>${incoming > 0 ? `<span class="intent-chip">${mark("swords", 15)} ${incoming} INCOMING</span>` : "THE MOON IS QUIET"}</div>
     </div>`;
 }

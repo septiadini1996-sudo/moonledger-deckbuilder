@@ -13,6 +13,7 @@ export function playCard(run, handIndex, targetIndex = 0) {
   if (!cardId) return false;
   const card = cardById(cardId);
   if (!canPlay(run, card)) return false;
+  combat.floaters = [];
   combat.energy -= card.cost;
   combat.hand.splice(handIndex, 1);
   combat.playing = { cardId, targetIndex };

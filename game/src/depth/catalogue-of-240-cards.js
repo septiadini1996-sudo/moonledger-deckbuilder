@@ -16,5 +16,5 @@ export function cardById(id) {
   return card;
 }
 export function rewardPool(floor) {
-  return ALL_CARDS.filter((c) => !c.upgraded || floor > 1);
+  return ALL_CARDS.filter((c) => floor > 1 || (!c.upgraded && !c.deep));
 }

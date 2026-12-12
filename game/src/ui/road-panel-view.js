@@ -8,5 +8,5 @@ export function roadPanel(run) {
     <div class="road-icons-line">${icons || "·"}</div>
     <div>${floorMap.boss.name}${beaten ? '<span class="beaten-tag">BEATEN</span>' : ""}</div></div>`;
   }).join("");
-  return `<div class="ledger-panel paper"><h3>THE ROAD</h3>${floors}</div>`;
+  return `<div class="ledger-panel paper"><h3>THE ROAD · 48 ROOMS</h3>${floors}</div>`;
 }

@@ -5,7 +5,7 @@ import { stageCoverCombat } from "../shots/stage-cover-combat.js";
 import { projectTurn, planBannerText } from "./plan-banner.js";
 export function runSelftest() {
   const checks = [], check = (name, ok) => checks.push({ name, ok: Boolean(ok) });
-  const want = { cards: 240, charms: 96, enemies: 72, bosses: 9, events: 48, tonics: 24, eclipses: 20, keepers: 3, rooms: 48 };
+  const want = { cards: 240, forms: 480, charms: 96, enemies: 72, bosses: 9, events: 48, tonics: 24, eclipses: 20, keepers: 3, rooms: 48 };
   for (const [k, n] of Object.entries(want)) check(`${n} ${k}`, CATALOGUE[k] === n);
   const run = newRun({ seed: "SELFTEST" });
   check("48 room columns", run.map.reduce((a, f) => a + f.columns.length, 0) === 48);
@@ -14,8 +14,7 @@ export function runSelftest() {
   check("same seed, same result", a.won === b.won && a.hp === b.hp && a.stats.damageDealt === b.stats.damageDealt && a.deck.length === b.deck.length);
   check("bot can win", a.won && a.room === 48);
   const rs = ["WARD", "PHASE", "WANE", "NIGHT", "K4T9"].map((s) => botRun(s));
-  check("bot can lose", rs.some((r) => !r.won));
-  check("no NaN gold", rs.every((r) => Number.isFinite(r.gold)));
+  check("bot can lose, gold finite", rs.some((r) => !r.won) && rs.every((r) => Number.isFinite(r.gold)));
   const cover = stageCoverCombat();
   check("cover take is 6", projectTurn(cover).take === 6);
   check("cover foils theft", planBannerText(cover).includes("theft foiled"));

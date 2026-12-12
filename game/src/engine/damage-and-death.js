@@ -5,10 +5,10 @@ export function damageEnemy(run, enemy, amount, source = "hit") {
     const absorbed = Math.min(enemy.ward, left);
     enemy.ward -= absorbed; left -= absorbed;
   }
-  enemy.hp -= left;
+  enemy.prevHp = enemy.hp; enemy.hp -= left;
   run.stats.damageDealt += left;
   if (source === "wane") run.stats.waneDamage += left;
-  run.combat.floaters.push({ target: enemy.id + enemy.patternIdx, text: `-${amount}`, kind: source });
+  run.combat.floaters.push({ target: run.combat.enemies.indexOf(enemy), text: `-${amount}`, kind: source });
   if (enemy.hp <= 0 && !enemy.dead) {
     enemy.dead = true; enemy.hp = 0; run.stats.felled += 1;
     if (enemy.intent.kind === "steal" && !enemy.intent.resolved) run.stats.theftsFoiled += 1;

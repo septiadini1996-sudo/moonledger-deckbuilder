@@ -11,7 +11,7 @@ export function wonScreen(run) {
     <div class="won-heading">
       <div class="big-title">RUN WON</div>
       <div class="won-sub">THE MOON IS BALANCED</div>
-      <div class="won-meta">${run.keeper.name} · ECLIPSE ${run.eclipse} · SEED ${run.seedCode} · ${mark("coin", 17)} ${run.gold} GOLD LEFT</div>
+      <div class="won-meta">${run.keeper.name} · RUN ${run.runNumber} · SEED ${run.seedCode} · ECLIPSE ${run.eclipse} · ${mark("coin", 17)} ${run.gold} GOLD LEFT</div>
     </div>
     <div class="ledger-row">${roadPanel(run)}${numbersPanel(run)}${bossesPanel(run)}</div>
     <button type="button" class="new-run-button" data-action="menu">NEW RUN</button>
