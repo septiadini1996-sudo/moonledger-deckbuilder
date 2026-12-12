@@ -9,7 +9,7 @@ title="${tonic.name}: ${tonic.text}" aria-label="Use ${tonic.name}: ${tonic.text
 return `<div class=combat-top-left>
 <div class=game-name>MOONLEDGER</div>
 <div class=room-line>ROOM ${run.room} of 48 · FLOOR ${run.floor} of 3</div>
-<div class=room-line style="font-size:11.5px;opacity:.85">${FLOORS[run.floor-1].name} · 240 CARDS (480 FORMS)</div>
+<div class=room-line style="font-size:11.5px;opacity:.85">${FLOORS[run.floor-1].name} · 240 CARDS (960 FORMS)</div>
 <div class=tonic-row>${tonics}</div>
 <div class=gold-line>${mark("coin",18)} ${run.gold} GOLD</div>
 </div>`}

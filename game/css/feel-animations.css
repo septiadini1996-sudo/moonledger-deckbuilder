@@ -5,12 +5,11 @@
 .floater{animation:land .95s ease both;color:#7a2d10;font-size:44px;pointer-events:none;position:absolute;text-shadow:0 2px 0 #fff6dd,0 0 10px #fff6dd;z-index:35;
 &.heal{color:#1d5a2e}&.ward{font-size:28px;color:#14532d}&.wane{color:#3d2456}&.eclipse{font-size:38px;color:#2a1450}}
 .floater-text{z-index:2;position:relative}
-.burst-wrap{animation:burst-pop .5s ease both;filter:drop-shadow(0 4px 10px #0009);left:50%;position:absolute;top:50%;transform:translate(-50%,-50%);z-index:1}
+.burst-wrap{animation:burst-pop .5s ease both;left:50%;position:absolute;top:50%;transform:translate(-50%,-50%);z-index:1}
 .burst-badge{display:block}
-.choice-burst,.boss-burst{filter:drop-shadow(0 6px 16px #000a);left:50%;pointer-events:none;position:absolute;transform:translate(-50%,-50%);z-index:0}
-.choice-burst{top:46%}.boss-burst{top:34%}
-.boss-cell,.won-heading .big-title,.hand-row{position:relative}
-.choice-cell button,.choice-cell .plan-label,.boss-cell .boss-name,.boss-cell .beaten-tag{z-index:1;position:relative}
+.choice-burst{left:50%;pointer-events:none;position:absolute;top:46%;transform:translate(-50%,-50%);z-index:0}
+.won-heading .big-title,.hand-row{position:relative}
+.choice-cell button,.choice-cell .plan-label{z-index:1;position:relative}
 .won-heading .big-title::before,.won-heading .big-title::after{color:var(--gold-soft);content:"✦";font-size:30px;position:absolute;text-shadow:0 0 14px var(--gold),0 0 30px #d96b3f;top:2px}
 .won-heading .big-title::before{left:-52px}.won-heading .big-title::after{right:-52px}
 @media (prefers-reduced-motion:reduce){.burst-wrap,.dealt,.floater{animation:none}}

@@ -9,7 +9,7 @@
 .card-text{font-size:20px;min-height:48px}
 .cost{font-size:29px;height:50px;left:-14px;top:-14px;width:50px}}}
 .plan-label{color:var(--gold-soft);font-size:16px;margin-top:12px}
-.skip-button,.plain-button{background:#03141cd9;border:2.5px solid var(--gold);border-radius:9px;color:var(--gold-soft);display:inline-block;font-size:17px;margin-top:16px;padding:9px 26px}
+.skip-button,.plain-button{background:#03141cd9;border:3px solid var(--gold);border-radius:11px;color:var(--gold-soft);display:inline-block;font-size:19px;margin-top:14px;padding:11px 30px}
 .deck-panel{left:18px;padding:12px 14px;position:absolute;top:168px;width:168px;z-index:12;
 h3{font-size:17px}.deck-count{font-size:30px}.mix-line{font-size:14.5px;line-height:1.45}}
 .price-tag{color:var(--gold-soft);font-size:19px;margin-top:10px}

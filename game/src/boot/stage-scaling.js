@@ -1,10 +1,8 @@
 export function fitStage(stage) {
-  const theatre = stage.querySelector(".theatre");
-  if (!theatre) return;
-  const scale = Math.min(window.innerWidth / 1024, window.innerHeight / 640);
-  theatre.style.transform = `translate(-50%, -50%) scale(${scale})`;
+  const box = stage.querySelector(".theatre");
+  if (!box) return;
+  const scale = Math.min(innerWidth / 1024, innerHeight / 640);
+  box.style.transform = `translate(-50%,-50%) scale(${scale})`;
 }
-
-export function watchStageSize(stage) {
-  window.addEventListener("resize", () => fitStage(stage));
-}
+export const watchStageSize = (stage) =>
+  addEventListener("resize", () => fitStage(stage));

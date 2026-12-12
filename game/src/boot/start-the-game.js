@@ -6,16 +6,12 @@ import { stageShot } from "../shots/stage-a-shot.js";
 
 const stage = document.getElementById("stage");
 const params = new URLSearchParams(location.search);
-const shot = params.get("shot");
-
-if (shot) {
-  stageShot(shot, params.get("seed") || "MOON");
+if (params.get("shot")) {
+  stageShot(params.get("shot"), params.get("seed") || "MOON");
 } else {
   stage.addEventListener("click", (event) => {
-    const target = event.target.closest("[data-action]");
-    if (!target) return;
-    handleAction(target.dataset.action, target.dataset, stage);
-    fitStage(stage);
+    const hit = event.target.closest("[data-action]");
+    if (hit) { handleAction(hit.dataset.action, hit.dataset, stage); fitStage(stage); }
   });
   bindKeyboard(stage);
   renderApp(stage);

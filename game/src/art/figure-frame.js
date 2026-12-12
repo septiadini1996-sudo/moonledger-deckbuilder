@@ -2,8 +2,7 @@ let washCount=0
 export function figureSvg(inner,{boss=false,label=""}={}){
 const id=`s${++washCount}`
 const crown=boss?'<path d="M54 24L66 6L80 22L94 6L106 24L102 36L58 36Z" fill=#e8b64c stroke=#6e4c12 stroke-width=3/>':""
-const halo=boss?'<circle cx=80 cy=80 r=68 fill=none stroke=#e8b64c stroke-width=3 stroke-dasharray="7 9" opacity=.7/>':""
-return `<svg viewBox="0 0 160 170" width=100% stroke-width=4 stroke-linecap=round role=img aria-label="${label}"><defs><radialGradient id=${id} cx=72% cy=12% r=95%><stop offset=0% stop-color=#ffe9b8 stop-opacity=.4/><stop offset=100% stop-color=#02121c stop-opacity=.3/></radialGradient></defs>${halo}<ellipse cx=80 cy=164 rx=58 ry=7 fill=#0009/>${inner}<ellipse cx=80 cy=86 rx=92 ry=102 fill=url(#${id})/><path d="M124 36Q144 84 126 130" stroke=#f7d98a stroke-width=3.5 fill=none opacity=.38/>${crown}</svg>`}
+return `<svg viewBox="0 0 160 170" width=100% stroke-width=4 stroke-linecap=round role=img aria-label="${label}"><defs><radialGradient id=${id} cx=72% cy=12% r=95%><stop offset=0% stop-color=#ffe9b8 stop-opacity=.4/><stop offset=100% stop-color=#02121c stop-opacity=.3/></radialGradient></defs><ellipse cx=80 cy=164 rx=58 ry=7 fill=#0009/>${inner}<ellipse cx=80 cy=86 rx=92 ry=102 fill=url(#${id})/>${crown}</svg>`}
 function oneEye(cx,y,r,iris){
 const l=cx-r*1.5,rr=cx+r*1.5
 return `<path d="M${l} ${y}Q${cx} ${y-r*1.15} ${rr} ${y}Q${cx} ${y+r*.8} ${l} ${y}Z" fill=#f6ead2/>`+

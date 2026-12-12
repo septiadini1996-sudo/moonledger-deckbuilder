@@ -25,6 +25,6 @@ return[`<div class=combat-bottom><div class=energy-orb>`,
 `<div class="pile-stack draw">DRAW<b>${fight.drawPile.length}</b></div>`,
 `<div class=hand-row>${hand}</div>`,
 `<div><div class="pile-stack discard">DISCARD<b>${fight.discard.length}</b></div>`,
-`<button type=button class=end-turn data-action=end-turn>END TURN`+
+`<button type=button class=end-turn data-action=end-turn><kbd>E</kbd> END TURN`+
 `<small>you take ${take}</small></button>`,
 "</div></div>"].join("\n")}

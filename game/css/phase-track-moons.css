@@ -5,7 +5,7 @@
 .moon-disc{background:radial-gradient(circle at 36% 32%,#fff6dd,#e9d9ae 70%,#c9ae72);border:2.5px solid #3a2413;border-radius:50%;box-shadow:0 5px 12px #000a;height:48px;margin:0 auto;overflow:hidden;position:relative;width:48px}
 .moon-shadow{background:#06222bd9;border-radius:50%;bottom:0;position:absolute;top:0}
 .phase-num{color:#fff6dd;display:grid;font-size:23px;inset:0;place-items:center;position:absolute;text-shadow:0 1px 3px #000,0 0 6px #000;z-index:2}
-&.eclipse .moon-disc{background:radial-gradient(circle,#070b10 52%,#241505 68%,#e8b64c 76%,#d96b3f 84%,transparent 88%);border-color:#e8b64c;box-shadow:0 0 24px #e8b64ccc,0 0 46px #d96b3f99;overflow:visible}
+&.eclipse .moon-disc{background:radial-gradient(circle,#070b10 52%,#e8b64c 76%,transparent 88%);border-color:#e8b64c;box-shadow:0 0 24px #e8b64ccc;overflow:visible}
 &.eclipse .phase-num{color:var(--gold-soft)}
 &.eclipse .next-tag{color:var(--gold-soft);letter-spacing:.14em}
 .next-tag{color:var(--gold-soft);font-size:12px;height:15px;text-shadow:0 1px 3px #000}

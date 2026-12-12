@@ -14,7 +14,7 @@ export function wonScreen(run) {
       <div class="won-meta">${meta}</div>
     </div>
     <div class="ledger-row">${roadPanel(run)}${numbersPanel(run)}${bossesPanel(run)}</div>
-    <button type="button" class="new-run-button" data-action="menu">NEW RUN</button>
+    <button type="button" class="new-run-button" data-action="menu"><kbd>N</kbd> NEW RUN</button>
     ${catalogueFooterView()}
   </div>`;
 }

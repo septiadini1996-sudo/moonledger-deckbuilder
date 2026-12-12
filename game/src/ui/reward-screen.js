@@ -18,7 +18,7 @@ return`<div class=choice-cell>${halo}`+
 `<button type=button data-action=reward-card data-index=${index} `+
 `style="background:none;border:none;cursor:pointer;padding:0;position:relative">`+
 cardView(card,{large:true})+"</button>"+
-`<div class=plan-label>${planLabel(bk,card)}</div></div>`}).join("")
+`<div class=plan-label><kbd>${index+1}</kbd> ${planLabel(bk,card)}</div></div>`}).join("")
 const charm=offer.charm?CHARM_BY_ID.get(offer.charm):null
 const tonic=offer.tonic?TONIC_BY_ID.get(offer.tonic):null
 const extras=[offer.gold?`+${offer.gold} GOLD`:"",
@@ -31,5 +31,5 @@ return[`<div class=theatre>${nightBackdrop(bk.room)}`,
 `SEED ${bk.seedCode} · ECLIPSE ${bk.eclipse}${extras?` · ${extras}`:""}</div></div>`,
 `${deckPanelView(bk)}<div class=choice-row>${cells}</div>`,
 `<div style="position:absolute;left:0;right:0;bottom:44px;text-align:center;z-index:12">`,
-`<button type=button class=skip-button data-action=reward-skip>SKIP · +15 GOLD</button></div>`,
+`<button type=button class=skip-button data-action=reward-skip><kbd>S</kbd> SKIP · +15 GOLD</button></div>`,
 catalogueFooterView()+"</div>"].join("\n")}

@@ -7,8 +7,8 @@
 .floor-note{font-size:13.5px;line-height:1.3}
 .floor-boss{filter:drop-shadow(0 4px 5px #000a);float:right;margin:-4px -4px 0 6px;width:52px}}
 .map-sheet{bottom:42px;left:214px;padding:14px 20px;position:absolute;right:14px;top:132px;z-index:11;
-background-image:radial-gradient(ellipse 120% 90% at 50% 42%,transparent 62%,#5a341466),linear-gradient(#f9efdb,#ecd8ab);
-box-shadow:0 14px 28px #0008,inset 0 0 42px #8a5a2459;
+background:linear-gradient(#f9efdb,#ecd8ab);
+box-shadow:0 14px 28px #0008;
 .sheet-title{font-size:18px}}
 .map-svg{height:calc(100% - 58px);width:100%;circle{stroke-linejoin:round}line{stroke-linecap:round}}
 .map-legend{display:flex;font-size:14px;gap:18px;justify-content:center}
