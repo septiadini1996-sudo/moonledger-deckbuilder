@@ -1,4 +1,3 @@
-// Phase moons.
 export function phaseMoonSvg(phase, size = 40) {
   const shadowX = [26, 19, 12, 5, -2, -30][phase - 1];
   const id = `phaseclip-${phase}-${size}`;

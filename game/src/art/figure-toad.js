@@ -1,4 +1,3 @@
-// Toad figure.
 import { eyes } from "./figure-frame.js";
 
 export function toadFigure(hue = "#4d7a3a") {

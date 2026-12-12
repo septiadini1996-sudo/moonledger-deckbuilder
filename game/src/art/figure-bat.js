@@ -1,4 +1,3 @@
-// Bat figure.
 import { eyes } from "./figure-frame.js";
 
 export function batFigure(hue = "#4a3a6e") {

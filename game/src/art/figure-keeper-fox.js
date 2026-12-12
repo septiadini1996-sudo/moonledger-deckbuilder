@@ -1,4 +1,3 @@
-// Ledger Fox figure.
 import { foxFigure } from "./figure-fox.js";
 
 export function keeperFoxFigure() {

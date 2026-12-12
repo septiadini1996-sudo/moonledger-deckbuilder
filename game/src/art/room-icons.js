@@ -1,4 +1,3 @@
-// Room icons.
 export const ROOM_ICONS = {
   fight: "⚔️", elite: "👑", boss: "🌑", shop: "🪙",
   event: "❓", hearth: "🔥", chest: "🎁",

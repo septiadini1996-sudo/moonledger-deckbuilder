@@ -1,4 +1,3 @@
-/* Stage. */
 .theatre{position:absolute;left:50%;top:50%;width:1024px;height:640px;transform-origin:center;background:radial-gradient(ellipse 720px 400px at 50% -70px,#1a5a6c,transparent 65%),linear-gradient(180deg,#0a303c,#07242f 52%,#041a23);overflow:hidden}
 .backdrop{position:absolute;inset:0;width:100%;height:100%}
 .floorboards{position:absolute;left:0;right:0;bottom:0;height:210px;background:linear-gradient(180deg,transparent,#0a050257);pointer-events:none}

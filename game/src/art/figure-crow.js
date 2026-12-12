@@ -1,4 +1,3 @@
-// Crow figure.
 import { eyes } from "./figure-frame.js";
 
 export function crowFigure(hue = "#2e3440") {

@@ -1,29 +1,22 @@
-// Fox figure.
 import { eyes } from "./figure-frame.js";
 export function foxFigure(hue = "#c96a2e") {
-  const s = `stroke="#3a2413" stroke-width="4"`;
-  return `<path d="M102 120 Q154 130 144 78 Q140 50 116 62 Q134 96 102 104 Z" fill="${hue}" ${s}/>
-<path d="M130 72 Q150 88 142 116 Q128 102 125 84 Z" fill="#f6ead2"/>
-<path d="M112 104 Q132 108 138 92 Q126 112 106 114 Z" fill="#a8541f"/>
-<ellipse cx="76" cy="120" rx="43" ry="37" fill="${hue}" ${s}/>
-<path d="M40 104 Q44 142 66 154 Q50 130 52 106 Z" fill="#a8541f"/>
-<ellipse cx="76" cy="130" rx="25" ry="25" fill="#f6ead2"/>
-<path d="M58 116 Q76 126 94 116" stroke="#d9c49a" stroke-width="4" fill="none"/>
-<path d="M40 52 L28 10 L64 32 Z M112 52 L124 10 L88 32 Z" fill="${hue}" ${s}/>
-<path d="M42 42 L36 22 L55 34 Z M110 42 L116 22 L97 34 Z" fill="#3a2413"/>
-<circle cx="76" cy="64" r="39" fill="${hue}" ${s}/>
-<path d="M40 50 Q44 88 60 98 Q46 80 47 52 Z" fill="#a8541f"/>
-<path d="M106 36 Q120 60 110 90 Q114 58 98 40 Z" fill="#e08a4a"/>
-<path d="M46 76 Q76 120 106 76 Q98 106 76 108 Q54 106 46 76 Z" fill="#f6ead2"/>
-<circle cx="52" cy="74" r="6" fill="#e08a4a" opacity=".6"/><circle cx="100" cy="74" r="6" fill="#e08a4a" opacity=".6"/>
-${eyes(62,90,60)}
-<path d="M54 50 Q62 46 70 50 M82 50 Q90 46 98 50" stroke="#3a2413" stroke-width="3" fill="none"/>
-<ellipse cx="76" cy="88" rx="8" ry="6" fill="#1c1109"/>
-<path d="M76 94 Q76 103 65 105 M76 94 Q76 103 87 105" stroke="#1c1109" stroke-width="3" fill="none"/>
-<path d="M46 104 L104 138" stroke="#5d3320" stroke-width="7"/>
-<rect x="98" y="126" width="34" height="28" rx="6" fill="#6e3a1d" stroke="#2e1c0e" stroke-width="3" transform="rotate(-6 115 140)"/>
-<path d="M100 134 L130 130" stroke="#e8b64c" stroke-width="3"/>
-<circle cx="115" cy="144" r="8" fill="#e8b64c" stroke="#6e4c12" stroke-width="2"/>
-<text x="115" y="149" text-anchor="middle" font-size="11" font-weight="bold" fill="#6e4c12">◐</text>
-<path d="M46 150 L40 166 L56 166 L54 150 Z M98 150 L96 166 L112 166 L106 150 Z" fill="#a8541f" stroke="#3a2413" stroke-width="3"/>`;
+  const s = `stroke="#33200e" stroke-width="4"`;
+  return `<path d="M100 112 Q156 124 148 64 Q146 34 118 50 Q138 88 102 96Z" fill="${hue}" ${s}/>
+<path d="M132 58 Q152 78 146 112 Q132 94 128 72Z" fill="#f2e4c2"/>
+<path d="M50 90 Q76 78 102 90 L110 150 L42 150Z" fill="${hue}" ${s}/>
+<path d="M50 90 L44 148 L62 148 L58 96Z" fill="#9c4c1a"/><path d="M96 90 L110 148 L94 148 L92 98Z" fill="#dd8440"/>
+<ellipse cx="76" cy="126" rx="22" ry="27" fill="#f2e4c2"/>
+<path d="M44 46 L32 4 L66 28Z M108 46 L120 4 L86 28Z" fill="${hue}" ${s}/>
+<path d="M46 36 L40 14 L58 28Z M106 36 L112 14 L94 28Z" fill="#33200e"/>
+<path d="M46 50 Q46 24 76 22 Q106 24 106 50 L112 72 L98 66 Q94 90 76 96 Q58 90 54 66 L40 72Z" fill="${hue}" ${s}/>
+<path d="M48 42 Q50 68 60 78 Q50 60 52 40Z" fill="#9c4c1a"/><path d="M98 30 Q108 50 100 72 Q104 48 92 34Z" fill="#e89a58"/>
+<path d="M54 62 Q76 52 98 62 Q92 88 76 94 Q60 88 54 62Z" fill="#f2e4c2"/>
+${eyes(64, 88, 50, 3.6, "#8a5a1c")}
+<path d="M54 42 Q63 38 72 42 M80 42 Q89 38 98 42" stroke="#33200e" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<ellipse cx="76" cy="84" rx="7.5" ry="5.5" fill="#180f06"/>
+<path d="M76 90 Q76 97 67 98 M76 90 Q76 97 85 98" stroke="#180f06" stroke-width="2.8" fill="none"/>
+<path d="M48 100 L106 136" stroke="#4e2a16" stroke-width="7"/>
+<rect x="100" y="124" width="33" height="27" rx="6" fill="#6e3a1d" stroke="#2e1c0e" stroke-width="3" transform="rotate(-6 116 138)"/>
+<circle cx="116" cy="138" r="7.5" fill="#e8b64c" stroke="#6e4c12" stroke-width="2"/>
+<path d="M50 148 L46 168 L62 168 L60 148Z M92 148 L90 168 L106 168 L102 148Z" fill="#33200e" stroke="#1c1109" stroke-width="3"/>`;
 }
