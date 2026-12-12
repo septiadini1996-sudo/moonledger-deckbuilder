@@ -1,10 +1,11 @@
 .map-heading{left:0;position:absolute;right:0;text-align:center;top:14px;z-index:12;.big-title{font-size:40px}}
-.floor-panels{left:14px;position:absolute;top:132px;width:188px;z-index:12}
-.floor-panel{margin-bottom:12px;padding:10px 13px;&.here{outline:3px solid var(--gold)}
-.floor-name{color:var(--gold-soft);font-size:19px}
-.floor-sub{color:var(--sky);float:right;font-size:12px}
-.floor-dots{font-size:13px;letter-spacing:2px;margin:5px 0}
-.floor-note{font-size:13.5px;line-height:1.3}
+.floor-panels{position:absolute;top:126px;left:14px;width:188px;z-index:12}
+.floor-panel{margin-bottom:9px;padding:8px 12px;
+&.here{outline:3px solid var(--gold)}
+.floor-name{font-size:17.5px;color:var(--gold-soft)}
+.floor-sub{float:right;font-size:12px;color:var(--sky)}
+.floor-dots{margin:3px 0;font-size:13px;letter-spacing:2px}
+.floor-note{font-size:12.5px;line-height:1.28}
 .floor-boss{filter:drop-shadow(0 4px 5px #000a);float:right;margin:-4px -4px 0 6px;width:52px}}
 .map-sheet{bottom:42px;left:214px;padding:14px 20px;position:absolute;right:14px;top:132px;z-index:11;
 background:linear-gradient(#f9efdb,#ecd8ab);

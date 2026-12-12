@@ -1,15 +1,22 @@
-.phase-track{height:72px;left:244px;position:absolute;right:244px;top:40px;z-index:16}
+.phase-track{position:absolute;top:34px;left:244px;right:244px;
+height:72px;z-index:16}
 .phase-rail{background:linear-gradient(90deg,var(--teal-bright),var(--gold),var(--ember));border-radius:3px;box-shadow:0 2px 6px #0009;height:6px;left:0;position:absolute;right:0;top:36px}
 .phase-moon{margin-left:-32px;position:absolute;text-align:center;top:0;width:64px;
 &.past{opacity:.5}&.next .moon-disc{box-shadow:0 0 22px #e8b64caa;outline:3px solid var(--gold);outline-offset:2px}
-.moon-disc{background:radial-gradient(circle at 36% 32%,#fff6dd,#e9d9ae 70%,#c9ae72);border:2.5px solid #3a2413;border-radius:50%;box-shadow:0 5px 12px #000a;height:48px;margin:0 auto;overflow:hidden;position:relative;width:48px}
+.moon-disc{width:43px;height:43px;margin:0 auto;position:relative;
+overflow:hidden;border:2.5px solid #3a2413;border-radius:50%;
+box-shadow:0 5px 12px #000a;
+background:radial-gradient(circle at 36% 32%,#fff6dd,#e9d9ae 70%,#c9ae72)}
 .moon-shadow{background:#06222bd9;border-radius:50%;bottom:0;position:absolute;top:0}
 .phase-num{color:#fff6dd;display:grid;font-size:23px;inset:0;place-items:center;position:absolute;text-shadow:0 1px 3px #000,0 0 6px #000;z-index:2}
 &.eclipse .moon-disc{background:radial-gradient(circle,#070b10 52%,#e8b64c 76%,transparent 88%);border-color:#e8b64c;box-shadow:0 0 24px #e8b64ccc;overflow:visible}
 &.eclipse .phase-num{color:var(--gold-soft)}
 &.eclipse .next-tag{color:var(--gold-soft);letter-spacing:.14em}
-.next-tag{color:var(--gold-soft);font-size:12px;height:15px;text-shadow:0 1px 3px #000}
-.strike-tag{background:#9c2f22;border:1.5px solid #fff6;border-radius:5px;color:#fff;display:inline-block;font-size:12.5px;margin-top:5px;padding:1px 8px;white-space:nowrap;
+.next-tag{height:14px;font-size:12px;color:var(--gold-soft);
+text-shadow:0 1px 3px #000}
+.strike-tag{display:inline-block;white-space:nowrap;margin-top:3px;
+padding:1px 6px;font-size:11.5px;color:#fff;background:#9c2f22;
+border:1.5px solid #fff6;border-radius:5px;
 &.steal{background:#623d78}&.ward{background:#1d5a4c}}}
 .road-ahead{padding:9px 12px;position:absolute;right:14px;top:10px;width:234px;z-index:20;
 .road-title{font-size:15px}
