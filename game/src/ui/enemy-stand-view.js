@@ -26,4 +26,4 @@ aria-label="${esc(enemy.name)}, ${enemy.hp} of ${enemy.maxHp} HP, ${esc(intentLa
 <span class="intent-chip ${intentClass(enemy)}">${chip}</span>
 <div class=figure style="transform:scale(${size});transform-origin:50% 100%">${figureFor(enemy.art,enemy.hue,{boss:enemy.isBoss,label:enemy.name})}</div>
 <div class=name-plate>${esc(enemy.name)}<span class=role-tag>${esc(enemy.role)}</span></div>
-<div class=hp-bar><div class=hp-ghost style=width:${ghostPct}%></div><div class=hp-fill style=width:${pct}%></div><div class=hp-text>${hp}/${enemy.maxHp}${ward}</div></div>${wane}</button>`}
+${wane}<div class=hp-bar><div class=hp-ghost style=width:${ghostPct}%></div><div class=hp-fill style=width:${pct}%></div><div class=hp-text>${hp}/${enemy.maxHp}${ward}</div></div></button>`}
