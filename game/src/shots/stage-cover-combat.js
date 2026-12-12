@@ -1,14 +1,15 @@
 import{newRun}from"../engine/run-state.js"
 import{ENEMY_BY_ID}from"../depth/catalogue-of-72-enemies.js"
 export function stageCoverCombat(){
-const bk=newRun({seed:"MOONLEDGER-COVER"})
-Object.assign(bk,{floor:2,col:9,row:1,room:26,hp:72,maxHp:80,gold:480})
+const bk=newRun({seed:"LEDGER20"})
+Object.assign(bk,{floor:2,col:9,row:0,room:26,hp:72,maxHp:80,gold:480})
 bk.deck=("ember-2 ember-4 warden-0-moonlit wane-3 ledger-11 thorn-10 "+
 "warden-0 warden-1 ember-1 ember-1 wane-0 tempo-0 tide-0 thorn-0 "+
 "moon-0 moon-1 warden-3 wane-1 tempo-1 tide-1 ember-3 ledger-1 thorn-1 moon-2").split(" ")
 bk.charms="ward wane tempo gold tide ember thorn moon".split(" ")
 .map(house=>house+"-charm-0")
 bk.tonics=["tonic-first-0","tonic-first-3","tonic-second-1"]
+bk.bossesBeaten=[bk.map[0].boss.id]
 const foe=(id,hp,maxHp,wane,patternIdx,intent,prevHp=maxHp)=>
 Object.assign({},ENEMY_BY_ID.get(id),{hp,maxHp,prevHp,wane,patternIdx,
 ward:0,buff:0,dead:false,intent:Object.assign({},intent,{resolved:false})})

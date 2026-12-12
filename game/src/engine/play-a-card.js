@@ -2,7 +2,6 @@ import{applyEffects}from"./apply-effects.js";
 import{advancePhase}from"./phase-advance.js";
 import{checkCombatOver,livingEnemies}from"./damage-and-death.js";
 import{cardById}from"../depth/catalogue-of-240-cards.js";
-// Partner family in hand: COMBO +2.
 export const COMBO_PAIRS={EMBER:"WANE",WANE:"EMBER",
 WARDEN:"THORN",THORN:"WARDEN",MOON:"TEMPO",TEMPO:"MOON",
 TIDE:"LEDGER",LEDGER:"TIDE"};

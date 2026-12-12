@@ -1,10 +1,11 @@
 import{newRun}from"../engine/run-state.js"
+import{stageCoverCombat}from"./stage-cover-combat.js"
 export function stageRewardChoice(){
-const run=newRun({seed:"MOONLEDGER-REWARD"})
-run.floor=1;run.col=5;run.row=1;run.room=6
-run.hp=74;run.maxHp=80;run.gold=161
-run.deck=["moon-0","warden-0","warden-0","warden-1","ember-1","ember-1",
-"ledger-0","tempo-0","tide-0","thorn-0","ember-3","tempo-1"]
-run.reward={gold:24,cards:["wane-3","tempo-12","ember-9-moonlit"],
-charm:null,tonic:null}
-run.screen="reward";return run}
+const cover=stageCoverCombat(),run=newRun({seed:"LEDGER20"})
+Object.assign(run,{floor:2,col:8,row:0,room:25,hp:72,maxHp:80,
+gold:456,screen:"reward",charms:cover.charms.slice(),
+tonics:cover.tonics.slice(),bossesBeaten:cover.bossesBeaten.slice(),
+deck:cover.deck.filter(id=>id!=="wane-3")})
+run.reward={gold:24,charm:null,tonic:null,
+cards:["wane-3","tempo-12","ember-9-moonlit"]}
+return run}

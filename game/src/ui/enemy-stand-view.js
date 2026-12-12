@@ -7,7 +7,6 @@ const SIZE={bear:1.14,stag:1.11,boar:1.08,wolf:1.03,owl:.98,
 fox:.94,crow:.9,moth:.85,bat:.82,toad:.92,mole:.88,lynx:1.02};
 export function enemyStandView(run,enemy,index,targeted,leftPx=0){
 const pct=Math.max(0,Math.round(enemy.hp/enemy.maxHp*100));
-// Ghost segment: lost HP stays pale.
 const before=Math.max(enemy.hp,enemy.prevHp??enemy.hp);
 const ghostPct=Math.max(0,Math.round(before/enemy.maxHp*100));
 const ticks=Math.max(0,6-run.combat.phase);

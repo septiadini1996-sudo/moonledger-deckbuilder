@@ -5,13 +5,6 @@
 [![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261211-1600/septiadini1996-sudo/moonledger-deckbuilder/reward.svg)](https://make.fun/c/best-roguelike-deckbuilder-game-20261211-1600)
 
 **Every card you play turns the moon. Enemies strike on their phase.**
-Intents pin to a phase; the PLAN banner does the arithmetic;
-wrapping past 6 fires the ECLIPSE TURN. 48 rooms, graded score.
-240 cards/960 forms · 96 charms/192 · 72 enemies/144 · 9 bosses/54 ·
-48 events/96 · 24 tonics · 20 eclipses · 3 keepers.
-
-```sh
-node serve.ts   # http://localhost:8080; banner keys work
-```
+Past 6: ECLIPSE TURN. `node serve.ts`
 
 MIT — see [LICENSE](LICENSE).

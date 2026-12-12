@@ -11,7 +11,6 @@ for(const foe of livingEnemies(run)){
 if(foe.intent.resolved||foe.intent.phase!==fight.phase)continue;
 resolveIntent(run,foe);
 if(checkCombatOver(run))return}}
-// Eclipse: wane bursts double, ward strikes.
 export function triggerEclipse(run){
 const fight=run.combat;let total=0;
 for(const foe of livingEnemies(run)){
