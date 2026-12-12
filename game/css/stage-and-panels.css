@@ -1,0 +1,8 @@
+/* Stage: a fixed 1024x640 theatre, scaled to the window. */
+.theatre{position:absolute;left:50%;top:50%;width:1024px;height:640px;transform-origin:center;background:radial-gradient(ellipse 700px 380px at 50% -60px,#175263 0%,transparent 65%),linear-gradient(180deg,#0a303c 0%,#07242f 52%,#041a23 100%);overflow:hidden}
+.floorboards{position:absolute;left:0;right:0;bottom:0;height:210px;background:repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 2px,transparent 2px 128px),linear-gradient(180deg,#2c1c10,#1c1109);border-top:4px solid #120a05}
+.wall-panels{position:absolute;inset:0 0 210px 0;background:repeating-linear-gradient(90deg,rgba(246,234,210,.045) 0 3px,transparent 3px 170px),repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 2px,transparent 2px 86px)}
+.paper{background:linear-gradient(180deg,#f9efdb,var(--cream-soft));color:var(--ink);border:3px solid var(--teal);border-radius:12px;box-shadow:0 10px 24px rgba(0,0,0,.45),inset 0 0 0 2px rgba(14,74,86,.18)}
+.dark-panel{background:rgba(3,20,28,.82);border:2px solid rgba(232,182,76,.55);border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.catalogue-footer{position:absolute;left:0;right:0;bottom:0;height:26px;display:flex;align-items:center;justify-content:center;background:rgba(2,12,17,.92);color:var(--gold-soft);font-size:15px;letter-spacing:.06em;z-index:40}
+.big-title{font-size:44px;font-weight:700;color:var(--gold-soft);text-shadow:0 3px 0 rgba(0,0,0,.45)}
