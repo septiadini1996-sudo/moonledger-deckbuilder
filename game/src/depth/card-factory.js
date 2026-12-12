@@ -1,6 +1,6 @@
 import { KIND_TEXT, KIND_EFFECTS } from "./card-kinds.js";
 const RARITY = ["common", "uncommon", "rare"];
-// 15 bases x 2 depths x 2 forms = 240 cards, 480 forms.
+// 15x2x2 = 240 cards, 480 forms.
 export function buildFamily(family, plan, bases) {
   const cards = [], slug = family.toLowerCase();
   for (const deep of [0, 1]) bases.forEach(([name, cost, amount, kind], i) => {

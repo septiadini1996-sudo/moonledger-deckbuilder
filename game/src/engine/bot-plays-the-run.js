@@ -1,31 +1,28 @@
-import{newRun,heal}from"./run-state.js";
-import{reachableNodes}from"./reachable-nodes.js";
-import{enterRoom}from"./enter-a-room.js";
-import{leaveRoom}from"./leave-a-room.js";
-import{combatVictory}from"./combat-victory.js";
-import{applyEventChoice}from"./event-choices.js";
-import{upgradeRandomCard}from"./upgrade-a-card.js";
-import{botFight}from"./bot-fights.js";
-import{takeReward,botShop}from"./bot-shops-and-rewards.js";
+import{heal,newRun}from"./run-state.js"
+import{reachableNodes}from"./reachable-nodes.js"
+import{enterRoom}from"./enter-a-room.js"
+import{leaveRoom}from"./leave-a-room.js"
+import{combatVictory}from"./combat-victory.js"
+import{applyEventChoice}from"./event-choices.js"
+import{upgradeRandomCard}from"./upgrade-a-card.js"
+import{botFight}from"./bot-fights.js"
+import{botShop,takeReward}from"./bot-shops-and-rewards.js"
 export function botRun(seed="MOON",keeperId="night-keeper",eclipse=0){
-const run=newRun({seed,keeperId,eclipse});let guard=0;
-while(!run.over&&guard++<200){
-const options=reachableNodes(run);
-if(!options.length)break;
-const hurt=run.hp<run.maxHp*.55;
-const rank=n=>n.type==="boss"?9:n.type==="hearth"?(hurt?0:5)
-:n.type==="chest"?1:n.type==="elite"?(hurt?6:2)
-:n.type==="shop"?3:n.type==="event"?4:5;
-enterRoom(run,[...options].sort((a,b)=>rank(a)-rank(b))[0]);
-if(run.screen==="combat"){
-botFight(run);if(run.over)break;
-combatVictory(run);takeReward(run)}
-else if(run.screen==="reward")takeReward(run);
-else if(run.screen==="shop")botShop(run);
-else if(run.screen==="event"){
-applyEventChoice(run,run.hp<run.maxHp*.5?1:0);if(run.over)break}
-else if(run.screen==="hearth"){
-if(run.hp<run.maxHp*.75)heal(run,Math.round(run.maxHp*.35));
-else upgradeRandomCard(run)}
-leaveRoom(run)}
-return run}
+const bk=newRun({seed,keeperId,eclipse})
+for(let steps=0;!bk.over&&steps<200;steps++){
+const roads=reachableNodes(bk)
+if(!roads.length)break
+const bleeding=bk.hp<bk.maxHp*.55
+const worth=node=>({boss:9,chest:1,shop:3,event:4,
+hearth:bleeding?0:5,elite:bleeding?6:2}[node.type]??5)
+enterRoom(bk,roads.slice().sort((a,b)=>worth(a)-worth(b))[0])
+if(bk.screen==="combat"){botFight(bk)
+if(!bk.over){combatVictory(bk);takeReward(bk)}}
+else if(bk.screen==="reward")takeReward(bk)
+else if(bk.screen==="shop")botShop(bk)
+else if(bk.screen==="event")applyEventChoice(bk,bk.hp<bk.maxHp*.5?1:0)
+else if(bk.screen==="hearth")bk.hp<bk.maxHp*.75
+?heal(bk,Math.round(bk.maxHp*.35)):upgradeRandomCard(bk)
+if(bk.over)break
+leaveRoom(bk)}
+return bk}

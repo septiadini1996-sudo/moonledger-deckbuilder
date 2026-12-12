@@ -1,15 +1,17 @@
-import{commas}from"../core/small-helpers.js";
-export function numbersPanel(run){
-const s=run.stats;
-const line=(num,what,sub="")=>
-`<div class=ledger-line><span class=ledger-num>${commas(num)}</span><span class=ledger-what>${what}${sub?`<br><small>${sub}</small>`:""}</span></div>`;
-return `<div class="ledger-panel paper"><h3>THE LEDGER</h3>
-${line(s.roomsWalked,"ROOMS WALKED OF 48",`${commas(s.goldEarned)} GOLD EARNED`)}
-${line(run.bossesBeaten.length,"BOSSES BEATEN OF 3",`${s.elitesBeaten} ELITES FELLED`)}
-${line(s.fightsWon,"FIGHTS WON",`${s.theftsFoiled} THEFTS FOILED`)}
-${line(s.felled,"ENEMIES FELLED",`${s.pushedPast} PUSHED PAST PHASE 6`)}
-${line(s.damageDealt,"DAMAGE DEALT",`${commas(s.waneDamage)} BY WANE`)}
-${line(s.eclipses,"ECLIPSES TRIGGERED",`${commas(s.eclipseDamage)} ECLIPSE DAMAGE`)}
-${line(s.phasesTurned,"PHASES TURNED",`${commas(s.cardsPlayed)} CARDS PLAYED`)}
-${line(run.hp,`HP LEFT OF ${run.maxHp}`,`${commas(s.hpTaken)} TAKEN`)}
-</div>`}
+import{commas}from"../core/small-helpers.js"
+export function numbersPanel(bk){
+const t=bk.stats
+const row=(num,what,sub="")=>"<div class=ledger-line>"+
+`<span class=ledger-num>${commas(num)}</span>`+
+`<span class=ledger-what>${what}${sub?`<br><small>${sub}</small>`:""}</span></div>`
+const rows=[
+[t.roomsWalked,"ROOMS WALKED OF 48",`${commas(t.goldEarned)} GOLD EARNED`],
+[bk.bossesBeaten.length,"BOSSES BEATEN OF 3",`${t.elitesBeaten} ELITES FELLED`],
+[t.fightsWon,"FIGHTS WON",`${t.theftsFoiled} THEFTS FOILED`],
+[t.felled,"ENEMIES FELLED",`${t.pushedPast} PUSHED PAST PHASE 6`],
+[t.damageDealt,"DAMAGE DEALT",`${commas(t.waneDamage)} BY WANE`],
+[t.eclipses,"ECLIPSES TRIGGERED",`${commas(t.eclipseDamage)} ECLIPSE DAMAGE`],
+[t.phasesTurned,"PHASES TURNED",`${commas(t.cardsPlayed)} CARDS PLAYED`],
+[bk.hp,`HP LEFT OF ${bk.maxHp}`,`${commas(t.hpTaken)} TAKEN`]]
+return[`<div class="ledger-panel paper"><h3>THE LEDGER</h3>`,
+...rows.map(([num,what,sub])=>row(num,what,sub)),"</div>"].join("\n")}

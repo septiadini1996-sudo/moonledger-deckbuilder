@@ -18,7 +18,7 @@ app.ui.selected=-1;app.ui.target=0;app.recorded=false;
 recordRun(app.run.seedCode);app.ledger=loadLedger()}
 const SCREENS={map:mapScreen,reward:rewardScreen,shop:shopScreen,event:eventScreen,
 hearth:hearthScreen,won:wonScreen};
-// Unquoted SVG attributes need a space before "/>".
+// Space before "/>" for bare SVG attrs.
 const paint=(stage,html)=>{stage.innerHTML=html.replaceAll("/>"," />")};
 export function renderApp(stage){
 const run=app.run;
