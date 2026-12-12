@@ -1,5 +1,4 @@
-// Starburst marks: the moon's explosion, reused behind damage
-// numbers, boss nodes, reward cards and beaten bosses.
+// Starburst marks behind damage, bosses and rewards.
 const TONES={
 gold:["#d96b3f","#f2a541","#fff6dd"],
 ward:["#2e7d6b","#7fc98a","#f6ead2"],

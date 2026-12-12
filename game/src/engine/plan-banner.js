@@ -1,6 +1,5 @@
 import{livingEnemies}from"./damage-and-death.js";
-// Project the turn: WANE ticks, intents land, WARD absorbs, then
-// the ECLIPSE wraps past phase 6 and bursts what is left.
+// Project wane, intents, ward, then the eclipse burst.
 export function projectTurn(run){
 const combat=run.combat,notes=[];
 const sim=livingEnemies(run).map(e=>({name:e.name,hp:e.hp,wane:e.wane,intent:{...e.intent}}));

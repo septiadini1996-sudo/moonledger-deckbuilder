@@ -1,29 +1,30 @@
-export function damageEnemy(run,enemy,amount,source="hit"){
-if(enemy.dead||amount<=0)return 0;
-let left=amount;
-if(source==="hit"&&enemy.ward>0){
-const absorbed=Math.min(enemy.ward,left);
-enemy.ward-=absorbed;left-=absorbed}
-enemy.prevHp=enemy.hp;enemy.hp-=left;
-run.stats.damageDealt+=left;
-if(source==="wane")run.stats.waneDamage+=left;
-run.combat.floaters.push({target:run.combat.enemies.indexOf(enemy),text:`-${amount}`,kind:source});
-if(enemy.hp<=0&&!enemy.dead){
-enemy.dead=true;enemy.hp=0;run.stats.felled+=1;
-if(enemy.intent.kind==="steal"&&!enemy.intent.resolved)run.stats.theftsFoiled+=1}
-return left}
-export function damageHero(run,amount,attacker=null){
-const combat=run.combat;let left=amount;
-if(combat.ward>0){
-const absorbed=Math.min(combat.ward,left);
-combat.ward-=absorbed;left-=absorbed;
-if(combat.riposte>0&&attacker&&!attacker.dead)
-damageEnemy(run,attacker,combat.riposte,"hit")}
-run.hp-=left;run.stats.hpTaken+=left;
-combat.floaters.push({target:"hero",text:`-${amount}`,kind:"hero"});
-return left}
 export function livingEnemies(run){
-return run.combat.enemies.filter(e=>!e.dead)}
+return run.combat.enemies.filter(foe=>!foe.dead)}
+function soak(ward,amount){
+const absorbed=Math.min(ward,amount);
+return[ward-absorbed,amount-absorbed]}
+export function damageEnemy(run,foe,amount,source="hit"){
+if(foe.dead||amount<=0)return 0;
+let through=amount;
+if(source==="hit"&&foe.ward>0)[foe.ward,through]=soak(foe.ward,through);
+foe.prevHp=foe.hp;foe.hp-=through;
+run.stats.damageDealt+=through;
+if(source==="wane")run.stats.waneDamage+=through;
+const slot=run.combat.enemies.indexOf(foe);
+run.combat.floaters.push({target:slot,text:`-${amount}`,kind:source});
+if(foe.hp<=0&&!foe.dead){
+foe.dead=true;foe.hp=0;run.stats.felled++;
+if(foe.intent.kind==="steal"&&!foe.intent.resolved)run.stats.theftsFoiled++}
+return through}
+export function damageHero(run,amount,attacker=null){
+const fight=run.combat;let through=amount;
+if(fight.ward>0){
+[fight.ward,through]=soak(fight.ward,through);
+if(fight.riposte>0&&attacker&&!attacker.dead)
+damageEnemy(run,attacker,fight.riposte,"hit")}
+run.hp-=through;run.stats.hpTaken+=through;
+fight.floaters.push({target:"hero",text:`-${amount}`,kind:"hero"});
+return through}
 export function checkCombatOver(run){
 if(run.hp<=0){
 run.hp=0;run.over=true;run.won=false;

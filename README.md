@@ -8,36 +8,29 @@ Entry for the make.fun bounty [Make the best roguelike deckbuilder game](https:/
 
 **Every card you play turns the moon. Enemies strike on their phase.**
 
-MOONLEDGER is a roguelike deckbuilder about a schedule you can read.
-The phase track runs 1–6 above the arena; every card you play advances
-the moon one phase (QUICK cards don't). Each enemy's intent is pinned
-to a phase — `HIT 7 on PHASE 4`, `STEALS 6 on PHASE 6` — and the PLAN
-banner does the arithmetic before you commit: which strikes your WARD
-holds, which theft WANE foils, what you take if you end the turn now.
-DELAY cards push a strike past phase 6, where it never lands. WANE
-ticks damage every phase the moon turns. When the phase wraps past 6
-back to 1, the ECLIPSE TURN lands: every WANE on an enemy bursts at
-once for double, and your leftover WARD strikes the weakest enemy.
-Cards played beside their partner family gain COMBO +2. Three floors,
-48 rooms, a boss ends each floor, and the ledger closes with giant
-numbers.
+The phase track runs 1–6; each card advances it one step (QUICK
+cards don't). Enemy intents are pinned to a phase — `HIT 7 on
+PHASE 4` — and the PLAN banner does the arithmetic first: what
+your WARD holds, what WANE foils, what ending the turn costs.
+DELAY pushes a strike past phase 6 so it never lands; WANE ticks
+as the moon turns; wrapping past 6 triggers the ECLIPSE TURN,
+bursting every WANE for double while leftover WARD strikes the
+weakest foe. Partner families in hand grant COMBO +2. Three
+floors, 48 rooms, a boss ends each floor, giant ledger numbers
+close the run.
 
 ## The catalogue (counted from the code, verified by selftest)
 
 240 cards (480 forms) · 96 charms · 72 enemies · 9 bosses · 48 events ·
 24 tonics · 20 eclipses · 3 keepers · 48 rooms a run
 
-- 8 card families × 30 cards (15 bases in plain and DEEP depths, each
-  with a MOONLIT form earned at hearths and upgrades):
-  WARDEN, WANE, TEMPO, MOON, THORN, TIDE, EMBER, LEDGER.
-- 8 charm houses × 12 passive charms; 12 enemy species × 6 ranks;
-  3 bosses per floor; 4 event kinds × 12 priced choices; 2 tonic
-  shelves × 12; 20 eclipse difficulty steps; 3 keepers with different
-  starting decks and energy.
-- Branching map per floor (fight / elite / hearth / pedlar / event /
-  chest / boss), card rewards labelled by plan ("STARTS A WANE
-  PLAN"), a priced shop, hearth rest-or-upgrade, seeded runs,
-  win/lose ledger.
+- 8 families × 30 cards (15 bases, plain and DEEP, each with a
+  MOONLIT form): WARDEN, WANE, TEMPO, MOON, THORN, TIDE, EMBER,
+  LEDGER.
+- 8 charm houses × 12; 12 species × 6 ranks; 3 bosses a floor;
+  4 event kinds × 12; 2 tonic shelves × 12; 20 eclipses; 3 keepers.
+- Branching map (fight / elite / hearth / pedlar / event / chest /
+  boss), plan-labelled rewards, priced shop, seeded runs.
 
 ## Play
 
@@ -45,9 +38,8 @@ numbers.
 node serve.ts          # then open http://localhost:8080
 ```
 
-Click a card, then a target. Keys 1–9 play cards, E ends the turn,
-arrow keys pick a target. No build step, no network, no dependencies:
-plain ES modules and CSS under `game/`, one task per file.
+Click a card, then a target. Keys 1–9 play, E ends the turn,
+arrows pick a target. Plain ES modules and CSS, one task per file.
 
 ## Verify
 
@@ -56,9 +48,8 @@ node -e "import('./game/src/engine/selftest-the-ledger.js').then(m => console.lo
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Selftest checks the catalogue counts, the 48-room map, same-seed
-determinism, a full bot run that wins and seeds that lose, and the
-cover frame's plan arithmetic (END TURN: you take 6).
+Selftest checks catalogue counts, the 48-room map, same-seed
+determinism, bot wins and losses, and cover plan arithmetic.
 
 ## License
 

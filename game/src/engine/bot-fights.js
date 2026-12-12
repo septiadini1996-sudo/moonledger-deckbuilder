@@ -1,29 +1,32 @@
-import{cardById}from"../depth/catalogue-of-240-cards.js";
-import{playCard,canPlay}from"./play-a-card.js";
-import{endTurn}from"./end-the-turn.js";
-import{projectTurn}from"./plan-banner.js";
-import{livingEnemies}from"./damage-and-death.js";
 import{useTonic}from"./use-a-tonic.js";
-function cardScore(run,card){
-const e=card.effects,take=projectTurn(run).take;
-let score=(e.hit||0)+(e.hitAll||0)*2+(e.wane||0)*3+(e.waneAll||0)*5
-+(e.delay||0)*6+(e.delayAll||0)*9+(e.draw||0)*3+(e.energy||0)*4
-+(e.strength||0)*6+(e.heal||0)*.6+(e.gold||0)*.1;
-score+=take>0?Math.min(e.ward||0,take)*1.4:(e.ward||0)*.3;
-return score-card.cost*1.5}
+import{livingEnemies}from"./damage-and-death.js";
+import{projectTurn}from"./plan-banner.js";
+import{endTurn}from"./end-the-turn.js";
+import{canPlay,playCard}from"./play-a-card.js";
+import{cardById}from"../depth/catalogue-of-240-cards.js";
+function valueOf(run,card){
+const fx=card.effects,at=(key)=>fx[key]||0;
+let total=at("hit")+at("hitAll")*2+at("wane")*3+at("waneAll")*5
++at("delay")*6+at("delayAll")*9+at("draw")*3+at("energy")*4
++at("strength")*6+at("heal")*.6+at("gold")*.1;
+const incoming=projectTurn(run).take;
+total+=incoming>0?Math.min(at("ward"),incoming)*1.4:at("ward")*.3;
+return total-card.cost*1.5}
+function pickTarget(run){
+const foes=livingEnemies(run);let chosen=0;
+foes.forEach((foe,i)=>{
+const thief=foe.intent.kind==="steal";
+const heldThief=foes[chosen].intent.kind==="steal";
+if(thief||(foe.hp<foes[chosen].hp&&!heldThief))chosen=i});
+return chosen}
 export function botFight(run){
-let guard=0;
-while(!run.combat.over&&guard++<300){
+for(let step=0;step<300&&!run.combat.over;step++){
 if(run.hp<run.maxHp*.35&&run.tonics.length)useTonic(run,0);
-let best=-1,bestScore=.5;
+let best=-1,bestValue=.5;
 run.combat.hand.forEach((id,i)=>{
 const card=cardById(id);
 if(!canPlay(run,card))return;
-const score=cardScore(run,card);
-if(score>bestScore){bestScore=score;best=i}});
+const value=valueOf(run,card);
+if(value>bestValue){bestValue=value;best=i}});
 if(best===-1){endTurn(run);continue}
-const living=livingEnemies(run);let target=0;
-living.forEach((e,i)=>{
-if(e.intent.kind==="steal")target=i;
-else if(e.hp<living[target].hp&&living[target].intent.kind!=="steal")target=i});
-playCard(run,best,target)}}
+playCard(run,best,pickTarget(run))}}

@@ -1,29 +1,31 @@
-import{damageEnemy,livingEnemies,checkCombatOver}from"./damage-and-death.js";
 import{resolveIntent}from"./resolve-intent.js";
+import{checkCombatOver,damageEnemy,livingEnemies}from"./damage-and-death.js";
 export function advancePhase(run){
-const combat=run.combat;
-if(combat.phase>=6)return;
-combat.phase+=1;run.stats.phasesTurned+=1;
-for(const enemy of livingEnemies(run))
-if(enemy.wane>0)damageEnemy(run,enemy,enemy.wane,"wane");
+const fight=run.combat;
+if(fight.phase>=6)return;
+fight.phase++;run.stats.phasesTurned++;
+for(const foe of livingEnemies(run))
+if(foe.wane>0)damageEnemy(run,foe,foe.wane,"wane");
 if(checkCombatOver(run))return;
-for(const enemy of livingEnemies(run))
-if(!enemy.intent.resolved&&enemy.intent.phase===combat.phase){
-resolveIntent(run,enemy);if(checkCombatOver(run))return}}
-// ECLIPSE TURN: phase wraps past 6 to 1, the moon goes black. Every
-// WANE bursts at once for wane x 2; leftover WARD strikes the weakest.
+for(const foe of livingEnemies(run)){
+if(foe.intent.resolved||foe.intent.phase!==fight.phase)continue;
+resolveIntent(run,foe);
+if(checkCombatOver(run))return}}
+// ECLIPSE TURN: past phase 6, wane bursts double, ward strikes.
 export function triggerEclipse(run){
-const combat=run.combat;let dealt=0;
-for(const enemy of livingEnemies(run))if(enemy.wane>0){
-dealt+=damageEnemy(run,enemy,enemy.wane*2,"eclipse");enemy.wane=0}
+const fight=run.combat;let total=0;
+for(const foe of livingEnemies(run)){
+if(foe.wane<=0)continue;
+total+=damageEnemy(run,foe,foe.wane*2,"eclipse");foe.wane=0}
 const weakest=livingEnemies(run).sort((a,b)=>a.hp-b.hp)[0];
-if(weakest&&combat.ward>0){
-dealt+=damageEnemy(run,weakest,combat.ward,"eclipse");combat.ward=0}
-if(dealt>0){run.stats.eclipses+=1;run.stats.eclipseDamage+=dealt;
-combat.floaters.push({target:"hero",text:"ECLIPSE",kind:"eclipse"})}
-return dealt}
+if(weakest&&fight.ward>0){
+total+=damageEnemy(run,weakest,fight.ward,"eclipse");fight.ward=0}
+if(total>0){
+run.stats.eclipses++;run.stats.eclipseDamage+=total;
+fight.floaters.push({target:"hero",text:"ECLIPSE",kind:"eclipse"})}
+return total}
 export function finishTurnPhases(run){
 while(run.combat.phase<6&&!run.combat.over)advancePhase(run);
-for(const enemy of livingEnemies(run))
-if(!enemy.intent.resolved&&enemy.intent.phase>6){
-enemy.intent.resolved=true;run.stats.pushedPast+=1}}
+for(const foe of livingEnemies(run)){
+if(foe.intent.resolved||foe.intent.phase<=6)continue;
+foe.intent.resolved=true;run.stats.pushedPast++}}
