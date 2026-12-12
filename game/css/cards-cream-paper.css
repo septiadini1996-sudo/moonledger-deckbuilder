@@ -12,20 +12,20 @@ box-shadow:0 14px 22px #0008,inset 0 0 0 2px var(--fam2);
 &.unaffordable{filter:saturate(.45) brightness(.82)}
 &.rarity-uncommon{box-shadow:0 0 0 2px #e8b64c99,0 14px 24px #0009,inset 0 0 0 2px var(--fam2)}
 &.rarity-rare{box-shadow:0 0 0 2px #9a5fd0aa,0 0 18px #9a5fd066,0 14px 24px #0009,inset 0 0 0 2px var(--fam2)}
-.cost{position:absolute;left:-10px;top:-10px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;font-weight:700;border:2px solid #fff3cf;box-shadow:0 4px 9px #0008;text-shadow:0 1px 2px #0009;background:radial-gradient(circle at 35% 28%,var(--a),var(--b) 45%,var(--d) 80%)}
+.cost{position:absolute;left:-10px;top:-10px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:22px;border:2px solid #fff3cf;box-shadow:0 4px 9px #0008;text-shadow:0 1px 2px #0009;background:radial-gradient(circle at 35% 28%,var(--a),var(--b) 45%,var(--d) 80%)}
 .gem{position:absolute;right:8px;top:26px;width:11px;height:11px;transform:rotate(45deg);border:1.5px solid #3a2413aa;box-shadow:0 2px 4px #0007}
 .rarity-common .gem{background:linear-gradient(135deg,#f2f2f2,#9a9a9a)}
 .rarity-uncommon .gem{background:linear-gradient(135deg,#ffe9a8,#c9962a)}
 .rarity-rare .gem{background:linear-gradient(135deg,#e0c2ff,#7a3fa0)}
 .phase-pip{position:absolute;right:7px;top:6px;color:var(--fam);font-size:15px}
-.card-name{font-size:17px;font-weight:700;line-height:1.05;text-transform:uppercase;min-height:36px;display:grid;place-items:center}
+.card-name{font-size:17px;line-height:1.05;text-transform:uppercase;min-height:36px;display:grid;place-items:center}
 .art-window{height:66px;margin:4px 2px;border-radius:8px;border:2px solid var(--fam);display:flex;align-items:center;justify-content:center;gap:6px;color:#fff;overflow:hidden;position:relative;box-shadow:inset 0 -14px 18px #0007;
 background-image:radial-gradient(ellipse 70% 90% at 30% 108%,var(--fam2),transparent 62%),repeating-linear-gradient(112deg,transparent 0 14px,#ffffff14 15px 18px),linear-gradient(165deg,var(--fam),color-mix(in srgb,var(--fam) 32%,#000));
 &::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#fff3cfe6 1.4px,transparent 2.4px);background-size:41px 31px}
 .glyph{position:relative;z-index:1;display:grid;place-items:center}
 .card-icon{filter:drop-shadow(0 0 9px var(--fam2)) drop-shadow(0 3px 3px #000a)}
-.amount{font-size:46px;font-weight:700;line-height:1;text-shadow:0 3px 0 #0009,0 0 14px var(--fam2);position:relative;z-index:1}}
-.card-text{font-size:14.5px;line-height:1.12;min-height:34px;font-weight:700}
-.card-family{position:absolute;left:10px;right:10px;bottom:5px;font-size:11.5px;font-weight:700;letter-spacing:.22em;color:#fff8e6;background:linear-gradient(90deg,transparent,var(--fam) 18%,var(--fam) 82%,transparent);border-radius:4px;padding:2px 0}
-.quick-tag{position:absolute;right:6px;top:44px;background:var(--fam);color:#fff;font-size:11px;font-weight:700;padding:2px 7px;border-radius:5px}}
+.amount{font-size:46px;line-height:1;text-shadow:0 3px 0 #0009,0 0 14px var(--fam2);position:relative;z-index:1}}
+.card-text{font-size:14.5px;line-height:1.12;min-height:34px}
+.card-family{position:absolute;left:10px;right:10px;bottom:5px;font-size:11.5px;letter-spacing:.22em;color:#fff8e6;background:linear-gradient(90deg,transparent,var(--fam) 18%,var(--fam) 82%,transparent);border-radius:4px;padding:2px 0}
+.quick-tag{position:absolute;right:6px;top:44px;background:var(--fam);color:#fff;font-size:11px;padding:2px 7px;border-radius:5px}}
 .hand-row{display:flex;gap:9px;align-items:flex-end;.card{width:124px;height:178px;padding-top:24px;.art-window{height:58px;.amount{font-size:42px}}}}

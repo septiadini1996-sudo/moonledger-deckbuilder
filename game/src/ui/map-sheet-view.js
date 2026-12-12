@@ -1,4 +1,4 @@
-import { roomIcon, ROOM_NAMES } from "../art/room-icons.js";
+import { roomIcon, bossMark, mark, ROOM_NAMES } from "../art/room-icons.js";
 import { reachableNodes } from "../engine/reachable-nodes.js";
 export function mapSheetView(run) {
   const map = run.map[run.floor - 1];
@@ -12,18 +12,20 @@ export function mapSheetView(run) {
     }
   for (const column of map.columns) for (const n of column) {
     const can = reach.has(`${n.col}-${n.row}`), boss = n.type === "boss";
-    const here = n.col === run.col && n.row === run.row;
-    const fill = n.chosen ? "#b8402e" : can ? "#e8b64c" : "#f9efdb";
-    nodes += `<g ${can ? `data-action="room" data-col="${n.col}" data-row="${n.row}" style="cursor:pointer"` : ""}>
-    <circle cx="${x(n.col)}" cy="${y(n.row)}" r="${boss ? 30 : 21}" fill="${fill}" stroke="${here ? "#e8b64c" : "#0e4a56"}" stroke-width="${here ? 5 : can ? 4 : 2.5}"/>
-    <circle cx="${x(n.col)}" cy="${y(n.row)}" r="${boss ? 24 : 16}" fill="none" stroke="#8a5a2459" stroke-width="1.6" stroke-dasharray="3 4"/>
-    <text x="${x(n.col)}" y="${y(n.row) + 7}" text-anchor="middle" font-size="${boss ? 28 : 19}">${roomIcon(n.type)}</text>
-    ${here ? `<text x="${x(n.col)}" y="${y(n.row) - 34}" text-anchor="middle" font-size="14" font-weight="bold" fill="#b8402e">YOU ARE HERE</text>` : ""}</g>`;
+    const here = n.col === run.col && n.row === run.row, cx = x(n.col), cy = y(n.row);
+    const fill = boss ? "#2a1410" : n.chosen ? "#b8402e" : can ? "#e8b64c" : "#f9efdb";
+    nodes += `<g ${can ? `data-action="room" data-col="${n.col}" data-row="${n.row}" style="cursor:pointer"` : ""}>`
+      + `<circle cx="${cx}" cy="${cy}" r="${boss ? 30 : 21}" fill="${fill}" stroke="${boss || here ? "#e8b64c" : "#0e4a56"}" stroke-width="${boss ? 3.5 : here ? 5 : can ? 4 : 2.5}"/>`
+      + `<circle cx="${cx}" cy="${cy}" r="${boss ? 25 : 16}" fill="none" stroke="${boss ? "#b8402e" : "#8a5a2459"}" stroke-width="1.6" stroke-dasharray="3 4"/>`
+      + (boss ? bossMark(cx, cy, 1.18)
+        : `<g transform="translate(${cx - 16} ${cy - 16})">${roomIcon(n.type, 32)}</g>`)
+      + (here ? `<text x="${cx}" y="${cy - 34}" text-anchor="middle" font-size="14" font-weight="bold" fill="#b8402e">YOU ARE HERE</text>` : "")
+      + `</g>`;
   }
   const legend = ["fight", "elite", "hearth", "shop", "event", "chest", "boss"]
     .map((t) => `<span>${roomIcon(t)} ${ROOM_NAMES[t]}</span>`).join("");
   return `<div class="map-sheet paper">
-  <div class="sheet-title">FLOOR ${run.floor} · ${map.name} · ROOM ${Math.max(1, run.room)} of 48 · 🪙 ${run.gold} · HP ${run.hp}/${run.maxHp}</div>
+  <div class="sheet-title">FLOOR ${run.floor} · ${map.name} · ROOM ${Math.max(1, run.room)} of 48 · ${mark("coin", 17)} ${run.gold} · HP ${run.hp}/${run.maxHp}</div>
   <svg class="map-svg" viewBox="0 0 740 380">${paths}${nodes}</svg>
   <div class="map-legend">${legend}</div></div>`;
 }

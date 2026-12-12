@@ -1,4 +1,4 @@
-import { roomIcon } from "../art/room-icons.js";
+import { roomIcon, mark } from "../art/room-icons.js";
 
 export function roadAheadPanel(run) {
   const floorMap = run.map[run.floor - 1];
@@ -12,12 +12,12 @@ export function roadAheadPanel(run) {
     if (types.includes("boss") && bossIn === null) bossIn = col - run.col;
     if (types.includes("hearth") && hearthIn === null) hearthIn = col - run.col;
   }
-  const icons = upcoming.slice(0, 8).map(roomIcon).join(" ");
+  const icons = upcoming.slice(0, 8).map((t) => roomIcon(t, 19)).join("");
   const routes = run.col + 1 < 16 ? floorMap.columns[run.col + 1].length : 0;
   return `<div class="road-ahead dark-panel">
     <div class="road-title">MAP: ROAD AHEAD</div>
     <div class="road-icons">${icons}</div>
-    <div class="boss-line">🌕 BOSS IN ${bossIn ?? 0} ROOMS</div>
-    <div class="boss-line" style="color:var(--cream)">🔥 HEARTH IN ${hearthIn ?? "—"} · ${routes} ROUTES</div>
+    <div class="boss-line">${roomIcon("boss", 18)} BOSS IN ${bossIn ?? 0} ROOMS</div>
+    <div class="boss-line" style="color:var(--cream)">${mark("flame", 17)} HEARTH IN ${hearthIn ?? "—"} · ${routes} ROUTES</div>
   </div>`;
 }

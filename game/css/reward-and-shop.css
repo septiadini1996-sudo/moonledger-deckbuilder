@@ -8,10 +8,10 @@
 .art-window{height:92px;.amount{font-size:62px}.card-icon{width:58px;height:58px}}
 .card-text{font-size:18px;min-height:46px}
 .cost{width:50px;height:50px;font-size:29px;left:-14px;top:-14px}}}
-.plan-label{margin-top:12px;font-size:16px;font-weight:700;color:var(--gold-soft)}
-.skip-button,.plain-button{display:inline-block;margin-top:16px;padding:9px 26px;border-radius:9px;background:#03141cd9;color:var(--gold-soft);border:2.5px solid var(--gold);font-size:17px;font-weight:700}
+.plan-label{margin-top:12px;font-size:16px;color:var(--gold-soft)}
+.skip-button,.plain-button{display:inline-block;margin-top:16px;padding:9px 26px;border-radius:9px;background:#03141cd9;color:var(--gold-soft);border:2.5px solid var(--gold);font-size:17px}
 .deck-panel{position:absolute;left:18px;top:168px;width:168px;z-index:12;padding:12px 14px;
-h3{font-size:17px}.deck-count{font-size:30px;font-weight:700}.mix-line{font-size:14.5px;line-height:1.45}}
-.price-tag{font-size:19px;font-weight:700;color:var(--gold-soft);margin-top:10px}
+h3{font-size:17px}.deck-count{font-size:30px}.mix-line{font-size:14.5px;line-height:1.45}}
+.price-tag{font-size:19px;color:var(--gold-soft);margin-top:10px}
 .event-panel{position:absolute;left:50%;top:150px;transform:translateX(-50%);width:620px;padding:24px 34px;z-index:12;text-align:center;p{font-size:19px;line-height:1.45}}
-.event-choice{display:block;width:100%;margin-top:12px;padding:12px;border-radius:10px;border:2.5px solid var(--teal);background:#0e4a561f;color:var(--ink);font-size:18px;font-weight:700;&:hover{background:#0e4a5640}}
+.event-choice{display:block;width:100%;margin-top:12px;padding:12px;border-radius:10px;border:2.5px solid var(--teal);background:#0e4a561f;color:var(--ink);font-size:18px;&:hover{background:#0e4a5640}}

@@ -3,11 +3,12 @@ import { figureFor } from "../art/figure-registry.js";
 import { KEEPERS } from "../depth/keepers-three-of-them.js";
 import { ECLIPSES } from "../depth/eclipses-twenty-deep.js";
 import { catalogueFooterView } from "./catalogue-footer-view.js";
+import { COIN } from "../art/room-icons.js";
 export function menuScreen(ui, ledger) {
   const keepers = KEEPERS.map((k) => `<button type="button" class="keeper-card paper${ui.keeperId===k.id?" chosen":""}" data-action="keeper" data-id="${k.id}">
   <div style="width:82px;margin:0 auto">${figureFor(k.art,null,{label:k.name})}</div>
   <h3>${k.name}</h3><div class="keeper-role">${k.role}</div><p>${k.blurb}</p>
-  <div class="keeper-stats">HP ${k.hp} · ENERGY ${k.energy} · 🪙 ${k.gold} · DECK ${k.deck.length}</div></button>`).join("");
+  <div class="keeper-stats">HP ${k.hp} · ENERGY ${k.energy} · ${COIN} ${k.gold} · DECK ${k.deck.length}</div></button>`).join("");
   return `<div class="theatre">${nightBackdrop(1)}
   <div class="menu-title"><div class="big-title">MOONLEDGER</div>
   <div class="menu-stakes">Every card you play turns the moon.<br>Enemies strike on their phase.</div>

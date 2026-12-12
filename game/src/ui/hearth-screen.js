@@ -1,12 +1,13 @@
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { catalogueFooterView } from "./catalogue-footer-view.js";
+import { FLAME } from "../art/room-icons.js";
 
 export function hearthScreen(run) {
   const healAmount = Math.round(run.maxHp * 0.35);
   return `<div class="theatre">
     ${nightBackdrop(run.room)}
     <div class="choice-heading">
-      <div class="big-title">🔥 THE HEARTH</div>
+      <div class="big-title">${FLAME} THE HEARTH</div>
       <div class="choice-sub">ROOM ${run.room} of 48 · HP ${run.hp}/${run.maxHp}</div>
     </div>
     <div class="event-panel paper">

@@ -14,9 +14,9 @@ const HOOK_TEXT = {
 };
 
 export function buildCharms(house, rows) {
-  return rows.map(([name, icon, hook, value], i) => ({
+  return rows.map(([name, hook, value], i) => ({
     id: `${house.toLowerCase()}-charm-${i}`,
-    name, icon, house, hook, value,
+    name, house, hook, value,
     text: HOOK_TEXT[hook](value),
   }));
 }

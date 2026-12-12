@@ -1,24 +1,17 @@
 let ctx = null;
-function audio() {
-  if (!ctx) {
-    const AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) return null;
-    ctx = new AC();
-  }
+function tone(freq, secs, type, vol, slideTo) {
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (!AC) return;
+  ctx ??= new AC();
   if (ctx.state === "suspended") ctx.resume();
-  return ctx;
-}
-function tone(freq, seconds, type, gainValue, slideTo) {
-  const ac = audio();
-  if (!ac) return;
-  const osc = ac.createOscillator(), gain = ac.createGain();
+  const osc = ctx.createOscillator(), gain = ctx.createGain(), t = ctx.currentTime;
   osc.type = type;
-  osc.frequency.setValueAtTime(freq, ac.currentTime);
-  if (slideTo) osc.frequency.exponentialRampToValueAtTime(slideTo, ac.currentTime + seconds);
-  gain.gain.setValueAtTime(gainValue, ac.currentTime);
-  gain.gain.exponentialRampToValueAtTime(.0001, ac.currentTime + seconds);
-  osc.connect(gain).connect(ac.destination);
-  osc.start(); osc.stop(ac.currentTime + seconds);
+  osc.frequency.setValueAtTime(freq, t);
+  if (slideTo) osc.frequency.exponentialRampToValueAtTime(slideTo, t + secs);
+  gain.gain.setValueAtTime(vol, t);
+  gain.gain.exponentialRampToValueAtTime(.0001, t + secs);
+  osc.connect(gain).connect(ctx.destination);
+  osc.start(); osc.stop(t + secs);
 }
 export const soundPhaseTurn = () => tone(880, .35, "sine", .12, 660);
 export const soundCardSnap = () => tone(520, .09, "triangle", .1, 780);

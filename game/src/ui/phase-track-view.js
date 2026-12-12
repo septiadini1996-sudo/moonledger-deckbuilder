@@ -1,13 +1,14 @@
 import { livingEnemies } from "../engine/damage-and-death.js";
+import { mark } from "../art/room-icons.js";
 const SHADOW = [78, 58, 38, 18, 0, 0];
-const TAG = { strike: "HIT", steal: "✋", ward: "🛡", buff: "🌙 +" };
+const TAG = { strike: "HIT", steal: mark("hand", 14), ward: mark("shield", 14), buff: `${mark("moon", 14)} +` };
 export function phaseTrackView(run) {
   const combat = run.combat;
   let cells = "";
   for (let phase = 1; phase <= 6; phase++) {
     const tags = livingEnemies(run)
       .filter((e) => !e.intent.resolved && e.intent.phase === phase)
-      .map((e) => `<span class="strike-tag ${e.intent.kind}">${TAG[e.intent.kind] ? `${TAG[e.intent.kind]} ${e.intent.amount}` : "💤"}</span>`)
+      .map((e) => `<span class="strike-tag ${e.intent.kind}">${TAG[e.intent.kind] ? `${TAG[e.intent.kind]} ${e.intent.amount}` : "WAIT"}</span>`)
       .join(" ");
     const cls = phase < combat.phase ? "phase-moon past"
       : phase === combat.phase + 1 ? "phase-moon next" : "phase-moon";

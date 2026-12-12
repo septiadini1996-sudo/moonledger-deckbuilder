@@ -11,7 +11,7 @@ export function keeperWitchFigure() {
 <path d="M71 69 Q80 73 89 69" stroke="#7a4a24" stroke-width="2.8" fill="none"/>
 <path d="M34 42 Q80 22 126 42 L117 54 Q80 38 43 54Z" fill="#2e5a2e" stroke="#142c14" stroke-width="3"/>
 <path d="M56 38 Q62 4 98 0 Q86 20 94 40 Q74 30 56 38Z" fill="#2e5a2e" stroke="#142c14" stroke-width="3"/>
-<text x="104" y="24" font-size="19" fill="#e8b64c">🌙</text>
+<path d="M112 8a11 11 0 1 0 6 17 13 13 0 0 1-6-17z" fill="#e8b64c"/>
 ${eyes(69, 91, 49, 3.5, "#3c5a2e")}
 <path d="M62 41 Q69 38 76 41 M84 41 Q91 38 98 41" stroke="#4a2c14" stroke-width="3" fill="none"/>
 <path d="M106 86 Q130 100 128 126" stroke="#2e5a2e" stroke-width="12" fill="none"/>

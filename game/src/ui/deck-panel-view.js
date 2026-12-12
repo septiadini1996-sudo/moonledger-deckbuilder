@@ -1,4 +1,5 @@
 import { cardById } from "../depth/catalogue-of-240-cards.js";
+import { COIN } from "../art/room-icons.js";
 export function deckPanelView(run) {
   const mix = {};
   for (const id of run.deck) {
@@ -10,6 +11,6 @@ export function deckPanelView(run) {
   return `<div class="deck-panel paper"><h3>YOUR DECK</h3>
   <div class="deck-count">${run.deck.length} cards</div>${lines}
   <div class="mix-line" style="margin-top:8px"><b>PLAN:</b> ${sorted[0]?.[0] ?? "—"}</div>
-  <div class="mix-line">🪙 ${run.gold} · HP ${run.hp}/${run.maxHp}</div>
+  <div class="mix-line">${COIN} ${run.gold} · HP ${run.hp}/${run.maxHp}</div>
   <div class="mix-line">Charms ${run.charms.length} · Tonics ${run.tonics.length}</div></div>`;
 }

@@ -1,13 +1,5 @@
 @keyframes snap{0%{transform:translateY(46px) rotate(3deg) scale(.92);opacity:0}60%{transform:translateY(-6px) rotate(-1deg) scale(1.03);opacity:1}to{opacity:1}}
 @keyframes land{0%{transform:translateY(-26px) scale(1.7);opacity:0}45%{transform:translateY(2px) scale(1.12);opacity:1}to{transform:translateY(-34px);opacity:0}}
-@keyframes flinch{30%{transform:translateX(9px) rotate(1.6deg)}}
-@keyframes turn{from{transform:rotate(-14deg) scale(.9)}}
-@keyframes pulse{50%{text-shadow:0 0 18px #7fc4c9f2}}
-@keyframes twinkle{0%,to{opacity:.25}50%{opacity:.95}}
 .dealt{animation:snap .34s ease both}
-.flinching{animation:flinch .3s ease}
-.moon-turning{animation:turn .45s ease}
-.ward-flash{animation:pulse .6s ease}
-.floater{position:absolute;z-index:35;pointer-events:none;font-size:40px;font-weight:700;color:#ffd9a8;text-shadow:0 3px 0 #000a;animation:land .95s ease both;&.heal{color:#a8e6a1}&.ward{color:var(--sky)}}
-.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff3d6;animation:twinkle 3s ease-in-out infinite}
-@media (prefers-reduced-motion:reduce){.dealt,.flinching,.moon-turning,.ward-flash,.floater,.star{animation:none}}
+.floater{position:absolute;z-index:35;pointer-events:none;font-size:40px;color:#ffd9a8;text-shadow:0 3px 0 #000a;animation:land .95s ease both;&.heal{color:#a8e6a1}&.ward{color:var(--sky)}}
+@media (prefers-reduced-motion:reduce){.dealt,.floater{animation:none}}

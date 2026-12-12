@@ -13,9 +13,9 @@ export function rollIntent(run, enemy) {
 export function intentLabel(enemy) {
   const { kind, amount, phase } = enemy.intent;
   if (kind === "strike") return `HIT ${amount} on PHASE ${phase}`;
-  if (kind === "steal") return `✋ STEALS ${amount} on PHASE ${phase}`;
-  if (kind === "ward") return `🛡 WARD ${amount} on PHASE ${phase}`;
-  if (kind === "buff") return `🌙 CALLS +${amount} on PHASE ${phase}`;
+  if (kind === "steal") return `STEALS ${amount} on PHASE ${phase}`;
+  if (kind === "ward") return `WARD ${amount} on PHASE ${phase}`;
+  if (kind === "buff") return `CALLS +${amount} on PHASE ${phase}`;
   return "WAITS";
 }
 
