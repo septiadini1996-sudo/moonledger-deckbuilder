@@ -31,7 +31,7 @@ export function mapSheetView(run) {
       const r = node.type === "boss" ? 30 : 21;
       nodes += `<g ${can ? `data-action="room" data-col="${node.col}" data-row="${node.row}" style="cursor:pointer"` : ""}>
         <circle cx="${x(node.col)}" cy="${y(node.row)}" r="${r}" fill="${fill}"
-          stroke="#0e4a56" stroke-width="${can ? 4 : 2.5}"/>
+          stroke="${here ? "#e8b64c" : "#0e4a56"}" stroke-width="${here ? 5 : can ? 4 : 2.5}"/>
         <text x="${x(node.col)}" y="${y(node.row) + 7}" text-anchor="middle" font-size="${node.type === "boss" ? 28 : 19}">${roomIcon(node.type)}</text>
         ${here ? `<text x="${x(node.col)}" y="${y(node.row) - 34}" text-anchor="middle"
           font-size="14" font-weight="bold" fill="#b8402e">YOU ARE HERE</text>` : ""}
