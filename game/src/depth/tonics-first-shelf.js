@@ -1,4 +1,3 @@
-// Tonics, first shelf, 12.
 export const FIRST_SHELF_TONICS = [
 ["Moonwater","🧪","Heal 12",{heal:12}],["Phase Cordial","🍶","Delay all strikes 1",{delayAll:1}],
 ["Wane Draught","🌒","WANE 4 to all",{waneAll:4}],["Ember Tonic","🔥","Hit all for 10",{hitAll:10}],

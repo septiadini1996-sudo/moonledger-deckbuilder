@@ -1,4 +1,3 @@
-// Stage cover combat.
 import { newRun } from "../engine/run-state.js";
 import { ENEMY_BY_ID } from "../depth/catalogue-of-72-enemies.js";
 export function stageCoverCombat() {

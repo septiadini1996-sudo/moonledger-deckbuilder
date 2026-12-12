@@ -1,4 +1,3 @@
-// Shrine events, 12.
 import { buildEvents } from "./event-factory.js";
 export const SHRINE_EVENTS = buildEvents("SHRINE", [
 ["The Coin Shrine","TAKE, AND BE COUNTED.",["Take 60 gold",{gold:60}],["Leave 20 gold, heal 12",{gold:-20,hp:12}]],

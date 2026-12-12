@@ -1,4 +1,3 @@
-// Stage reward choice.
 import { newRun } from "../engine/run-state.js";
 
 export function stageRewardChoice() {

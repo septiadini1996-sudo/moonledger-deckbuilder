@@ -1,4 +1,3 @@
-// Floor 3 bosses, 3.
 export const FLOOR_THREE_BOSSES = [
   { id: "boss-moon-wolf", name: "THE MOON WOLF", role: "BOSS OF THE ROOF",
     art: "wolf", hue: "#5a6a7a", hp: 200, dmg: 16, floor: 3,

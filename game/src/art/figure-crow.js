@@ -1,16 +1,16 @@
-import { eyes } from "./figure-frame.js";
-
+import { eyes, fur, torso, skull } from "./figure-frame.js";
 export function crowFigure(hue = "#2e3440") {
-  return `
-  <path d="M96 118 L136 150 L104 152 L122 132 L92 134 Z" fill="${hue}" stroke="#10141c" stroke-width="4"/>
-  <ellipse cx="76" cy="108" rx="42" ry="48" fill="${hue}" stroke="#10141c" stroke-width="4"/>
-  <path d="M40 84 Q16 112 36 142 Q50 114 50 94 Z" fill="#454f61" stroke="#10141c" stroke-width="4"/>
-  <ellipse cx="76" cy="122" rx="24" ry="30" fill="#5a6a7a"/>
-  <circle cx="76" cy="56" r="32" fill="${hue}" stroke="#10141c" stroke-width="4"/>
-  <path d="M96 58 L134 70 L96 84 Q104 70 96 58 Z" fill="#e8b64c" stroke="#6e4c12" stroke-width="3"/>
-  ${eyes(66, 88, 52, 5)}
-  <path d="M52 34 Q76 18 100 34" stroke="#7fc4c9" stroke-width="5" fill="none"/>
-  <circle cx="52" cy="126" r="11" fill="#e8b64c" stroke="#6e4c12" stroke-width="3"/>
-  <text x="52" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#6e4c12">7</text>
-  <path d="M62 154 L58 166 M90 154 L94 166" stroke="#6e4c12" stroke-width="6" stroke-linecap="round"/>`;
+  const s = `stroke="#10141c"`;
+  return `<path d="M100 116L140 152L106 154L126 132L94 134Z" fill="${hue}" ${s}/>
+<path d="M52 88Q22 112 34 148Q50 124 54 98Z" fill="#454f61" ${s}/>
+${torso(hue, "#1c222c", "#454f61", "#5a6a7a", "#10141c")}
+${fur("M64 104Q72 118 70 134M96 104Q88 118 90 134", "#7fc4c9", 2, .45)}
+${skull(hue, "#1c222c", "#454f61", "#10141c")}
+<path d="M58 42Q80 28 102 42" stroke="#7fc4c9" stroke-width="4.5" fill="none"/>
+<path d="M98 58L138 70L98 86Q106 72 98 58Z" fill="#e8b64c" stroke="#6e4c12" stroke-width="3"/>
+<path d="M104 66L128 70" stroke="#6e4c12" stroke-width="2.6"/>
+${eyes(66, 90, 54, 4, "#c9822a")}
+<path d="M59 45Q66 42 73 45M83 45Q90 42 97 45" stroke="#10141c" stroke-width="3.2" fill="none"/>
+<circle cx="54" cy="126" r="11" fill="#e8b64c" stroke="#6e4c12" stroke-width="3"/>
+<text x="54" y="132" text-anchor="middle" font-size="14" font-weight="bold" fill="#6e4c12">7</text>`;
 }

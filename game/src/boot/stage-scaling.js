@@ -1,4 +1,3 @@
-// Stage scaling.
 export function fitStage(stage) {
   const theatre = stage.querySelector(".theatre");
   if (!theatre) return;

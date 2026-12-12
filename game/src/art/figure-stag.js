@@ -1,17 +1,16 @@
-import { eyes } from "./figure-frame.js";
-
+import { eyes, torso, skull } from "./figure-frame.js";
 export function stagFigure(hue = "#7a5a3a") {
-  return `
-  <path d="M58 44 Q34 30 30 6 M48 34 Q30 34 20 22 M66 40 Q52 20 56 4" stroke="#c8a878" stroke-width="6" fill="none" stroke-linecap="round"/>
-  <path d="M102 44 Q126 30 130 6 M112 34 Q130 34 140 22 M94 40 Q108 20 104 4" stroke="#c8a878" stroke-width="6" fill="none" stroke-linecap="round"/>
-  <ellipse cx="80" cy="122" rx="44" ry="36" fill="${hue}" stroke="#3a2413" stroke-width="4"/>
-  <ellipse cx="80" cy="130" rx="25" ry="24" fill="#e9d9ae"/>
-  <path d="M44 62 L28 48 L34 78 Z M116 62 L132 48 L126 78 Z" fill="${hue}" stroke="#3a2413" stroke-width="4"/>
-  <ellipse cx="80" cy="76" rx="32" ry="40" fill="${hue}" stroke="#3a2413" stroke-width="4"/>
-  <ellipse cx="80" cy="100" rx="17" ry="14" fill="#e9d9ae"/>
-  ${eyes(66, 94, 68)}
-  <ellipse cx="80" cy="96" rx="8" ry="6" fill="#1c1109"/>
-  <path d="M80 102 L80 108" stroke="#1c1109" stroke-width="3"/>
-  <circle cx="80" cy="128" r="10" fill="#e8b64c" stroke="#6e4c12" stroke-width="3"/>
-  <path d="M54 152 L50 164 M106 152 L110 164" stroke="#3a2413" stroke-width="7" stroke-linecap="round"/>`;
+  const s = `stroke="#3a2413"`;
+  return `<path d="M62 40Q36 28 30 4M54 32Q34 32 22 18M70 36Q58 16 62 2" stroke="#c8a878" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+<path d="M98 40Q124 28 130 4M106 32Q126 32 138 18M90 36Q102 16 98 2" stroke="#c8a878" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+${torso(hue, "#5a3f24", "#9a764e", "#e9d9ae", "#3a2413")}
+<path d="M54 58L34 42L40 74Z M106 58L126 42L120 74Z" fill="${hue}" ${s}/>
+${skull(hue, "#5a3f24", "#9a764e", "#3a2413")}
+<path d="M63 66Q80 60 97 66L92 90Q80 96 68 90Z" fill="#e9d9ae"/>
+${eyes(68, 92, 56, 3.8, "#5a3418")}
+<path d="M61 47Q68 44 75 47M85 47Q92 44 99 47" stroke="#3a2413" stroke-width="3.2" fill="none"/>
+<ellipse cx="80" cy="82" rx="8" ry="6" fill="#1c1109"/>
+<path d="M80 88L80 94M80 94Q74 98 68 96M80 94Q86 98 92 96" stroke="#1c1109" stroke-width="2.8" fill="none"/>
+<circle cx="80" cy="112" r="9" fill="#e8b64c" stroke="#6e4c12" stroke-width="3"/>
+<path d="M80 106L80 118M74 112L86 112" stroke="#6e4c12" stroke-width="2.4"/>`;
 }

@@ -1,4 +1,3 @@
-// Stage map road.
 import { newRun } from "../engine/run-state.js";
 
 export function stageMapRoad() {

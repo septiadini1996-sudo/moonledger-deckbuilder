@@ -1,4 +1,3 @@
-// Omen events, 12.
 import { buildEvents } from "./event-factory.js";
 export const OMEN_EVENTS = buildEvents("OMEN", [
 ["The Red Moon","It hangs low and interested.",["Stare back: gain a rare card, lose 7 HP",{card:"rare",hp:-7}],["Look away: heal 9",{hp:9}]],

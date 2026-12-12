@@ -1,17 +1,15 @@
-import { eyes } from "./figure-frame.js";
-
+import { eyes, fur, torso, skull } from "./figure-frame.js";
 export function boarFigure(hue = "#6e3a3a") {
-  return `
-  <ellipse cx="80" cy="116" rx="54" ry="44" fill="${hue}" stroke="#2e1414" stroke-width="4"/>
-  <ellipse cx="80" cy="128" rx="32" ry="28" fill="#a87878"/>
-  <path d="M52 78 L62 58 L70 76 L80 54 L90 76 L98 58 L108 78" stroke="#2e1414" stroke-width="6" fill="none" stroke-linecap="round"/>
-  <path d="M40 66 L26 44 L52 50 Z M120 66 L134 44 L108 50 Z" fill="${hue}" stroke="#2e1414" stroke-width="4"/>
-  <circle cx="80" cy="82" r="40" fill="${hue}" stroke="#2e1414" stroke-width="4"/>
-  <ellipse cx="80" cy="100" rx="21" ry="16" fill="#c89898" stroke="#2e1414" stroke-width="3"/>
-  <circle cx="72" cy="100" r="4" fill="#2e1414"/>
-  <circle cx="88" cy="100" r="4" fill="#2e1414"/>
-  ${eyes(62, 98, 72)}
-  <path d="M52 104 Q42 92 50 80 Q60 92 60 104 Z" fill="#fff6dd"/>
-  <path d="M108 104 Q118 92 110 80 Q100 92 100 104 Z" fill="#fff6dd"/>
-  <path d="M50 154 L46 166 M110 154 L114 166" stroke="#2e1414" stroke-width="8" stroke-linecap="round"/>`;
+  const s = `stroke="#2e1414"`;
+  return `${torso(hue, "#4e2828", "#8a5252", "#a87878", "#2e1414")}
+${fur("M60 102Q66 116 64 132M100 102Q94 116 96 132", "#2e1414", 2.4, .55)}
+<path d="M56 52L40 30L64 36Z M104 52L120 30L96 36Z" fill="${hue}" ${s}/>
+${skull(hue, "#4e2828", "#8a5252", "#2e1414")}
+<path d="M62 40L70 24L78 38L86 22L94 38L100 26" stroke="#2e1414" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+${eyes(66, 94, 56, 3.8, "#8a3a1c")}
+<path d="M59 47L73 51M101 47L87 51" stroke="#2e1414" stroke-width="4.4" stroke-linecap="round"/>
+<ellipse cx="80" cy="80" rx="19" ry="14" fill="#c89898" ${s}/>
+<circle cx="73" cy="80" r="3.6" fill="#2e1414"/><circle cx="87" cy="80" r="3.6" fill="#2e1414"/>
+<path d="M68 72Q74 68 80 72" stroke="#e8c8c8" stroke-width="2.6" fill="none"/>
+<path d="M56 92Q46 78 54 66Q64 78 63 92Z M104 92Q114 78 106 66Q96 78 97 92Z" fill="#fff6dd"/>`;
 }

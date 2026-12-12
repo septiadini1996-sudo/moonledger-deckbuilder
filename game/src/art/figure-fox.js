@@ -1,11 +1,12 @@
-import { eyes } from "./figure-frame.js";
+import { eyes, fur } from "./figure-frame.js";
 export function foxFigure(hue = "#c96a2e") {
-  const s = `stroke="#33200e" stroke-width="4"`;
+  const s = `stroke="#33200e"`;
   return `<path d="M100 112 Q156 124 148 64 Q146 34 118 50 Q138 88 102 96Z" fill="${hue}" ${s}/>
 <path d="M132 58 Q152 78 146 112 Q132 94 128 72Z" fill="#f2e4c2"/>
 <path d="M50 90 Q76 78 102 90 L110 150 L42 150Z" fill="${hue}" ${s}/>
 <path d="M50 90 L44 148 L62 148 L58 96Z" fill="#9c4c1a"/><path d="M96 90 L110 148 L94 148 L92 98Z" fill="#dd8440"/>
 <ellipse cx="76" cy="126" rx="22" ry="27" fill="#f2e4c2"/>
+${fur("M64 108 Q70 122 68 138 M88 108 Q82 122 84 138 M126 76 Q134 92 132 108", "#9c4c1a", 2.2, .55)}
 <path d="M44 46 L32 4 L66 28Z M108 46 L120 4 L86 28Z" fill="${hue}" ${s}/>
 <path d="M46 36 L40 14 L58 28Z M106 36 L112 14 L94 28Z" fill="#33200e"/>
 <path d="M46 50 Q46 24 76 22 Q106 24 106 50 L112 72 L98 66 Q94 90 76 96 Q58 90 54 66 L40 72Z" fill="${hue}" ${s}/>

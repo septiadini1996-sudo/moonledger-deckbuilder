@@ -1,4 +1,3 @@
-// Charm factory.
 const HOOK_TEXT = {
   maxHp: (v) => `+${v} max HP`,
   startWard: (v) => `Start each fight with ${v} WARD`,

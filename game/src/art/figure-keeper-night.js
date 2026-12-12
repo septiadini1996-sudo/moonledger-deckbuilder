@@ -1,18 +1,19 @@
-import { eyes } from "./figure-frame.js";
+import { eyes, fur } from "./figure-frame.js";
 export function keeperNightFigure() {
-  return `<path d="M52 76 Q80 64 108 76 L118 164 L42 164Z" fill="#14586e" stroke="#082a36" stroke-width="4"/>
+  return `<path d="M52 76 Q80 64 108 76 L118 164 L42 164Z" fill="#14586e" stroke="#082a36"/>
 <path d="M52 76 L44 164 L66 164 L62 82Z" fill="#0c3a4a"/><path d="M104 78 L118 164 L100 164 L96 84Z" fill="#1f748e"/>
 <path d="M68 74 L80 164 L92 74 Q80 68 68 74Z" fill="#f0e2c4"/><path d="M80 78 L74 96 L80 116 L86 96Z" fill="#a83a2a"/>
 <path d="M62 74 L80 92 L72 108 L58 84Z M98 74 L80 92 L88 108 L102 84Z" fill="#0e4356"/>
+${fur("M60 96 Q64 116 62 140 M100 96 Q96 116 98 140 M70 140 Q72 152 70 162 M90 140 Q88 152 90 162", "#082a36", 2.2, .5)}
 <path d="M54 122 L106 122 L108 134 L52 134Z" fill="#33200f"/>
 <rect x="73" y="121" width="14" height="14" fill="none" stroke="#e8b64c" stroke-width="3"/>
 <rect x="106" y="102" width="34" height="44" rx="4" fill="#6e3a1d" stroke="#2e1c0e" stroke-width="3" transform="rotate(7 123 124)"/>
 <text x="124" y="132" text-anchor="middle" font-size="18" fill="#e8b64c" transform="rotate(7 123 124)">◐</text>
-<path d="M104 80 Q126 94 122 118" stroke="#14586e" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M104 80 Q126 94 122 118" stroke="#14586e" stroke-width="13" fill="none"/>
 <circle cx="121" cy="120" r="6" fill="#d9a06f" stroke="#5a3418" stroke-width="2.4"/>
-<path d="M56 80 Q34 96 38 124" stroke="#124c60" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M56 80 Q34 96 38 124" stroke="#124c60" stroke-width="13" fill="none"/>
 <circle cx="38" cy="144" r="8" fill="none" stroke="#e8b64c" stroke-width="4.5"/>
-<path d="M38 152 L38 166 M38 159 L48 159" stroke="#e8b64c" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M38 152 L38 166 M38 159 L48 159" stroke="#e8b64c" stroke-width="4.5"/>
 <path d="M57 40 Q57 66 68 74 Q80 80 92 74 Q103 66 103 40 Q103 22 80 22 Q57 22 57 40Z" fill="#e3ac7c" stroke="#5a3418" stroke-width="3.5"/>
 <path d="M57 38 Q58 62 66 72 Q58 58 60 36Z" fill="#c98f5f"/><path d="M96 28 Q104 44 98 64 Q102 42 92 30Z" fill="#f0c294"/>
 <path d="M80 50 L77 60 Q80 63 84 60" stroke="#a86a3c" stroke-width="2.6" fill="none" stroke-linecap="round"/>

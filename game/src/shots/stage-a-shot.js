@@ -1,4 +1,3 @@
-// Stage a shot.
 import { app, renderApp } from "../ui/app-state.js";
 import { stageCoverCombat } from "./stage-cover-combat.js";
 import { stageMapRoad } from "./stage-map-road.js";

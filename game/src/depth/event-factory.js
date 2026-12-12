@@ -1,4 +1,3 @@
-// Event factory.
 export function buildEvents(kind, rows) {
   return rows.map(([title, text, a, b], i) => ({
     id: `${kind.toLowerCase()}-event-${i}`,

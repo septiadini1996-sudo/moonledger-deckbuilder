@@ -1,4 +1,3 @@
-// Start the game.
 import { app, renderApp } from "../ui/app-state.js";
 import { handleAction } from "../ui/handle-action.js";
 import { bindKeyboard } from "../ui/keyboard-input.js";

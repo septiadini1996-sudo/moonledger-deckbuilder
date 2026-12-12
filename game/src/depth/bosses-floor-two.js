@@ -1,4 +1,3 @@
-// Floor 2 bosses, 3.
 export const FLOOR_TWO_BOSSES = [
   { id: "boss-gallery-fox", name: "THE GALLERY FOX", role: "BOSS OF THE GALLERY",
     art: "fox", hue: "#c96a2e", hp: 150, dmg: 13, floor: 2,
