@@ -1,4 +1,3 @@
-// Figure frame.
 let uid = 0;
 export function figureSvg(inner, { boss = false, label = "" } = {}) {
   const id = `shade${++uid}`;
@@ -9,8 +8,8 @@ export function figureSvg(inner, { boss = false, label = "" } = {}) {
   <stop offset="0%" stop-color="#fff3cf" stop-opacity=".34"/>
   <stop offset="45%" stop-color="#fff3cf" stop-opacity="0"/>
   <stop offset="100%" stop-color="#03141c" stop-opacity=".38"/></radialGradient></defs>${halo}
-  <ellipse cx="80" cy="158" rx="56" ry="11" fill="rgba(0,0,0,.5)"/>
-  <ellipse cx="80" cy="155" rx="40" ry="7" fill="rgba(0,0,0,.45)"/>${inner}
+  <ellipse cx="80" cy="163" rx="58" ry="8" fill="rgba(0,0,0,.55)"/>
+  <ellipse cx="80" cy="161" rx="42" ry="5" fill="rgba(0,0,0,.5)"/>${inner}
   <ellipse cx="80" cy="86" rx="62" ry="76" fill="url(#${id})" pointer-events="none"/>
   <path d="M122 40 Q140 84 124 126" stroke="#f7d98a" stroke-width="3" fill="none" stroke-linecap="round" opacity=".32"/>${crown}</svg>`;
 }

@@ -1,11 +1,10 @@
-// Bosses panel.
 import { figureFor } from "../art/figure-registry.js";
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 import { CHARM_BY_ID } from "../depth/catalogue-of-96-charms.js";
 export function bossesPanel(run) {
   const bosses = run.map.map((floorMap) => {
     const boss = floorMap.boss;
-    return `<div class="boss-cell"><div style="width:70px;margin:0 auto">${figureFor(boss.art, boss.hue, { boss: true, label: boss.name })}</div>
+    return `<div class="boss-cell"><div style="width:70px;margin:0 auto;border-bottom:3px solid #c9a24d99">${figureFor(boss.art, boss.hue, { boss: true, label: boss.name })}</div>
     <div class="boss-name">${boss.name}</div>
     ${run.bossesBeaten.includes(boss.id) ? '<span class="beaten-tag">BEATEN</span>' : ""}</div>`;
   }).join("");
