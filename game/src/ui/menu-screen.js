@@ -8,7 +8,7 @@ export function menuScreen(ui, ledger) {
   <div style="width:82px;margin:0 auto">${figureFor(k.art,null,{label:k.name})}</div>
   <h3>${k.name}</h3><div class="keeper-role">${k.role}</div><p>${k.blurb}</p>
   <div class="keeper-stats">HP ${k.hp} · ENERGY ${k.energy} · 🪙 ${k.gold} · DECK ${k.deck.length}</div></button>`).join("");
-  return `<div class="theatre">${nightBackdrop(1)}<div class="menu-moon"></div>
+  return `<div class="theatre">${nightBackdrop(1)}
   <div class="menu-title"><div class="big-title">MOONLEDGER</div>
   <div class="menu-stakes">Every card you play turns the moon.<br>Enemies strike on their phase.</div>
   <div class="how-to" style="margin-top:8px">Click a card, then a target. Delay strikes past PHASE 6 and they never land.<br>

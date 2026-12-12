@@ -1,10 +1,11 @@
 import { eyes, fur } from "./figure-frame.js";
 export function keeperNightFigure() {
-  return `<path d="M52 76 Q80 64 108 76 L118 164 L42 164Z" fill="#14586e" stroke="#082a36"/>
-<path d="M52 76 L44 164 L66 164 L62 82Z" fill="#0c3a4a"/><path d="M104 78 L118 164 L100 164 L96 84Z" fill="#1f748e"/>
-<path d="M68 74 L80 164 L92 74 Q80 68 68 74Z" fill="#f0e2c4"/><path d="M80 78 L74 96 L80 116 L86 96Z" fill="#a83a2a"/>
+  return `<path d="M59 144h16v17H59zM85 144h16v17H85z" fill="#4a5468"/>
+<path d="M52 76 Q80 64 108 76 L115 146 L45 146Z" fill="#14586e" stroke="#082a36"/>
+<path d="M52 76 L47 146 L66 146 L62 82Z" fill="#0c3a4a"/><path d="M104 78 L115 146 L100 146 L96 84Z" fill="#1f748e"/>
+<path d="M68 74 L80 146 L92 74 Q80 68 68 74Z" fill="#f0e2c4"/><path d="M80 78 L74 96 L80 116 L86 96Z" fill="#a83a2a"/>
 <path d="M62 74 L80 92 L72 108 L58 84Z M98 74 L80 92 L88 108 L102 84Z" fill="#0e4356"/>
-${fur("M60 96 Q64 116 62 140 M100 96 Q96 116 98 140 M70 140 Q72 152 70 162 M90 140 Q88 152 90 162", "#082a36", 2.2, .5)}
+${fur("M60 96 Q64 116 62 140 M100 96 Q96 116 98 140", "#082a36", 2.2, .5)}
 <path d="M54 122 L106 122 L108 134 L52 134Z" fill="#33200f"/>
 <rect x="73" y="121" width="14" height="14" fill="none" stroke="#e8b64c" stroke-width="3"/>
 <rect x="106" y="102" width="34" height="44" rx="4" fill="#6e3a1d" stroke="#2e1c0e" stroke-width="3" transform="rotate(7 123 124)"/>
@@ -24,5 +25,6 @@ ${fur("M60 96 Q64 116 62 140 M100 96 Q96 116 98 140 M70 140 Q72 152 70 162 M90 1
 <circle cx="80" cy="15" r="8.5" fill="#e8b64c" stroke="#6e4c12" stroke-width="2.6"/>
 ${eyes(69, 91, 46, 3.6)}
 <path d="M62 38 Q69 35 76 38 M84 38 Q91 35 98 38" stroke="#4a2c14" stroke-width="3" fill="none" stroke-linecap="round"/>
-<path d="M58 158 L56 168 L74 168 L72 158Z M88 158 L86 168 L104 168 L102 158Z" fill="#241708"/>`;
+<path d="M55 159h23q6 1 6 9H51q0-9 4-9zM82 159h23q4 0 4 9H78q0-8 4-9z" fill="#241708"/>
+<path d="M51 168h33M78 168h31" stroke="#e8b64c" stroke-width="2.4"/>`;
 }

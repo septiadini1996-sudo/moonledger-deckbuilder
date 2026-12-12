@@ -14,5 +14,5 @@
 .deck-grid{display:flex;flex-wrap:wrap;gap:3px;margin-top:6px;
 .mini-card{width:30px;height:30px;border-radius:6px;position:relative;background:linear-gradient(#fdf6e3,#efdcb4);border:2px solid var(--fam,var(--teal));display:grid;place-items:center;
 b{position:absolute;right:2px;bottom:0;font-size:13px;color:var(--ink)}
-.mini-cost{position:absolute;left:-4px;top:-4px;width:14px;height:14px;border-radius:50%;color:#fff;font-size:10px;font-weight:700;font-style:normal;display:grid;place-items:center;border:1px solid #fff3cf}}}
+.mini-cost{position:absolute;left:-4px;top:-4px;width:14px;height:14px;border-radius:50%;color:#fff;font-size:10px;font-weight:700;font-style:normal;display:grid;place-items:center;border:1px solid #fff3cf;background:radial-gradient(circle at 35% 28%,var(--a),var(--b) 45%,var(--d) 80%)}}}
 .new-run-button{position:absolute;left:50%;bottom:38px;transform:translateX(-50%);z-index:13;padding:11px 34px;border-radius:10px;font-size:19px;font-weight:700;background:linear-gradient(#274b57,#12303b);color:var(--gold-soft);border:3px solid var(--gold)}

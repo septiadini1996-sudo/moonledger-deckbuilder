@@ -30,4 +30,4 @@
 small{display:block;font-size:15px;color:#ffb199}}
 .discard-line{text-align:center;font-size:15px;font-weight:700;margin-bottom:8px}
 .playing-card{position:absolute;z-index:26;transform:rotate(-2deg)}
-.target-line{position:absolute;z-index:25;border-top:4px dotted var(--gold-soft);transform-origin:left;opacity:.9}
+.target-arc{position:absolute;inset:0;z-index:25;pointer-events:none}

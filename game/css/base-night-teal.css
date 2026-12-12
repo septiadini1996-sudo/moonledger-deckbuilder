@@ -3,6 +3,6 @@
 html,body{margin:0;height:100%;overflow:hidden;background:var(--night-deep)}
 body{font-family:Georgia,serif;color:var(--cream);user-select:none}
 #stage{position:fixed;inset:0;overflow:hidden}
-#status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 button{font-family:inherit;cursor:pointer}
 h1,h2,h3{margin:0}

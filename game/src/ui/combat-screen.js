@@ -11,7 +11,7 @@ import { catalogueFooterView } from "./catalogue-footer-view.js";
 import { floatersView } from "./floaters-view.js";
 export function combatScreen(run, ui) {
   const enemies = run.combat.enemies;
-  const positions = enemies.length === 1 ? [690] : enemies.length === 2 ? [572, 764] : [492, 654, 816];
+  const positions = [[690], [572, 764], [492, 654, 816]][enemies.length - 1] ?? [492, 654, 816];
   const stands = enemies.map((e, i) =>
     enemyStandView(run, e, i, ui.target === i, positions[i] ?? 500 + i * 168)).join("");
   const banner = planBannerText(run).replace("PLAN:", "<b>PLAN:</b>");
