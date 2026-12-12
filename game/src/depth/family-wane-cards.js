@@ -1,4 +1,3 @@
-// WANE family, 30 cards.
 import { buildFamily } from "./card-factory.js";
 export const WANE_CARDS = buildFamily("WANE","#6e3a1d","🌒","WANE",[
 ["MOONDUST",1,2,"wane"],["PALE ROT",1,3,"wane"],["ASHEN KISS",0,1,"waneAll"],

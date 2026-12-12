@@ -1,4 +1,3 @@
-// Combat top-left.
 import { TONIC_BY_ID } from "../depth/catalogue-of-24-tonics.js";
 import { FLOORS } from "../depth/floors-three-of-them.js";
 

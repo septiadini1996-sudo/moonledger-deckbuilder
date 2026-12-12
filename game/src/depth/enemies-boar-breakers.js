@@ -1,4 +1,3 @@
-// Boar breakers, 6 ranks.
 import { buildSpecies } from "./enemy-factory.js";
 
 export const BOAR_ENEMIES = buildSpecies(

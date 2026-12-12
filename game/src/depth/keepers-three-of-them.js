@@ -1,4 +1,3 @@
-// Keepers: 3 starting decks.
 export const KEEPERS = [
 {id:"night-keeper",name:"THE NIGHT KEEPER",role:"WARDEN OF PHASES",art:"keeper-night",
 hp:80,energy:3,gold:99,charm:"ward-charm-0",

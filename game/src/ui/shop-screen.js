@@ -1,4 +1,3 @@
-// Shop screen.
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 import { CHARM_BY_ID } from "../depth/catalogue-of-96-charms.js";

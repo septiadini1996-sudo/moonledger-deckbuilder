@@ -1,4 +1,3 @@
-// Moon charms, 12.
 import { buildCharms } from "./charm-factory.js";
 export const MOON_CHARMS = buildCharms("MOON",[
 ["Crescent Charm","🌙","delayFirst",1],["Cloud Charm","☁","startWard",5],["Phase Shove Charm","🌓","delayFirst",1],

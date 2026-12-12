@@ -1,4 +1,3 @@
-// Small helpers.
 export const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
 export const sum = (list, fn = (x) => x) => list.reduce((a, x) => a + fn(x), 0);
 export const commas = (n) => Math.round(n).toLocaleString("en-US");

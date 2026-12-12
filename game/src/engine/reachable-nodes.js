@@ -1,4 +1,3 @@
-// Reachable nodes.
 export function reachableNodes(run) {
   const floorMap = run.map[run.floor - 1];
   const col = run.col + 1;

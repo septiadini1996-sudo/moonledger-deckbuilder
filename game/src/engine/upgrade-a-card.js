@@ -1,4 +1,3 @@
-// Upgrade a card.
 export function upgradeRandomCard(run) {
   const plain = run.deck.filter((id) => !id.endsWith("-moonlit"));
   if (!plain.length) return false;

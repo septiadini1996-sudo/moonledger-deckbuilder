@@ -1,4 +1,3 @@
-// Leave a room.
 export function leaveRoom(run) {
   run.combat = null;
   run.reward = null;

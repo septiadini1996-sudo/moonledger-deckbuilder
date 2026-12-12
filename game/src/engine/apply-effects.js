@@ -1,4 +1,3 @@
-// Apply effects.
 import { charmValue } from "./charm-hooks.js";
 import { damageEnemy, livingEnemies } from "./damage-and-death.js";
 import { drawCards } from "./draw-cards.js";

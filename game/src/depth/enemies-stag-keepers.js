@@ -1,4 +1,3 @@
-// Stag keepers, 6 ranks.
 import { buildSpecies } from "./enemy-factory.js";
 
 export const STAG_ENEMIES = buildSpecies(

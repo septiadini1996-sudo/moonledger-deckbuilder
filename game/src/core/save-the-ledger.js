@@ -1,4 +1,3 @@
-// Save the ledger.
 const KEY = "moonledger-ledger-v1";
 
 export function loadLedger() {

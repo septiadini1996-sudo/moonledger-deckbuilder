@@ -1,4 +1,3 @@
-// Playing card view.
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 import { cardView } from "./card-view.js";
 

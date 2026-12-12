@@ -1,4 +1,3 @@
-// Thorn charms, 12.
 import { buildCharms } from "./charm-factory.js";
 export const THORN_CHARMS = buildCharms("THORN",[
 ["Briar Glove Charm","🧤","startWard",5],["Nettle Charm","🌿","hitPlus",3],["Rose Ledger Charm","🌹","goldBonus",8],

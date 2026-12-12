@@ -1,4 +1,3 @@
-// Tonics: 2 shelves x 12 = 24.
 import { FIRST_SHELF_TONICS } from "./tonics-first-shelf.js";
 import { SECOND_SHELF_TONICS } from "./tonics-second-shelf.js";
 

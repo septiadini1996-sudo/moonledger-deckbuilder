@@ -1,4 +1,3 @@
-// Enemies: 12 species x 6 = 72.
 import { FOX_ENEMIES } from "./enemies-fox-thieves.js";
 import { WOLF_ENEMIES } from "./enemies-wolf-biters.js";
 import { OWL_ENEMIES } from "./enemies-owl-callers.js";

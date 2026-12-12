@@ -1,4 +1,3 @@
-// Run state.
 import { makeRng, seedCode } from "../core/seeded-rng.js";
 import { KEEPERS } from "../depth/keepers-three-of-them.js";
 import { generateMap } from "./map-generation.js";

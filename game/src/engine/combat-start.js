@@ -1,4 +1,3 @@
-// Combat start.
 import { enemiesForFloor } from "../depth/catalogue-of-72-enemies.js";
 import { charmValue } from "./charm-hooks.js";
 import { drawCards } from "./draw-cards.js";

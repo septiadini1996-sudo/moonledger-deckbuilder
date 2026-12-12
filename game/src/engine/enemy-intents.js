@@ -1,4 +1,3 @@
-// Enemy intents, scheduled.
 export function rollIntent(run, enemy) {
   const kind = enemy.pattern[enemy.patternIdx % enemy.pattern.length];
   enemy.patternIdx += 1;

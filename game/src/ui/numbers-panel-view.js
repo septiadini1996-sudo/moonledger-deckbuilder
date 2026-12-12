@@ -1,4 +1,3 @@
-// Numbers panel.
 import { commas } from "../core/small-helpers.js";
 
 export function numbersPanel(run) {

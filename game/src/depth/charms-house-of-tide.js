@@ -1,4 +1,3 @@
-// Tide charms, 12.
 import { buildCharms } from "./charm-factory.js";
 export const TIDE_CHARMS = buildCharms("TIDE",[
 ["Rockpool Shell","🐚","healAfter",4],["Moonpool Mirror","🪞","maxHp",8],["Salt Heart","🧂","healAfter",5],

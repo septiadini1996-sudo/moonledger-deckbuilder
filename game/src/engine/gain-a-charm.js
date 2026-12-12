@@ -1,4 +1,3 @@
-// Gain a charm.
 import { CHARM_BY_ID } from "../depth/catalogue-of-96-charms.js";
 
 export function gainCharm(run, charmId) {

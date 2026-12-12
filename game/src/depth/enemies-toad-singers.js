@@ -1,4 +1,3 @@
-// Toad singers, 6 ranks.
 import { buildSpecies } from "./enemy-factory.js";
 
 export const TOAD_ENEMIES = buildSpecies(

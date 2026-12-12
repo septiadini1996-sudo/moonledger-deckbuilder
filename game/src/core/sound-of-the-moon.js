@@ -1,4 +1,3 @@
-// Moon sounds.
 let ctx = null;
 function audio() {
   if (!ctx) {

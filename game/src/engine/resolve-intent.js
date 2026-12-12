@@ -1,4 +1,3 @@
-// Resolve intent.
 import { damageHero, livingEnemies } from "./damage-and-death.js";
 
 export function resolveIntent(run, enemy) {

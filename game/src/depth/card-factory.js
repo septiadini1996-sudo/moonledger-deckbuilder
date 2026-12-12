@@ -1,4 +1,3 @@
-// Card factory: base + Moonlit form.
 import { KIND_TEXT, KIND_EFFECTS } from "./card-kinds.js";
 
 export function buildFamily(family, hue, glyph, plan, bases) {

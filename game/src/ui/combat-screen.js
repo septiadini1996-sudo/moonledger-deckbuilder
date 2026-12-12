@@ -1,4 +1,3 @@
-// Combat screen.
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { planBannerText } from "../engine/plan-banner.js";
 import { combatTopLeft } from "./combat-top-left.js";

@@ -1,4 +1,3 @@
-// Combat victory.
 import { ALL_CHARMS } from "../depth/catalogue-of-96-charms.js";
 import { ALL_TONICS } from "../depth/catalogue-of-24-tonics.js";
 import { charmValue, tonicSlots } from "./charm-hooks.js";

@@ -1,4 +1,3 @@
-// App state.
 import { newRun } from "../engine/run-state.js";
 import { loadLedger, recordRun, recordWin } from "../core/save-the-ledger.js";
 import { menuScreen } from "./menu-screen.js";

@@ -1,4 +1,3 @@
-// Charms: 8 houses x 12 = 96.
 import { WARD_CHARMS } from "./charms-house-of-ward.js";
 import { WANE_CHARMS } from "./charms-house-of-wane.js";
 import { TEMPO_CHARMS } from "./charms-house-of-tempo.js";

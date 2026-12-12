@@ -1,4 +1,3 @@
-// Selftest.
 import { CATALOGUE } from "../depth/catalogue-counts.js";
 import { botRun } from "./bot-plays-the-run.js";
 import { newRun } from "./run-state.js";

@@ -1,4 +1,3 @@
-// Bosses: 3 floors x 3 = 9.
 import { FLOOR_ONE_BOSSES } from "./bosses-floor-one.js";
 import { FLOOR_TWO_BOSSES } from "./bosses-floor-two.js";
 import { FLOOR_THREE_BOSSES } from "./bosses-floor-three.js";

@@ -1,4 +1,3 @@
-// Bot shops and rewards.
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 import { gainCharm } from "./gain-a-charm.js";
 

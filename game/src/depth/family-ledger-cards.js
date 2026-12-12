@@ -1,4 +1,3 @@
-// LEDGER family, 30 cards.
 import { buildFamily } from "./card-factory.js";
 export const LEDGER_CARDS = buildFamily("LEDGER","#5a4a14","📖","GOLD",[
 ["SMALL PRINT",0,2,"goldDraw"],["INTEREST",1,3,"goldDraw"],["BALANCE THE BOOKS",1,2,"drawEnergy"],

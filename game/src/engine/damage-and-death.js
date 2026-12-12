@@ -1,4 +1,3 @@
-// Damage and death.
 export function damageEnemy(run, enemy, amount, source = "hit") {
   if (enemy.dead || amount <= 0) return 0;
   let left = amount;

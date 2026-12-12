@@ -1,4 +1,3 @@
-// Map generation.
 import { FLOORS } from "../depth/floors-three-of-them.js";
 import { bossForFloor } from "../depth/catalogue-of-9-bosses.js";
 

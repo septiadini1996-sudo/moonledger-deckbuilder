@@ -1,4 +1,3 @@
-// TEMPO family, 30 cards.
 import { buildFamily } from "./card-factory.js";
 export const TEMPO_CARDS = buildFamily("TEMPO","#14586e","⚡","TEMPO",[
 ["QUICKSTEP",0,3,"quickHit"],["SECOND WIND",1,2,"drawEnergy"],["MOONWATER",0,1,"energyBurn"],

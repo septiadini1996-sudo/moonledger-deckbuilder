@@ -1,4 +1,3 @@
-// Seeded RNG.
 export function hashSeed(text) {
   let h = 2166136261;
   for (let i = 0; i < text.length; i++) {

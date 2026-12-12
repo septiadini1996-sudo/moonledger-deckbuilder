@@ -1,4 +1,3 @@
-// End the turn.
 import { charmValue } from "./charm-hooks.js";
 import { finishTurnPhases } from "./phase-advance.js";
 import { checkCombatOver, livingEnemies } from "./damage-and-death.js";

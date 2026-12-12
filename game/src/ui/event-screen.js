@@ -1,4 +1,3 @@
-// Event screen.
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { catalogueFooterView } from "./catalogue-footer-view.js";
 

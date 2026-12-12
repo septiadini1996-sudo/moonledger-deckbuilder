@@ -1,4 +1,3 @@
-// Floors: 3 x 16 rooms.
 export const FLOORS = [
   { n: 1, name: "THE ROOT CELLAR", short: "THE CELLAR" },
   { n: 2, name: "THE LONG GALLERY", short: "THE GALLERY" },

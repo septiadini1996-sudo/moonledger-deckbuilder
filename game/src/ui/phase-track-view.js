@@ -1,4 +1,3 @@
-// Phase track view.
 import { livingEnemies } from "../engine/damage-and-death.js";
 const SHADOW = [78, 58, 38, 18, 0, 0];
 const TAG = { strike: "HIT", steal: "✋", ward: "🛡", buff: "🌙 +" };

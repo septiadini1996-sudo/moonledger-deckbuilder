@@ -1,4 +1,3 @@
-// EMBER family, 30 cards.
 import { buildFamily } from "./card-factory.js";
 export const EMBER_CARDS = buildFamily("EMBER","#6e2a14","🔥","HIT",[
 ["SPARK",0,3,"quickHit"],["LANTERN SWING",1,7,"hit"],["COAL THROW",1,6,"hit"],

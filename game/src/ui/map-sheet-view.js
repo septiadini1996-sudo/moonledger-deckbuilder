@@ -1,4 +1,3 @@
-// Map sheet.
 import { roomIcon, ROOM_NAMES } from "../art/room-icons.js";
 import { reachableNodes } from "../engine/reachable-nodes.js";
 export function mapSheetView(run) {
@@ -17,6 +16,7 @@ export function mapSheetView(run) {
     const fill = n.chosen ? "#b8402e" : can ? "#e8b64c" : "#f9efdb";
     nodes += `<g ${can ? `data-action="room" data-col="${n.col}" data-row="${n.row}" style="cursor:pointer"` : ""}>
     <circle cx="${x(n.col)}" cy="${y(n.row)}" r="${boss ? 30 : 21}" fill="${fill}" stroke="${here ? "#e8b64c" : "#0e4a56"}" stroke-width="${here ? 5 : can ? 4 : 2.5}"/>
+    <circle cx="${x(n.col)}" cy="${y(n.row)}" r="${boss ? 24 : 16}" fill="none" stroke="#8a5a2459" stroke-width="1.6" stroke-dasharray="3 4"/>
     <text x="${x(n.col)}" y="${y(n.row) + 7}" text-anchor="middle" font-size="${boss ? 28 : 19}">${roomIcon(n.type)}</text>
     ${here ? `<text x="${x(n.col)}" y="${y(n.row) - 34}" text-anchor="middle" font-size="14" font-weight="bold" fill="#b8402e">YOU ARE HERE</text>` : ""}</g>`;
   }

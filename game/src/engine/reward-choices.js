@@ -1,4 +1,3 @@
-// Reward choices.
 import { rewardPool } from "../depth/catalogue-of-240-cards.js";
 
 export function rollRewardCards(run) {

@@ -1,4 +1,3 @@
-// Main menu.
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { figureFor } from "../art/figure-registry.js";
 import { KEEPERS } from "../depth/keepers-three-of-them.js";

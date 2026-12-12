@@ -1,4 +1,3 @@
-// Ember charms, 12.
 import { buildCharms } from "./charm-factory.js";
 export const EMBER_CHARMS = buildCharms("EMBER",[
 ["Coal Heart","🪨","hitPlus",3],["Lantern Charm","🏮","hitPlus",3],["Spark Jar","🫙","startEnergy",1],

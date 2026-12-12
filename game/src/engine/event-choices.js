@@ -1,4 +1,3 @@
-// Event choices.
 import { ALL_CARDS } from "../depth/catalogue-of-240-cards.js";
 import { ALL_CHARMS } from "../depth/catalogue-of-96-charms.js";
 import { ALL_TONICS } from "../depth/catalogue-of-24-tonics.js";

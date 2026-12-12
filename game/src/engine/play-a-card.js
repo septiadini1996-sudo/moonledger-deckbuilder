@@ -1,4 +1,3 @@
-// Play a card.
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 import { livingEnemies, checkCombatOver } from "./damage-and-death.js";
 import { advancePhase } from "./phase-advance.js";

@@ -1,4 +1,3 @@
-// Road ahead panel.
 import { roomIcon } from "../art/room-icons.js";
 
 export function roadAheadPanel(run) {

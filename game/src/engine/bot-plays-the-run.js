@@ -1,4 +1,3 @@
-// Bot plays the run.
 import { newRun, heal } from "./run-state.js";
 import { reachableNodes } from "./reachable-nodes.js";
 import { enterRoom } from "./enter-a-room.js";

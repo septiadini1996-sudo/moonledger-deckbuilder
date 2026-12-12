@@ -1,4 +1,3 @@
-// TIDE family, 30 cards.
 import { buildFamily } from "./card-factory.js";
 export const TIDE_CARDS = buildFamily("TIDE","#14586e","🌊","TIDE",[
 ["MOONPOOL",1,4,"healWard"],["SALT AND SILVER",1,4,"hitWard"],["LOW TIDE",1,5,"hit"],

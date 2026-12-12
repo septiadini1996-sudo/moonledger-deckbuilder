@@ -1,4 +1,3 @@
-// Catalogue counts from data.
 import { ALL_CARDS } from "./catalogue-of-240-cards.js";
 import { ALL_CHARMS } from "./catalogue-of-96-charms.js";
 import { ALL_ENEMIES } from "./catalogue-of-72-enemies.js";

@@ -1,4 +1,3 @@
-// Make an enemy.
 import { eclipseScaling } from "../depth/eclipses-twenty-deep.js";
 import { rollIntent } from "./enemy-intents.js";
 

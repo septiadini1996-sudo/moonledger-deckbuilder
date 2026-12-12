@@ -1,4 +1,3 @@
-// PLAN banner arithmetic.
 import { livingEnemies } from "./damage-and-death.js";
 export function projectTurn(run) {
   const combat = run.combat, notes = [];

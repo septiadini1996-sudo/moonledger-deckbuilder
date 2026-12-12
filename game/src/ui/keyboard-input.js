@@ -1,4 +1,3 @@
-// Keyboard input.
 import { app } from "./app-state.js";
 import { handleAction } from "./handle-action.js";
 
