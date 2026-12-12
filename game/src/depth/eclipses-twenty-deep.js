@@ -1,4 +1,4 @@
-// Eclipses: twenty steps of rising difficulty, chosen before a run.
+// Eclipses: 20 difficulty steps.
 export const ECLIPSES = ["The moon is kind.","Enemies carry +2 HP.","Elites appear sooner.",
 "Hearts heal 5 less.","Bosses strike +1.","Shops charge 10% more.","Enemies carry +5 HP.",
 "One fewer tonic slot.","Strikes land +1 harder.","Events ask steeper prices.",

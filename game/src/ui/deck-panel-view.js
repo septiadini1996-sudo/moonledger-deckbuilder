@@ -1,4 +1,4 @@
-// Deck panel: composition by family, the plan you are building.
+// Deck panel.
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 export function deckPanelView(run) {
   const mix = {};

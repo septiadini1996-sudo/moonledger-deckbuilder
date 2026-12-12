@@ -1,4 +1,4 @@
-// Floor panels: three floors, sixteen rooms each, boss named.
+// Floor panels.
 export function floorPanelsView(run) {
   const panels = run.map.map((floorMap) => {
     const here = floorMap.floor === run.floor, done = floorMap.floor < run.floor;

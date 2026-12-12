@@ -1,4 +1,4 @@
-// Figure registry: art key to drawing, wrapped in the figure frame.
+// Figure registry.
 import { figureSvg } from "./figure-frame.js";
 import { foxFigure } from "./figure-fox.js";
 import { wolfFigure } from "./figure-wolf.js";

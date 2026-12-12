@@ -1,4 +1,4 @@
-// Bosses panel: three figures beaten, deck and charms below.
+// Bosses panel.
 import { figureFor } from "../art/figure-registry.js";
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 import { CHARM_BY_ID } from "../depth/catalogue-of-96-charms.js";

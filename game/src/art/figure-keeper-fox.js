@@ -1,4 +1,4 @@
-// The Ledger Fox: waistcoat, spectacles, purse always open.
+// Ledger Fox figure.
 import { foxFigure } from "./figure-fox.js";
 
 export function keeperFoxFigure() {

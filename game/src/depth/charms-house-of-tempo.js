@@ -1,4 +1,4 @@
-// House of Tempo charms: twelve ways to move first.
+// Tempo charms, 12.
 import { buildCharms } from "./charm-factory.js";
 export const TEMPO_CHARMS = buildCharms("TEMPO",[
 ["Silver Skate","⛸","startEnergy",1],["Borrowed Minute","⏱","drawPlus",1],["Comet Tail","☄","hitPlus",4],

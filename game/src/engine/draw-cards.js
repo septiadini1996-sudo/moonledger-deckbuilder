@@ -1,4 +1,4 @@
-// Draw cards: reshuffle the discard when the draw pile runs out.
+// Draw cards.
 export function drawCards(run, count) {
   const combat = run.combat;
   for (let i = 0; i < count; i++) {

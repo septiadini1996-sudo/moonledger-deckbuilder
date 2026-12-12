@@ -1,4 +1,4 @@
-/* Phase track: six moons; every card turns the moon. */
+/* Phase track. */
 .phase-track{position:absolute;top:52px;left:250px;right:250px;height:62px;z-index:16}
 .phase-rail{position:absolute;left:0;right:0;top:30px;height:5px;border-radius:3px;background:linear-gradient(90deg,var(--teal-bright),var(--gold),var(--ember));box-shadow:0 2px 6px rgba(0,0,0,.6)}
 .phase-moon{position:absolute;top:2px;width:54px;margin-left:-27px;text-align:center;

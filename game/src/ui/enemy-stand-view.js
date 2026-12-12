@@ -1,4 +1,4 @@
-// Enemy stand: big figure, name plate, scheduled intent, HP bar.
+// Enemy stand.
 import { esc } from "../core/small-helpers.js";
 import { figureFor } from "../art/figure-registry.js";
 import { intentLabel, intentClass } from "../engine/enemy-intents.js";

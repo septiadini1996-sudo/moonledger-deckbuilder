@@ -1,4 +1,4 @@
-// End the turn: remaining phases fire, then a fresh hand.
+// End the turn.
 import { charmValue } from "./charm-hooks.js";
 import { finishTurnPhases } from "./phase-advance.js";
 import { checkCombatOver, livingEnemies } from "./damage-and-death.js";

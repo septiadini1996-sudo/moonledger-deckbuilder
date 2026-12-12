@@ -1,4 +1,4 @@
-// Combat start: draw the hand, schedule every intent, turn phase 1.
+// Combat start.
 import { enemiesForFloor } from "../depth/catalogue-of-72-enemies.js";
 import { charmValue } from "./charm-hooks.js";
 import { drawCards } from "./draw-cards.js";

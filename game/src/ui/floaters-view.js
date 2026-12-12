@@ -1,4 +1,4 @@
-// Floaters: damage numbers land where the hit landed.
+// Floaters.
 export function floatersView(run) {
   const positions = [500, 668, 836];
   return run.combat.floaters.slice(-6).map((floater, i) => {

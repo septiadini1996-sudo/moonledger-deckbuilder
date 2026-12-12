@@ -1,4 +1,4 @@
-// House of Ward charms: twelve ways to not be hit.
+// Ward charms, 12.
 import { buildCharms } from "./charm-factory.js";
 export const WARD_CHARMS = buildCharms("WARD",[
 ["Oaken Doorstop","🚪","startWard",4],["Silver Buckle","🪙","wardKeep",3],["Keeper's Mitten","🧤","maxHp",6],

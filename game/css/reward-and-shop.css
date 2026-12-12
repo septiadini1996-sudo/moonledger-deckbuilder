@@ -1,4 +1,4 @@
-/* Reward, shop, event, rest: three priced choices, always. */
+/* Choices. */
 .choice-heading{position:absolute;top:34px;left:0;right:0;text-align:center;z-index:12;.big-title{font-size:42px}}
 .choice-sub{font-size:16px;letter-spacing:.14em;margin-top:4px}
 .choice-row{position:absolute;left:0;right:0;top:168px;z-index:12;display:flex;justify-content:center;gap:34px;align-items:flex-start;padding-left:128px}

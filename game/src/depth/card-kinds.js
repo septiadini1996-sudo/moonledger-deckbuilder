@@ -1,4 +1,4 @@
-// Card kinds: the sixteen shapes a card can take, text and effects.
+// Card kinds: 16 shapes.
 export const KIND_TEXT = {
   hit: (a) => `HIT ${a}`, hitAll: (a) => `HIT ALL ${a}`, ward: (a) => `WARD ${a}`,
   wardRiposte: (a) => `WARD ${a} · RIPOSTE`, wane: (a) => `WANE ${a}`,

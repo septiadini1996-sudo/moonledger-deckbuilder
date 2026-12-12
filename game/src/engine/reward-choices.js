@@ -1,4 +1,4 @@
-// Reward choices: add 1 of 3 to your deck, each labelled by its plan.
+// Reward choices.
 import { rewardPool } from "../depth/catalogue-of-240-cards.js";
 
 export function rollRewardCards(run) {

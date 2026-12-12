@@ -1,4 +1,4 @@
-// Road panel: three floors walked, three bosses named.
+// Road panel.
 import { roomIcon } from "../art/room-icons.js";
 export function roadPanel(run) {
   const floors = run.map.map((floorMap, i) => {

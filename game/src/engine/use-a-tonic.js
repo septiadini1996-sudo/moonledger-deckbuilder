@@ -1,4 +1,4 @@
-// Use a tonic: free, once, and it does not turn the moon.
+// Use a tonic.
 import { TONIC_BY_ID } from "../depth/catalogue-of-24-tonics.js";
 import { applyEffects } from "./apply-effects.js";
 import { livingEnemies, checkCombatOver } from "./damage-and-death.js";

@@ -1,4 +1,4 @@
-// Tiny WebAudio chimes: a bell for the phase, a thud for the hit.
+// Moon sounds.
 let ctx = null;
 function audio() {
   if (!ctx) {

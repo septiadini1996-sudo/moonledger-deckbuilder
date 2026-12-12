@@ -1,4 +1,4 @@
-// Resolve intent: a scheduled strike, theft, ward or call lands.
+// Resolve intent.
 import { damageHero, livingEnemies } from "./damage-and-death.js";
 
 export function resolveIntent(run, enemy) {

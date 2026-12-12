@@ -1,4 +1,4 @@
-// The moth: moon-patterned wings, dreams that rot.
+// Moth figure.
 import { eyes } from "./figure-frame.js";
 
 export function mothFigure(hue = "#8a7aa8") {

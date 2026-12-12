@@ -1,4 +1,4 @@
-/* Main menu: title, stakes, three keepers, eclipse picker. */
+/* Menu. */
 .menu-moon{position:absolute;right:90px;top:36px;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle at 38% 34%,#fff6dd,#e9d9ae 68%,#b99b5e);box-shadow:0 0 90px rgba(247,217,138,.45)}
 .menu-title{position:absolute;left:56px;top:52px;z-index:12;.big-title{font-size:72px;letter-spacing:.1em}}
 .menu-stakes{font-size:21px;font-weight:bold;margin-top:8px;line-height:1.35}

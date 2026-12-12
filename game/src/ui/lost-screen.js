@@ -1,4 +1,4 @@
-// Lost screen: the ledger closes early, honestly.
+// Lost screen.
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { roadPanel } from "./road-panel-view.js";
 import { numbersPanel } from "./numbers-panel-view.js";

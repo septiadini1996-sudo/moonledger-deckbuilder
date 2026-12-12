@@ -1,4 +1,4 @@
-// Old keeper events: advice, trades and small mercies.
+// Keeper events, 12.
 import { buildEvents } from "./event-factory.js";
 export const KEEPER_EVENTS = buildEvents("KEEPER", [
 ["The Retired Keeper","She counts phases on her fingers, out of habit.",["Buy her map: 30 gold, gain a charm",{gold:-30,charm:1}],["Share tea: heal 10",{hp:10}]],

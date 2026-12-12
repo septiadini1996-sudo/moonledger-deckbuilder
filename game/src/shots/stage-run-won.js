@@ -1,4 +1,4 @@
-// Stage run won: a real bot run, ledger numbers and all.
+// Stage run won.
 import { botRun } from "../engine/bot-plays-the-run.js";
 
 export function stageRunWon(seed = "LEDGER20") {

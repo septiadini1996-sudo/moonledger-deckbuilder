@@ -1,4 +1,4 @@
-// Enemy factory: one species, six ranks of trouble.
+// Enemy factory.
 const RANKS = ["", "PALE ", "OLD ", "MOONLIT ", "ELDER ", "ANCIENT "];
 
 export function buildSpecies(species, role, art, hue, baseHp, baseDmg, pattern) {

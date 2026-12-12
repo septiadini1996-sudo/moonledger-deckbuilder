@@ -1,4 +1,4 @@
-// Map screen: 3 floors, 48 rooms, a boss ends each floor.
+// Map screen.
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { floorPanelsView } from "./floor-panels-view.js";
 import { mapSheetView } from "./map-sheet-view.js";

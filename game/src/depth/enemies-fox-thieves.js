@@ -1,4 +1,4 @@
-// Foxes steal gold on their phase unless wane or delay stops them.
+// Fox thieves, 6 ranks.
 import { buildSpecies } from "./enemy-factory.js";
 
 export const FOX_ENEMIES = buildSpecies(

@@ -1,4 +1,4 @@
-// Strange room events: the house is bigger inside.
+// Strange rooms, 12 events.
 import { buildEvents } from "./event-factory.js";
 export const STRANGE_EVENTS = buildEvents("STRANGE", [
 ["The Room of Clocks","All show phase 6. All tick.",["Smash one: gain 45 gold",{gold:45}],["Wind one: gain a tonic",{tonic:1}]],

@@ -1,4 +1,4 @@
-// House of Wane charms: twelve ways for time to bite.
+// Wane charms, 12.
 import { buildCharms } from "./charm-factory.js";
 export const WANE_CHARMS = buildCharms("WANE",[
 ["Grey Moth","🦋","wanePlus",1],["Pale Candle","🕯","wanePlus",1],["Ashen Hourglass","⌛","delayFirst",1],

@@ -1,4 +1,4 @@
-// The ledger remembers: runs, wins, best eclipse, last seed.
+// Save the ledger.
 const KEY = "moonledger-ledger-v1";
 
 export function loadLedger() {

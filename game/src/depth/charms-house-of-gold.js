@@ -1,4 +1,4 @@
-// House of Gold charms: twelve ways the ledger pays you.
+// Gold charms, 12.
 import { buildCharms } from "./charm-factory.js";
 export const GOLD_CHARMS = buildCharms("GOLD",[
 ["Copper Moon","🪙","goldBonus",6],["Pedlar's Smile","🙂","discount",10],["Golden Bookmark","🔖","goldBonus",8],

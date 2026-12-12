@@ -1,4 +1,4 @@
-// Room icons: one glyph per kind of room on the road.
+// Room icons.
 export const ROOM_ICONS = {
   fight: "⚔️", elite: "👑", boss: "🌑", shop: "🪙",
   event: "❓", hearth: "🔥", chest: "🎁",

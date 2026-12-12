@@ -1,4 +1,4 @@
-// Gain a charm: duplicates sell, max-HP charms heal on pickup.
+// Gain a charm.
 import { CHARM_BY_ID } from "../depth/catalogue-of-96-charms.js";
 
 export function gainCharm(run, charmId) {

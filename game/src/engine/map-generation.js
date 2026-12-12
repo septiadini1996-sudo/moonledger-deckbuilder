@@ -1,4 +1,4 @@
-// Map generation: 3 floors x 16 columns, branching roads, boss last.
+// Map generation.
 import { FLOORS } from "../depth/floors-three-of-them.js";
 import { bossForFloor } from "../depth/catalogue-of-9-bosses.js";
 

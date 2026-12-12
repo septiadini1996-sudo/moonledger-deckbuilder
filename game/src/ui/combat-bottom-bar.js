@@ -1,4 +1,4 @@
-// Combat bottom: energy orb, the hand, piles and END TURN.
+// Combat bottom bar.
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 import { canPlay } from "../engine/play-a-card.js";
 import { projectTurn } from "../engine/plan-banner.js";

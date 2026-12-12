@@ -1,4 +1,4 @@
-// Road ahead panel: the next rooms, boss and hearth distances.
+// Road ahead panel.
 import { roomIcon } from "../art/room-icons.js";
 
 export function roadAheadPanel(run) {

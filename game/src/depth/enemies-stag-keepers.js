@@ -1,4 +1,4 @@
-// Stags keep the old roads and charge on late phases.
+// Stag keepers, 6 ranks.
 import { buildSpecies } from "./enemy-factory.js";
 
 export const STAG_ENEMIES = buildSpecies(

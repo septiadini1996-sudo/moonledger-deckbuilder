@@ -1,4 +1,4 @@
-// Lynxes hunt the keeper with the fullest purse.
+// Lynx hunters, 6 ranks.
 import { buildSpecies } from "./enemy-factory.js";
 
 export const LYNX_ENEMIES = buildSpecies(

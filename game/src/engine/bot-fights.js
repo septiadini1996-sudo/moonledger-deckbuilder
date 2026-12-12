@@ -1,4 +1,4 @@
-// Bot fights: greedy card play, thieves first, ward when it matters.
+// Bot fights.
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 import { playCard, canPlay } from "./play-a-card.js";
 import { endTurn } from "./end-the-turn.js";

@@ -1,4 +1,4 @@
-// Charm hooks: what the passive relics actually do.
+// Charm hooks.
 import { CHARM_BY_ID } from "../depth/catalogue-of-96-charms.js";
 
 export function charmValue(run, hook) {

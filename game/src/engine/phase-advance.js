@@ -1,4 +1,4 @@
-// Phase advance: wane ticks, then scheduled intents fire.
+// Phase advance.
 import { damageEnemy, livingEnemies, checkCombatOver } from "./damage-and-death.js";
 import { resolveIntent } from "./resolve-intent.js";
 

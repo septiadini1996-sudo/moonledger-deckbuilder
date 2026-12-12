@@ -1,4 +1,4 @@
-// The Wane Witch: crescent hat, rot-green cloak, patient smile.
+// Wane Witch figure.
 import { eyes } from "./figure-frame.js";
 
 export function keeperWitchFigure() {

@@ -1,4 +1,4 @@
-// WARDEN family: ward first, answer second. 15 bases x 2 = 30 cards.
+// WARDEN family, 30 cards.
 import { buildFamily } from "./card-factory.js";
 export const WARDEN_CARDS = buildFamily("WARDEN","#1d5a6e","🛡","WARD",[
 ["DOORWARD",1,5,"ward"],["BEFORE THE BITE",1,4,"wardRiposte"],["OAKEN LATCH",1,6,"ward"],

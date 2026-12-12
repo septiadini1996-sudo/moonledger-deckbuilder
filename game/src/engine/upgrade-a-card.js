@@ -1,4 +1,4 @@
-// Upgrade a card: a plain card becomes its Moonlit form.
+// Upgrade a card.
 export function upgradeRandomCard(run) {
   const plain = run.deck.filter((id) => !id.endsWith("-moonlit"));
   if (!plain.length) return false;

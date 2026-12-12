@@ -1,4 +1,4 @@
-// Stage the map: room 25 of 48, floor 2, the road behind and ahead.
+// Stage map road.
 import { newRun } from "../engine/run-state.js";
 
 export function stageMapRoad() {

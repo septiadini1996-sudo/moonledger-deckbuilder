@@ -1,4 +1,4 @@
-// Shop stock: three cards, a charm and a tonic, priced.
+// Shop stock.
 import { ALL_CHARMS } from "../depth/catalogue-of-96-charms.js";
 import { ALL_TONICS } from "../depth/catalogue-of-24-tonics.js";
 import { rollRewardCards } from "./reward-choices.js";

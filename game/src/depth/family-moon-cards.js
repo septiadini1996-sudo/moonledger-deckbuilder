@@ -1,4 +1,4 @@
-// MOON family: push strikes past phase 6, they never land. 30 cards.
+// MOON family, 30 cards.
 import { buildFamily } from "./card-factory.js";
 export const MOON_CARDS = buildFamily("MOON","#3d3a6e","🌙","DELAY",[
 ["MOON TAP",1,6,"delayHit"],["LATE ARRIVAL",1,4,"delayHit"],["CLOUD OVER",1,4,"delayAll"],

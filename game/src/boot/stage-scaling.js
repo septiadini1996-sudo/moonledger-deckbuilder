@@ -1,4 +1,4 @@
-// Stage scaling: the 1024x640 theatre fits any window.
+// Stage scaling.
 export function fitStage(stage) {
   const theatre = stage.querySelector(".theatre");
   if (!theatre) return;

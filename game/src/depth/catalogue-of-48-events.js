@@ -1,4 +1,4 @@
-// The event catalogue: 4 kinds x 12 events = 48 events.
+// Events: 4 kinds x 12 = 48.
 import { SHRINE_EVENTS } from "./events-moon-shrines.js";
 import { KEEPER_EVENTS } from "./events-old-keepers.js";
 import { STRANGE_EVENTS } from "./events-strange-rooms.js";

@@ -1,4 +1,4 @@
-// The bot: a greedy keeper used by selftest and the won-frame staging.
+// Bot plays the run.
 import { newRun, heal } from "./run-state.js";
 import { reachableNodes } from "./reachable-nodes.js";
 import { enterRoom } from "./enter-a-room.js";

@@ -1,4 +1,4 @@
-// Enter a room: fight, elite, boss, shop, event, hearth or chest.
+// Enter a room.
 import { ALL_EVENTS } from "../depth/catalogue-of-48-events.js";
 import { ALL_CHARMS } from "../depth/catalogue-of-96-charms.js";
 import { startCombat } from "./combat-start.js";

@@ -1,4 +1,4 @@
-// Leave a room: back to the map, up a floor, or the run is won.
+// Leave a room.
 export function leaveRoom(run) {
   run.combat = null;
   run.reward = null;

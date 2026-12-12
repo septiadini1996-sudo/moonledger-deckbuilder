@@ -1,4 +1,4 @@
-// Card view: cream paper, cost circle, giant number, one-line effect.
+// Card view.
 import { esc } from "../core/small-helpers.js";
 export function cardView(card, { playable = true, index = -1, large = false } = {}) {
   const tag = index >= 0 ? "button" : "div";

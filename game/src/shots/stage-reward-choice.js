@@ -1,4 +1,4 @@
-// Stage the reward: add 1 of 3, each labelled by its plan.
+// Stage reward choice.
 import { newRun } from "../engine/run-state.js";
 
 export function stageRewardChoice() {

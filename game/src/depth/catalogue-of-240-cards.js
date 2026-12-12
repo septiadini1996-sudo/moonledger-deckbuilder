@@ -1,4 +1,4 @@
-// The catalogue: 8 families x 30 cards = 240 cards, counted by selftest.
+// Catalogue: 8 families x 30 = 240 cards.
 import { WARDEN_CARDS } from "./family-warden-cards.js";
 import { WANE_CARDS } from "./family-wane-cards.js";
 import { TEMPO_CARDS } from "./family-tempo-cards.js";

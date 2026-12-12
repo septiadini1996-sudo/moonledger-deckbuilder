@@ -1,4 +1,4 @@
-// Run state: one keeper, one deck, 48 rooms, one ledger.
+// Run state.
 import { makeRng, seedCode } from "../core/seeded-rng.js";
 import { KEEPERS } from "../depth/keepers-three-of-them.js";
 import { generateMap } from "./map-generation.js";

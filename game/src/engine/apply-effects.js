@@ -1,4 +1,4 @@
-// Apply effects: what a card or tonic actually does.
+// Apply effects.
 import { charmValue } from "./charm-hooks.js";
 import { damageEnemy, livingEnemies } from "./damage-and-death.js";
 import { drawCards } from "./draw-cards.js";

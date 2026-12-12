@@ -1,4 +1,4 @@
-// Hearth screen: rest, or moonlit a card by the fire.
+// Hearth screen.
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { catalogueFooterView } from "./catalogue-footer-view.js";
 

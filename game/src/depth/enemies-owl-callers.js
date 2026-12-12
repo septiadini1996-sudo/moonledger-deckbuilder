@@ -1,4 +1,4 @@
-// Owls call: their buff makes every other strike heavier.
+// Owl callers, 6 ranks.
 import { buildSpecies } from "./enemy-factory.js";
 
 export const OWL_ENEMIES = buildSpecies(

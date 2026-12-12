@@ -1,4 +1,4 @@
-// Wolves bite hard and early; ward or delay answers them.
+// Wolf biters, 6 ranks.
 import { buildSpecies } from "./enemy-factory.js";
 
 export const WOLF_ENEMIES = buildSpecies(

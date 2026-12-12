@@ -1,4 +1,4 @@
-// Tonics, second shelf: twelve stronger bottles.
+// Tonics, second shelf, 12.
 export const SECOND_SHELF_TONICS = [
 ["Full Moon Milk","🥛","Heal 16, draw 1",{heal:16,draw:1}],["Phase Anchor","⚓","Delay all strikes 2",{delayAll:2}],
 ["Totality Tonic","⚫","WANE 6 to all",{waneAll:6}],["Starfall Spirits","⭐","Hit all for 16",{hitAll:16}],

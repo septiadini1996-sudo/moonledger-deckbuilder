@@ -1,4 +1,4 @@
-// The stag: antlers like a chandelier, charge like a verdict.
+// Stag figure.
 import { eyes } from "./figure-frame.js";
 
 export function stagFigure(hue = "#7a5a3a") {

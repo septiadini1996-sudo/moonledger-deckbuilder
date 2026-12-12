@@ -1,4 +1,4 @@
-// The boar: tusks, bristles and no respect for ward.
+// Boar figure.
 import { eyes } from "./figure-frame.js";
 
 export function boarFigure(hue = "#6e3a3a") {

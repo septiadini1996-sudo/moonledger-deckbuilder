@@ -1,4 +1,4 @@
-// Bears ward themselves, then hit like a falling door.
+// Bear wardens, 6 ranks.
 import { buildSpecies } from "./enemy-factory.js";
 
 export const BEAR_ENEMIES = buildSpecies(

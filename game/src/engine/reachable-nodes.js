@@ -1,4 +1,4 @@
-// Reachable nodes: the next column, one row of drift allowed.
+// Reachable nodes.
 export function reachableNodes(run) {
   const floorMap = run.map[run.floor - 1];
   const col = run.col + 1;

@@ -1,4 +1,4 @@
-// Hero stand and HUD: the keeper, HP, ward and what is coming.
+// Hero stand and HUD.
 import { figureFor } from "../art/figure-registry.js";
 import { incomingTotal } from "../engine/plan-banner.js";
 

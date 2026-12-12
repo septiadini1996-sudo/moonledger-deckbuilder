@@ -1,4 +1,4 @@
-// The lynx: tufted ears, spotted coat, auditor's patience.
+// Lynx figure.
 import { eyes } from "./figure-frame.js";
 
 export function lynxFigure(hue = "#9a7a4a") {

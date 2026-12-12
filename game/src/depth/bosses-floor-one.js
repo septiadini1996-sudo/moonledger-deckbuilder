@@ -1,4 +1,4 @@
-// Floor one bosses: one ends the Root Cellar, chosen by seed.
+// Floor 1 bosses, 3.
 export const FLOOR_ONE_BOSSES = [
   { id: "boss-root-boar", name: "THE ROOT BOAR", role: "BOSS OF THE CELLAR",
     art: "boar", hue: "#6e3a3a", hp: 120, dmg: 11, floor: 1,
