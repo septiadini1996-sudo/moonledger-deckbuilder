@@ -1,6 +1,6 @@
+import { mapSheetView } from "./map-sheet-view.js";
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { floorPanelsView } from "./floor-panels-view.js";
-import { mapSheetView } from "./map-sheet-view.js";
 import { catalogueFooterView } from "./catalogue-footer-view.js";
 export function mapScreen(run) {
   return `<div class="theatre">${nightBackdrop(3)}

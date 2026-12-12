@@ -11,7 +11,7 @@ const tally=Object.fromEntries(("roomsWalked fightsWon elitesBeaten felled "+
 const bk={seed,runNumber,keeper,eclipse,rng,stats:tally,
 seedCode:seedCode(makeRng(seed)),floor:1,col:-1,row:1,room:0,
 hp:keeper.hp,maxHp:keeper.hp,gold:keeper.gold,deck:keeper.deck.slice(),
-charms:[],tonics:["tonic-first-0"],map:generateMap(rng),path:[],
+charms:[],tonics:["tonic-first-0"],map:generateMap(rng,eclipse),path:[],
 bossesBeaten:[],screen:"map",combat:null,reward:null,shop:null,
 event:null,message:"",over:false,won:false}
 gainCharm(bk,keeper.charm);bk.hp=bk.maxHp;return bk}

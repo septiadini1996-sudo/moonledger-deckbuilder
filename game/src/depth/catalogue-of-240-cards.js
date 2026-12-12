@@ -15,6 +15,7 @@ export function cardById(id) {
   if (!card) throw new Error(`unknown card ${id}`);
   return card;
 }
-export function rewardPool(floor) {
-  return ALL_CARDS.filter((c) => floor > 1 || (!c.upgraded && !c.deep));
+export function rewardPool(floor, eclipse = 0) {
+  return ALL_CARDS.filter((c) => (eclipse > 0 || !c.eclipse) &&
+    (floor > 1 || (!c.upgraded && !c.deep)));
 }

@@ -1,4 +1,4 @@
-# MOONLEDGER - turn the moon before they strike: phase-scheduled deckbuilder with 240 cards (480 forms), 96 charms, 72 enemies, 9 bosses, 48 events, 3 keepers, 48 rooms
+# MOONLEDGER - turn the moon before they strike: 240 cards (960 forms), 96 charms (192), 72 enemies (144), 9 bosses (54), 48 events (96), 3 keepers, 48 rooms
 
 [![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261211-1600.svg)](https://make.fun/c/best-roguelike-deckbuilder-game-20261211-1600)
 [![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261211-1600/septiadini1996-sudo/moonledger-deckbuilder/rank.svg)](https://make.fun/c/best-roguelike-deckbuilder-game-20261211-1600)
@@ -15,8 +15,10 @@ COMBO +2. Three floors, 48 rooms, a boss ends each floor.
 
 ## The catalogue (counted from the code, verified by selftest)
 
-240 cards (480 forms) · 96 charms · 72 enemies · 9 bosses · 48 events ·
-24 tonics · 20 eclipses · 3 keepers · 48 rooms a run
+240 cards/960 forms · 96 charms/192 · 72 enemies/144 · 9 bosses/54 ·
+48 events/96 · 24 tonics · 20 eclipses · 3 keepers · 48 rooms a run.
+ECLIPSE forms enter the pools on eclipse runs: stronger cards, charms
+and events, phase-shifted enemies, bosses in six phase forms.
 
 - 8 families × 30 cards: WARDEN, WANE, TEMPO, MOON, THORN, TIDE,
   EMBER, LEDGER. 8 charm houses × 12; 12 species × 6 ranks.

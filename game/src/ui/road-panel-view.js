@@ -1,12 +1,14 @@
 import { roomIcon } from "../art/room-icons.js";
 export function roadPanel(run) {
-  const floors = run.map.map((floorMap, i) => {
-    const icons = run.path.slice(i * 16, i * 16 + 16).map((t) => roomIcon(t, 17)).join("");
-    const beaten = run.bossesBeaten.includes(floorMap.boss.id);
+  const blocks = run.map.map((floorMap, index) => {
+    const strip = run.path.slice(index * 16, index * 16 + 16)
+      .map((kind) => roomIcon(kind, 17)).join("");
+    const tag = run.bossesBeaten.includes(floorMap.boss.id)
+      ? '<span class="beaten-tag">BEATEN</span>' : "";
     return `<div class="road-floor"><span class="road-rooms">16 ROOMS</span>
     <div class="road-name">FLOOR ${floorMap.floor} · ${floorMap.short}</div>
-    <div class="road-icons-line">${icons || "·"}</div>
-    <div>${floorMap.boss.name}${beaten ? '<span class="beaten-tag">BEATEN</span>' : ""}</div></div>`;
+    <div class="road-icons-line">${strip || "·"}</div>
+    <div>${floorMap.boss.name}${tag}</div></div>`;
   }).join("");
-  return `<div class="ledger-panel paper"><h3>THE ROAD · 48 ROOMS</h3>${floors}</div>`;
+  return `<div class="ledger-panel paper"><h3>THE ROAD · 48 ROOMS</h3>${blocks}</div>`;
 }

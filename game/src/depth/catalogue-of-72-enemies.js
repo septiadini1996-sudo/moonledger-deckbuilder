@@ -15,6 +15,6 @@ export const ENEMY_SPECIES = [FOX_ENEMIES, WOLF_ENEMIES, OWL_ENEMIES, BEAR_ENEMI
   BOAR_ENEMIES, MOTH_ENEMIES];
 export const ALL_ENEMIES = ENEMY_SPECIES.flat();
 export const ENEMY_BY_ID = new Map(ALL_ENEMIES.map((e) => [e.id, e]));
-export function enemiesForFloor(floor) {
-  return ALL_ENEMIES.filter((e) => e.floor <= floor);
+export function enemiesForFloor(floor, eclipse = 0) {
+  return ALL_ENEMIES.filter((e) => e.floor <= floor && (eclipse > 0 || !e.eclipse));
 }

@@ -5,8 +5,9 @@ import{stageCoverCombat}from"../shots/stage-cover-combat.js"
 import{planBannerText,projectTurn}from"./plan-banner.js"
 export function runSelftest(){
 const checks=[],verify=(name,ok)=>checks.push({name,ok:!!ok})
-for(const[kind,count]of Object.entries({cards:240,forms:480,charms:96,
-enemies:72,bosses:9,events:48,tonics:24,eclipses:20,keepers:3,rooms:48}))
+for(const[kind,count]of Object.entries({cards:240,forms:960,charms:96,
+charmForms:192,enemies:72,enemyForms:144,bosses:9,bossForms:54,
+events:48,eventForms:96,tonics:24,eclipses:20,keepers:3,rooms:48}))
 verify(count+" "+kind,CATALOGUE[kind]===count)
 const fresh=newRun({seed:"SELFTEST"})
 verify("48 rooms",fresh.map.reduce((s,f)=>s+f.columns.length,0)===48)

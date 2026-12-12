@@ -1,9 +1,8 @@
+import { FLAME } from "../art/room-icons.js";
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { catalogueFooterView } from "./catalogue-footer-view.js";
-import { FLAME } from "../art/room-icons.js";
-
 export function hearthScreen(run) {
-  const healAmount = Math.round(run.maxHp * 0.35);
+  const mend = Math.round(run.maxHp * 0.35);
   return `<div class="theatre">
     ${nightBackdrop(run.room)}
     <div class="choice-heading">
@@ -12,7 +11,7 @@ export function hearthScreen(run) {
     </div>
     <div class="event-panel paper">
       <p>The fire is small and the moon, for once, waits outside.</p>
-      <button type="button" class="event-choice" data-action="hearth-heal">Rest: heal ${healAmount}</button>
+      <button type="button" class="event-choice" data-action="hearth-heal">Rest: heal ${mend}</button>
       <button type="button" class="event-choice" data-action="hearth-upgrade">Moonlit a card: upgrade one at random</button>
     </div>
     ${catalogueFooterView()}

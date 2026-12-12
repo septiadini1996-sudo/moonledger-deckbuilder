@@ -1,12 +1,10 @@
+import { COIN } from "../art/room-icons.js";
 import { nightBackdrop } from "../art/night-backdrop.js";
 import { catalogueFooterView } from "./catalogue-footer-view.js";
-import { COIN } from "../art/room-icons.js";
-
 export function eventScreen(run) {
-  const event = run.event;
-  const choices = event.choices.map((choice, i) =>
-    `<button type="button" class="event-choice" data-action="event-choice" data-index="${i}">${choice.label}</button>`
-  ).join("");
+  const { event } = run;
+  const buttons = event.choices.map((choice, index) =>
+    `<button type="button" class="event-choice" data-action="event-choice" data-index="${index}">${choice.label}</button>`).join("");
   return `<div class="theatre">
     ${nightBackdrop(run.room)}
     <div class="choice-heading">
@@ -15,10 +13,9 @@ export function eventScreen(run) {
     </div>
     <div class="event-panel paper">
       <p>${event.text}</p>
-      ${choices}
+      ${buttons}
       ${run.message ? `<p>${run.message}</p>` : ""}
     </div>
     ${catalogueFooterView()}
   </div>`;
 }
-

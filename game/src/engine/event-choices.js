@@ -12,12 +12,12 @@ if(fx.hp>0)notes.push(`healed ${heal(run,fx.hp)}`);
 else if(fx.hp){run.hp+=fx.hp;notes.push(`lost ${-fx.hp} HP`)}
 if(fx.maxHp){run.maxHp+=fx.maxHp;run.hp+=fx.maxHp;notes.push(`+${fx.maxHp} max HP`)}
 if(fx.card){
-const pool=ALL_CARDS.filter(c=>fx.card==="any"?!c.upgraded
-:fx.card==="rare"?c.rarity==="rare":c.family.toLowerCase()===fx.card);
+const pool=ALL_CARDS.filter(c=>(run.eclipse>0||!c.eclipse)&&(fx.card==="any"?!c.upgraded
+:fx.card==="rare"?c.rarity==="rare":c.family.toLowerCase()===fx.card));
 const card=run.rng.pick(pool);
 run.deck.push(card.id);notes.push(`gained ${card.name}`)}
 if(fx.charm){
-const fresh=ALL_CHARMS.filter(c=>!run.charms.includes(c.id));
+const fresh=ALL_CHARMS.filter(c=>(run.eclipse>0||!c.eclipse)&&!run.charms.includes(c.id));
 if(fresh.length)notes.push(gainCharm(run,run.rng.pick(fresh).id))}
 if(fx.tonic&&run.tonics.length<tonicSlots(run)){
 const tonic=run.rng.pick(ALL_TONICS);

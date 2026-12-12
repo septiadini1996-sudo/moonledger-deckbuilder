@@ -12,10 +12,11 @@ run.stats.roomsWalked=run.room;
 run.path.push(node.type);
 if(["fight","elite","boss"].includes(node.type))startCombat(run,node);
 else if(node.type==="shop"){run.shop=stockShop(run);run.screen="shop"}
-else if(node.type==="event"){run.event=run.rng.pick(ALL_EVENTS);run.screen="event"}
+else if(node.type==="event"){const pool=ALL_EVENTS.filter(e=>run.eclipse>0||!e.eclipse);
+run.event=run.rng.pick(pool);run.screen="event"}
 else if(node.type==="hearth")run.screen="hearth";
 else if(node.type==="chest"){
-const fresh=ALL_CHARMS.filter(c=>!run.charms.includes(c.id));
+const fresh=ALL_CHARMS.filter(c=>(run.eclipse>0||!c.eclipse)&&!run.charms.includes(c.id));
 run.reward={gold:0,cards:rollRewardCards(run),tonic:null,chest:true,
 charm:fresh.length?run.rng.pick(fresh).id:null};
 gainGold(run,35);run.screen="reward"}

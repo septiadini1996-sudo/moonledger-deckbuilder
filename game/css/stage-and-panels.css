@@ -4,5 +4,5 @@
 background:linear-gradient(#f9efdb,#ecd8ab);
 box-shadow:0 14px 28px #0008,inset 0 0 0 2px #c9a24d66}
 .dark-panel{background:#03141cdb;border:2px solid #e8b64c99;border-radius:12px;box-shadow:0 10px 24px #0008}
-.catalogue-footer{background:linear-gradient(#14303bf2,#020c11f5);bottom:0;color:var(--gold-soft);display:grid;font-size:15px;height:26px;left:0;place-items:center;position:absolute;right:0;z-index:40}
+.catalogue-footer{background:linear-gradient(#14303bf2,#020c11f5);bottom:0;color:var(--gold-soft);display:grid;font-size:14px;height:26px;white-space:nowrap;left:0;place-items:center;position:absolute;right:0;z-index:40}
 .big-title{color:var(--gold-soft);font-size:44px;text-shadow:0 3px 0 #0007,0 0 26px #f7d98a4d}

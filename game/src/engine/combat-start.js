@@ -7,7 +7,7 @@ const floorMap=run.map[run.floor-1];let foes;
 if(node.type==="boss"){
 foes=[makeEnemy(run,floorMap.boss,true)];foes[0].isBoss=true}
 else{
-const pool=enemiesForFloor(run.floor);
+const pool=enemiesForFloor(run.floor,run.eclipse);
 const count=node.type==="elite"?2
 :run.floor===1&&node.col<6?2:run.rng.range(2,3);
 foes=Array.from({length:count},
