@@ -1,5 +1,5 @@
 import { charmValue } from "./charm-hooks.js";
-import { finishTurnPhases } from "./phase-advance.js";
+import { finishTurnPhases, triggerEclipse } from "./phase-advance.js";
 import { checkCombatOver, livingEnemies } from "./damage-and-death.js";
 import { rollIntent } from "./enemy-intents.js";
 import { drawCards } from "./draw-cards.js";
@@ -8,6 +8,8 @@ export function endTurn(run) {
   const combat = run.combat;
   if (combat.over) return;
   finishTurnPhases(run);
+  if (checkCombatOver(run)) return;
+  triggerEclipse(run);
   if (checkCombatOver(run)) return;
   combat.discard.push(...combat.hand);
   combat.hand = [];

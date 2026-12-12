@@ -1,7 +1,22 @@
-export function phaseMoonSvg(phase,size=40){
-const sx=20+[26,19,12,5,-2,-30][phase-1],id=`pc${phase}-${size}`;
-return `<svg width=${size} height=${size} viewBox="0 0 40 40" aria-hidden=true>`
-+`<defs><clipPath id=${id}><circle cx=20 cy=20 r=16/></clipPath></defs>`
-+`<circle cx=20 cy=20 r=16 fill=#f6ead2/>`
-+`<g clip-path=url(#${id})><circle cx=${sx} cy=20 r=15 fill=#0d2b3a/></g>`
-+`<circle cx=20 cy=20 r=16 fill=none stroke=#e8b64c stroke-width=2/></svg>`}
+// Starburst marks: the moon's explosion, reused behind damage
+// numbers, boss nodes, reward cards and beaten bosses.
+const TONES={
+gold:["#d96b3f","#f2a541","#fff6dd"],
+ward:["#2e7d6b","#7fc98a","#f6ead2"],
+wane:["#623d78","#a678c9","#f3e8ff"]};
+function burstPoints(cx,cy,radius,waist){
+const points=[];
+for(let i=0;i<24;i+=1){
+const angle=Math.PI*i/12-Math.PI/2;
+const reach=i%2===0?radius:radius*waist;
+points.push(`${(cx+Math.cos(angle)*reach).toFixed(1)},${(cy+Math.sin(angle)*reach).toFixed(1)}`)}
+return points.join(" ")}
+export function eclipseBurst(cx,cy,radius,tone="gold"){
+const[outer,inner,core]=TONES[tone]||TONES.gold;
+const sparks=[0.9,2.4,3.9,5.4].map(a=>
+`<circle cx="${(cx+Math.cos(a)*radius*1.08).toFixed(1)}" cy="${(cy+Math.sin(a)*radius*1.08).toFixed(1)}" r="${(radius*.07).toFixed(1)}" fill="${inner}"/>`).join("");
+return `<polygon points="${burstPoints(cx,cy,radius,.52)}" fill="${outer}" opacity=".92"/>`
++`<polygon points="${burstPoints(cx,cy,radius*.7,.58)}" fill="${inner}"/>`
++`<circle cx="${cx}" cy="${cy}" r="${(radius*.34).toFixed(1)}" fill="${core}"/>`+sparks}
+export function burstBadge(size=120,tone="gold"){
+return `<svg class="burst-badge" width="${size}" height="${size}" viewBox="-60 -60 120 120" aria-hidden="true">${eclipseBurst(0,0,50,tone)}</svg>`}

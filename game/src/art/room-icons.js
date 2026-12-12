@@ -1,8 +1,7 @@
 import{cardIcon}from"../ui/card-view.js";
 export const ROOM_NAMES={fight:"FIGHT",elite:"ELITE",boss:"BOSS",shop:"PEDLAR",event:"EVENT",hearth:"HEARTH",chest:"CHEST"};
-// Every small mark is our own SVG illustration, never an emoji glyph.
 const MARKS={
-swords:`<path d="M9 5l24 28M39 5L15 33" stroke=#4a6a7a stroke-width=5.5 stroke-linecap=round/><path d="M9 5l24 28M39 5L15 33" stroke=#b8d0dc stroke-width=2.2 stroke-linecap=round/><path d="M7 29l7 7M41 29l-7 7" stroke=#c98f2e stroke-width=4.5 stroke-linecap=round/>`,
+swords:`<path d="M9 5l24 28M39 5L15 33" stroke=#b8d0dc stroke-width=4 stroke-linecap=round/><path d="M7 29l7 7M41 29l-7 7" stroke=#c98f2e stroke-width=4.5 stroke-linecap=round/>`,
 crown:`<path d="M6 38L4 13l12 10 8-15 8 15 12-10-2 25z" fill=#e8b64c stroke=#7a4a12 stroke-width=2.5 stroke-linejoin=round/><circle cx=24 cy=30 r=3.5 fill=#b8402e/>`,
 coin:`<circle cx=24 cy=24 r=19 fill=#e8b64c stroke=#9a6a14 stroke-width=3/><path d="M29 15a10 10 0 1 0 4 15 12 12 0 0 1-4-15z" fill=#9a6a14/>`,
 quest:`<circle cx=24 cy=24 r=19 fill=#7a3fa0 stroke=#4a2566 stroke-width=3/><text x=24 y=35 text-anchor=middle font-size=30 fill=#f6ead2>?</text>`,
@@ -14,7 +13,6 @@ export function mark(name,size=20,color="#2ea8c4"){
 if(FAMILY_MARK[name])return cardIcon(FAMILY_MARK[name],size);
 return `<svg width=${size} height=${size} viewBox="0 0 48 48" style=vertical-align:-4px>${(MARKS[name]||MARKS.coin).replace("COLOR",color)}</svg>`}
 export const COIN=mark("coin",16),FLAME=mark("flame",30);
-// Crowned eclipse boss mark: a different class of room.
 export function bossMark(x,y,s=1){
 return `<g transform="translate(${x} ${y}) scale(${s})" stroke-linecap=round>`
 +`<circle r=20 fill=#e8b64c opacity=.45/><circle r=17 fill=#b8402e/><circle r=14.5 fill=#12262e/>`

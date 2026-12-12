@@ -1,5 +1,16 @@
 @keyframes snap{0%{transform:translateY(46px) rotate(3deg) scale(.92);opacity:0}60%{transform:translateY(-6px) rotate(-1deg) scale(1.03);opacity:1}to{opacity:1}}
 @keyframes land{0%{transform:translateY(-26px) scale(1.7);opacity:0}45%{transform:translateY(2px) scale(1.12);opacity:1}to{transform:translateY(-16px);opacity:.95}}
+@keyframes burst-pop{0%{transform:translate(-50%,-50%) scale(.4) rotate(-14deg);opacity:0}55%{transform:translate(-50%,-50%) scale(1.12) rotate(4deg);opacity:1}to{transform:translate(-50%,-50%) scale(1);opacity:.96}}
 .dealt{animation:snap .34s ease both}
-.floater{position:absolute;z-index:35;pointer-events:none;font-size:42px;color:#ffd9a8;text-shadow:0 3px 0 #000a,0 0 14px #c2511f;animation:land .95s ease both;&.heal{color:#a8e6a1}&.ward{color:var(--sky);font-size:27px}&.wane{color:#e6ccff}}
-@media (prefers-reduced-motion:reduce){.dealt,.floater{animation:none}}
+.floater{position:absolute;z-index:35;pointer-events:none;font-size:44px;color:#7a2d10;text-shadow:0 2px 0 #fff6dd,0 0 10px #fff6dd;animation:land .95s ease both;
+&.heal{color:#1d5a2e}&.ward{color:#14532d;font-size:28px}&.wane{color:#3d2456}&.eclipse{color:#2a1450;font-size:38px}}
+.floater-text{position:relative;z-index:2}
+.burst-wrap{position:absolute;left:50%;top:50%;z-index:1;transform:translate(-50%,-50%);animation:burst-pop .5s ease both;filter:drop-shadow(0 4px 10px #0009)}
+.burst-badge{display:block}
+.choice-burst,.boss-burst,.map-boss-burst{position:absolute;left:50%;z-index:0;pointer-events:none;transform:translate(-50%,-50%);filter:drop-shadow(0 6px 16px #000a)}
+.choice-burst{top:46%}.boss-burst{top:34%}.map-boss-burst{top:36%;z-index:-1}
+.boss-cell,.won-heading .big-title,.hand-row{position:relative}
+.choice-cell button,.choice-cell .plan-label,.boss-cell .boss-name,.boss-cell .beaten-tag{position:relative;z-index:1}
+.won-heading .big-title::before,.won-heading .big-title::after{content:"✦";position:absolute;top:2px;font-size:30px;color:var(--gold-soft);text-shadow:0 0 14px var(--gold),0 0 30px #d96b3f}
+.won-heading .big-title::before{left:-52px}.won-heading .big-title::after{right:-52px}
+@media (prefers-reduced-motion:reduce){.dealt,.floater,.burst-wrap{animation:none}}

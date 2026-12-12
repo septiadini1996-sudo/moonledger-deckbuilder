@@ -9,7 +9,7 @@ export function enemyStandView(run,enemy,index,targeted,leftPx=0){
 const pct=Math.max(0,Math.round(enemy.hp/enemy.maxHp*100));
 const ticks=Math.max(0,6-run.combat.phase);
 const wane=enemy.wane>0
-?`<div class=wane-line>${mark("moon",15)} WANE ${enemy.wane} x ${ticks} phases = ${enemy.wane*ticks}</div>`
+?`<div class=wane-line>${mark("moon",15)} WANE ${enemy.wane}×${ticks}=${enemy.wane*ticks} · BURST ${enemy.wane*2}</div>`
 :`<div style=min-height:21px>&nbsp;</div>`;
 const ward=enemy.ward>0?` · ${mark("shield",14)}${enemy.ward}`:"";
 const hp=enemy.prevHp>enemy.hp?`${enemy.prevHp}→${enemy.hp}`:enemy.hp;

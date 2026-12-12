@@ -15,8 +15,6 @@ function tone(freq, secs, type, vol, slideTo) {
 }
 export const soundPhaseTurn = () => tone(880, .35, "sine", .12, 660);
 export const soundCardSnap = () => tone(520, .09, "triangle", .1, 780);
-export const soundHit = () => tone(160, .18, "square", .07, 70);
-export const soundWard = () => tone(392, .22, "sine", .1, 523);
 export const soundCoin = () => tone(1175, .16, "sine", .09, 1568);
 export const soundWon = () => [523, 659, 784, 1047].forEach((f, i) =>
   setTimeout(() => tone(f, .4, "sine", .11), i * 140));

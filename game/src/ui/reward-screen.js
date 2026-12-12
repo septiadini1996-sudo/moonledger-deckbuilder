@@ -7,11 +7,12 @@ import{cardView,charmMark}from"./card-view.js";
 import{tonicMark}from"../art/room-icons.js";
 import{deckPanelView}from"./deck-panel-view.js";
 import{catalogueFooterView}from"./catalogue-footer-view.js";
+import{burstBadge}from"../art/phase-moons.js";
 export function rewardScreen(run){
 const reward=run.reward;
 const cells=reward.cards.map((id,i)=>{
 const card=cardById(id);
-return `<div class=choice-cell><button type=button data-action=reward-card data-index=${i} style="background:none;border:none;cursor:pointer;padding:0">${cardView(card,{large:true})}</button><div class=plan-label>${planLabel(run,card)}</div></div>`}).join("");
+return `<div class=choice-cell>${i===1?`<span class=choice-burst>${burstBadge(364,"gold")}</span>`:""}<button type=button data-action=reward-card data-index=${i} style="background:none;border:none;cursor:pointer;padding:0;position:relative">${cardView(card,{large:true})}</button><div class=plan-label>${planLabel(run,card)}</div></div>`}).join("");
 const charm=reward.charm?CHARM_BY_ID.get(reward.charm):null;
 const tonic=reward.tonic?TONIC_BY_ID.get(reward.tonic):null;
 const extras=[reward.gold?`+${reward.gold} GOLD`:"",

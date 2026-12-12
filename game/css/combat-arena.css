@@ -3,9 +3,9 @@
 .tonic-row{display:flex;gap:5px;margin:5px 0 3px}
 .tonic-slot{width:27px;height:27px;border-radius:7px;display:grid;place-items:center;background:#03141ccc;border:2px solid #e8b64cb3;font-size:15px}
 .gold-line{font-size:16px;color:var(--gold-soft)}
-.stakes-line{position:absolute;top:8px;left:0;right:0;text-align:center;z-index:15;font-size:19px;text-shadow:0 2px 4px #000b;line-height:1.15}
-.plan-banner{position:absolute;top:134px;left:150px;right:258px;text-align:center;z-index:18;font-size:16.5px;color:#fff;white-space:nowrap;text-shadow:0 2px 5px #000d;b{color:var(--gold-soft)}}
-.arena{position:absolute;left:0;right:0;top:158px;height:264px;z-index:10}
+.stakes-line{position:absolute;top:5px;left:210px;right:210px;text-align:center;z-index:15;font-size:17px;text-shadow:0 2px 4px #000b;line-height:1.12}
+.plan-banner{position:absolute;top:130px;left:150px;right:258px;text-align:center;z-index:18;font-size:16px;line-height:1.25;color:#fff;white-space:pre-line;text-shadow:0 2px 5px #000d;b{color:var(--gold-soft)}}
+.arena{position:absolute;left:0;right:0;top:168px;height:254px;z-index:10}
 .hero-stand{position:absolute;left:42px;bottom:52px;width:174px;text-align:center}
 .enemy-stand{position:absolute;bottom:-6px;width:150px;text-align:center;padding:0}
 .figure{filter:drop-shadow(0 3px 3px #0007)}
@@ -17,7 +17,7 @@
 .hp-fill{height:100%;background:linear-gradient(90deg,#c0392b,#e05a41)}
 .hp-text{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;color:#fff;text-shadow:0 1px 2px #000}
 .wane-line{font-size:12.5px;color:#e6ccff;white-space:nowrap;min-height:16px;background:#3d2456cc;border:1.5px solid #c39ae0;border-radius:6px;margin:2px 8px 0;padding:1px 4px}
-.hero-hud{position:absolute;left:20px;top:196px;z-index:19;width:206px;text-align:center;.name-plate{white-space:nowrap}}
+.hero-hud{position:absolute;left:20px;top:190px;z-index:19;width:206px;text-align:center;.name-plate{white-space:nowrap}}
 .ward-line{font-size:19px;color:var(--sky);text-shadow:0 2px 4px #000}
 .combat-bottom{position:absolute;left:0;right:0;bottom:26px;height:212px;z-index:22;display:flex;align-items:flex-end;padding:0 8px 8px 216px}
 .energy-orb{position:absolute;left:4px;bottom:8px;width:130px;text-align:center}

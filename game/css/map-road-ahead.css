@@ -1,13 +1,13 @@
 .map-heading{position:absolute;top:14px;left:0;right:0;text-align:center;z-index:12;.big-title{font-size:40px}}
-.floor-panels{position:absolute;left:16px;top:128px;width:196px;z-index:12}
-.floor-panel{padding:10px 13px;margin-bottom:12px;background-image:repeating-linear-gradient(97deg,#f7d98a0d 0 2px,transparent 2px 7px);&.here{outline:3px solid var(--gold)}
+.floor-panels{position:absolute;left:14px;top:132px;width:188px;z-index:12}
+.floor-panel{padding:10px 13px;margin-bottom:12px;&.here{outline:3px solid var(--gold)}
 .floor-name{font-size:19px;color:var(--gold-soft)}
 .floor-sub{font-size:12px;color:var(--sky);float:right}
 .floor-dots{font-size:13px;letter-spacing:2px;margin:5px 0}
 .floor-note{font-size:13.5px;line-height:1.3}
 .floor-boss{float:right;width:52px;margin:-4px -4px 0 6px;filter:drop-shadow(0 4px 5px #000a)}}
-.map-sheet{position:absolute;left:228px;right:18px;top:128px;bottom:44px;z-index:11;padding:12px 18px;
-background-image:radial-gradient(ellipse 120% 90% at 50% 42%,transparent 62%,#5a341466),repeating-linear-gradient(93deg,#7a5a3312 0 2px,transparent 2px 7px),linear-gradient(#f9efdb,#ecd8ab);
+.map-sheet{position:absolute;left:214px;right:14px;top:132px;bottom:42px;z-index:11;padding:14px 20px;
+background-image:radial-gradient(ellipse 120% 90% at 50% 42%,transparent 62%,#5a341466),linear-gradient(#f9efdb,#ecd8ab);
 box-shadow:0 14px 28px #0008,inset 0 0 42px #8a5a2459;
 .sheet-title{font-size:18px}}
 .map-svg{width:100%;height:calc(100% - 58px);circle{stroke-linejoin:round}line{stroke-linecap:round}}

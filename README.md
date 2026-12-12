@@ -15,8 +15,12 @@ to a phase — `HIT 7 on PHASE 4`, `STEALS 6 on PHASE 6` — and the PLAN
 banner does the arithmetic before you commit: which strikes your WARD
 holds, which theft WANE foils, what you take if you end the turn now.
 DELAY cards push a strike past phase 6, where it never lands. WANE
-ticks damage every phase the moon turns. Three floors, 48 rooms, a
-boss ends each floor, and the ledger closes with giant numbers.
+ticks damage every phase the moon turns. When the phase wraps past 6
+back to 1, the ECLIPSE TURN lands: every WANE on an enemy bursts at
+once for double, and your leftover WARD strikes the weakest enemy.
+Cards played beside their partner family gain COMBO +2. Three floors,
+48 rooms, a boss ends each floor, and the ledger closes with giant
+numbers.
 
 ## The catalogue (counted from the code, verified by selftest)
 

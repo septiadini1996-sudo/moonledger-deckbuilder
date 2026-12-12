@@ -3,11 +3,11 @@
 .won-meta{display:inline-block;font-size:14px;color:#dff4f6;background:#03141cb8;border-radius:6px;padding:1px 12px;margin-top:4px;text-shadow:0 2px 6px #000}
 .ledger-row{position:absolute;left:18px;right:18px;top:150px;bottom:80px;z-index:12;display:flex;gap:16px}
 .ledger-panel{flex:1;padding:12px 16px;overflow:hidden;h3{font-size:16.5px;text-align:center;margin-bottom:7px}}
-.road-floor{margin-bottom:16px;.road-name{font-size:16px}.road-rooms{float:right;font-size:13px}}
-.road-icons-line{font-size:15px;margin:5px 0;color:#7a5a33}
+.road-floor{margin-bottom:11px;.road-name{font-size:16px}.road-rooms{float:right;font-size:13px}}
+.road-icons-line{font-size:18px;margin:4px 0;color:#7a5a33}
 .beaten-tag{display:inline-block;background:var(--leaf);color:#fff;font-size:12.5px;padding:2px 9px;border-radius:5px;margin-left:8px}
 .ledger-line{display:flex;align-items:baseline;gap:12px;border-bottom:1.5px dotted #7a5a3380;padding:1px 0;
-.ledger-num{font-size:24px;min-width:78px;text-align:right}
+.ledger-num{font-size:21px;min-width:78px;text-align:right}
 .ledger-what{font-size:14.5px;line-height:1.22;small{font-size:12px;opacity:.78}}}
 .boss-row{display:flex;justify-content:space-around;text-align:center}
 .boss-cell .boss-name{font-size:13px;margin-top:1px;line-height:1.15}

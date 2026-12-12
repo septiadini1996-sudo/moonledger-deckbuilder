@@ -1,7 +1,7 @@
 import { roomIcon } from "../art/room-icons.js";
 export function roadPanel(run) {
   const floors = run.map.map((floorMap, i) => {
-    const icons = run.path.slice(i * 16, i * 16 + 16).map((t) => roomIcon(t, 15)).join("");
+    const icons = run.path.slice(i * 16, i * 16 + 16).map((t) => roomIcon(t, 17)).join("");
     const beaten = run.bossesBeaten.includes(floorMap.boss.id);
     return `<div class="road-floor"><span class="road-rooms">16 ROOMS</span>
     <div class="road-name">FLOOR ${floorMap.floor} · ${floorMap.short}</div>
