@@ -1,8 +1,8 @@
-.theatre{position:absolute;left:50%;top:50%;width:1024px;height:640px;transform-origin:center;background:radial-gradient(ellipse 720px 400px at 50% -70px,#1a5a6c,transparent 65%),linear-gradient(#0a303c,#041a23);overflow:hidden}
-.backdrop{position:absolute;inset:0;width:100%;height:100%}
-.paper{color:var(--ink);border:3px solid var(--teal);border-radius:12px;
+.theatre{background:radial-gradient(ellipse 720px 400px at 50% -70px,#1a5a6c,transparent 65%),linear-gradient(#0a303c,#041a23);height:640px;left:50%;overflow:hidden;position:absolute;top:50%;transform-origin:center;width:1024px}
+.backdrop{height:100%;inset:0;position:absolute;width:100%}
+.paper{border:3px solid var(--teal);border-radius:12px;color:var(--ink);
 background:linear-gradient(#f9efdb,#ecd8ab);
 box-shadow:0 14px 28px #0008,inset 0 0 0 2px #c9a24d66}
 .dark-panel{background:#03141cdb;border:2px solid #e8b64c99;border-radius:12px;box-shadow:0 10px 24px #0008}
-.catalogue-footer{position:absolute;left:0;right:0;bottom:0;height:26px;display:grid;place-items:center;background:linear-gradient(#14303bf2,#020c11f5);color:var(--gold-soft);font-size:15px;z-index:40}
-.big-title{font-size:44px;color:var(--gold-soft);text-shadow:0 3px 0 #0007,0 0 26px #f7d98a4d}
+.catalogue-footer{background:linear-gradient(#14303bf2,#020c11f5);bottom:0;color:var(--gold-soft);display:grid;font-size:15px;height:26px;left:0;place-items:center;position:absolute;right:0;z-index:40}
+.big-title{color:var(--gold-soft);font-size:44px;text-shadow:0 3px 0 #0007,0 0 26px #f7d98a4d}
