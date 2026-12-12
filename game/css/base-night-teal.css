@@ -1,9 +1,8 @@
-:root{--night:#06222b;--night-deep:#03141c;--teal:#0e4a56;--teal-bright:#1b7f8c;--cream:#f6ead2;--cream-soft:#efe0c2;--ink:#3a2413;--gold:#e8b64c;--gold-soft:#f7d98a;--ember:#d96b3f;--blood:#b83a2e;--leaf:#4d9a5f;--sky:#7fc4c9}
+:root{--night-deep:#03141c;--teal:#0e4a56;--teal-bright:#1b7f8c;--cream:#f6ead2;--ink:#3a2413;--gold:#e8b64c;--gold-soft:#f7d98a;--ember:#d96b3f;--leaf:#4d9a5f;--sky:#7fc4c9}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden;background:var(--night-deep)}
-body{font-family:Georgia,"Times New Roman",serif;color:var(--cream);user-select:none}
+body{font-family:Georgia,serif;color:var(--cream);user-select:none}
 #stage{position:fixed;inset:0;overflow:hidden}
 #status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 button{font-family:inherit;cursor:pointer}
-h1,h2,h3{margin:0;letter-spacing:.04em}
-.small-caps{text-transform:uppercase;letter-spacing:.14em}
+h1,h2,h3{margin:0}

@@ -1,5 +1,5 @@
 import { buildFamily } from "./card-factory.js";
-export const LEDGER_CARDS = buildFamily("LEDGER","#5a4a14","📖","GOLD",[
+export const LEDGER_CARDS = buildFamily("LEDGER","GOLD",[
 ["SMALL PRINT",0,2,"goldDraw"],["INTEREST",1,3,"goldDraw"],["BALANCE THE BOOKS",1,2,"drawEnergy"],
 ["MOON TAX",1,4,"goldDraw"],["COMPOUND",2,2,"strength"],["AUDIT",1,5,"hit"],
 ["GOLDEN RULE",2,6,"goldDraw"],["THE FINE PRINT BITES",2,9,"hit"],["DIVIDEND",1,5,"goldDraw"],

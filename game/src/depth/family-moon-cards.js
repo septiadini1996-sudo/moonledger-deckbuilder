@@ -1,5 +1,5 @@
 import { buildFamily } from "./card-factory.js";
-export const MOON_CARDS = buildFamily("MOON","#3d3a6e","🌙","DELAY",[
+export const MOON_CARDS = buildFamily("MOON","DELAY",[
 ["MOON TAP",1,6,"delayHit"],["LATE ARRIVAL",1,4,"delayHit"],["CLOUD OVER",1,4,"delayAll"],
 ["PHASE SHOVE",2,8,"delayHit"],["THE LONG WAY ROUND",1,5,"delayAll"],["STAY YOUR HAND",0,2,"delayHit"],
 ["ECLIPSE VEIL",2,7,"delayAll"],["MOONSHADOW",1,5,"delayHit"],["TIDE TABLE ERROR",1,6,"delayAll"],

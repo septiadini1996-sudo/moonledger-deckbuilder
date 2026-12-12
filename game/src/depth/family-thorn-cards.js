@@ -1,5 +1,5 @@
 import { buildFamily } from "./card-factory.js";
-export const THORN_CARDS = buildFamily("THORN","#2e5a2e","🌿","THORN",[
+export const THORN_CARDS = buildFamily("THORN","THORN",[
 ["BRIAR GLOVE",1,4,"wardRiposte"],["SHARPEN",1,1,"strength"],["THORN COAT",1,5,"wardRiposte"],
 ["NETTLE TEA",0,1,"strength"],["BRAMBLE WALL",2,9,"wardRiposte"],["OLD GRUDGE",1,2,"strength"],
 ["ROSE LEDGER",1,5,"hitWard"],["STINGING NETTLE",1,6,"hit"],["IRONWOOD",2,2,"strength"],

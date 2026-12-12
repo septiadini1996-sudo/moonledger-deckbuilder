@@ -1,5 +1,5 @@
 import { buildFamily } from "./card-factory.js";
-export const TEMPO_CARDS = buildFamily("TEMPO","#14586e","⚡","TEMPO",[
+export const TEMPO_CARDS = buildFamily("TEMPO","TEMPO",[
 ["QUICKSTEP",0,3,"quickHit"],["SECOND WIND",1,2,"drawEnergy"],["MOONWATER",0,1,"energyBurn"],
 ["TURN THE PAGE",1,2,"drawEnergy"],["SILVER DASH",1,5,"quickHit"],["BORROWED HOUR",0,2,"energyBurn"],
 ["LEDGER GLANCE",1,3,"drawEnergy"],["NIGHT MARKET",1,4,"goldDraw"],["PHASE SKIP",1,6,"quickHit"],

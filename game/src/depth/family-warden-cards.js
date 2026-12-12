@@ -1,5 +1,5 @@
 import { buildFamily } from "./card-factory.js";
-export const WARDEN_CARDS = buildFamily("WARDEN","#1d5a6e","🛡","WARD",[
+export const WARDEN_CARDS = buildFamily("WARDEN","WARD",[
 ["DOORWARD",1,5,"ward"],["BEFORE THE BITE",1,4,"wardRiposte"],["OAKEN LATCH",1,6,"ward"],
 ["STANDING STONE",2,11,"ward"],["MOONSCREEN",1,4,"wardNext"],["KEEPER'S COAT",1,5,"ward"],
 ["THRESHOLD",0,3,"ward"],["IRON UMBRELLA",2,9,"wardRiposte"],["NIGHT WATCH",1,5,"wardNext"],

@@ -1,6 +1,7 @@
 import { figureFor } from "../art/figure-registry.js";
 import { cardById } from "../depth/catalogue-of-240-cards.js";
 import { CHARM_BY_ID } from "../depth/catalogue-of-96-charms.js";
+import { cardIcon } from "./card-view.js";
 export function bossesPanel(run) {
   const bosses = run.map.map((floorMap) => {
     const boss = floorMap.boss;
@@ -10,7 +11,7 @@ export function bossesPanel(run) {
   }).join("");
   const deck = run.deck.map((id) => {
     const card = cardById(id);
-    return `<span class="mini-card" title="${card.name}">${card.glyph}<b>${card.amount}</b></span>`;
+    return `<span class="mini-card fam-${card.family.toLowerCase()}" title="${card.name}">${cardIcon(card.family, 20)}<i class="mini-cost c${Math.min(card.cost, 4)}">${card.cost}</i><b>${card.amount}</b></span>`;
   }).join("");
   const charms = run.charms.map((id) => CHARM_BY_ID.get(id).icon).join(" ");
   return `<div class="ledger-panel paper"><h3>THE BOSSES</h3><div class="boss-row">${bosses}</div>

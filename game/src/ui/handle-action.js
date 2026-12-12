@@ -11,11 +11,11 @@ import { tonicSlots } from "../engine/charm-hooks.js";
 import { gainCharm } from "../engine/gain-a-charm.js";
 import { useTonic } from "../engine/use-a-tonic.js";
 import { heal, gainGold } from "../engine/run-state.js";
-import { soundCardSnap, soundPhaseTurn, soundCoin, soundWon } from "../core/sound-of-the-moon.js";
+import { soundCardSnap as snap, soundPhaseTurn as turn, soundCoin as coin, soundWon } from "../core/sound-of-the-moon.js";
 function afterCombat() { const run = app.run;
-  if (run.combat?.over && !run.over) { combatVictory(run); soundCoin(); }
+  if (run.combat?.over && !run.over) { combatVictory(run); coin(); }
   if (run.screen === "won") soundWon(); }
-function playSelected(i, target) { playCard(app.run, i, target); app.ui.selected = -1; soundCardSnap(); afterCombat(); }
+function playSelected(i, target) { playCard(app.run, i, target); app.ui.selected = -1; snap(); afterCombat(); }
 export function handleAction(a, d, stage) {
   const run = app.run, i = Number(d.index || 0), ui = app.ui;
   if (a === "keeper") ui.keeperId = d.id;
@@ -29,9 +29,9 @@ export function handleAction(a, d, stage) {
   } else if (a === "play") { const card = cardById(run.combat.hand[i]);
     if (!canPlay(run, card)) return;
     if (needsTarget(card) && ui.selected !== i) ui.selected = i;
-    else { playSelected(i, ui.target); soundPhaseTurn(); }
+    else { playSelected(i, ui.target); turn(); }
   } else if (a === "target") { ui.target = i; if (ui.selected >= 0) playSelected(ui.selected, i); }
-  else if (a === "end-turn") { endTurn(run); ui.selected = -1; soundPhaseTurn(); afterCombat(); }
+  else if (a === "end-turn") { endTurn(run); ui.selected = -1; turn(); afterCombat(); }
   else if (a === "tonic") { useTonic(run, i); afterCombat(); }
   else if (a === "reward-card" || a === "reward-skip") {
     if (run.reward.charm) gainCharm(run, run.reward.charm);
@@ -39,7 +39,7 @@ export function handleAction(a, d, stage) {
     if (a === "reward-card") run.deck.push(run.reward.cards[i]); else gainGold(run, 15);
     leaveRoom(run);
   } else if (a === "shop-card") { const item = run.shop.cards[i];
-    if (run.gold >= item.price) { run.gold -= item.price; run.deck.push(item.id); run.shop.cards.splice(i, 1); soundCoin(); }
+    if (run.gold >= item.price) { run.gold -= item.price; run.deck.push(item.id); run.shop.cards.splice(i, 1); coin(); }
   } else if (a === "shop-charm" && run.gold >= run.shop.charm.price) {
     run.gold -= run.shop.charm.price; gainCharm(run, run.shop.charm.id); run.shop.charm = null;
   } else if (a === "shop-tonic" && run.gold >= run.shop.tonic.price && run.tonics.length < tonicSlots(run)) {
