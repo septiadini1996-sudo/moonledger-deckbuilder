@@ -2,7 +2,7 @@
 .game-name{color:var(--gold-soft);font-size:30px}.room-line{font-size:15px}}
 .tonic-row{display:flex;gap:5px;margin:5px 0 3px}
 .tonic-slot{background:#03141ccc;border:2px solid #e8b64cb3;border-radius:7px;display:grid;font-size:15px;height:27px;place-items:center;width:27px}
-.gold-line{color:var(--gold-soft);font-size:16px}
+.gold-line{color:var(--gold-soft);font-size:18px;font-weight:700}
 .stakes-line{font-size:17px;left:210px;line-height:1.12;position:absolute;right:210px;text-align:center;text-shadow:0 2px 4px #000b;top:5px;z-index:15}
 .plan-banner{position:absolute;top:124px;left:150px;right:258px;z-index:18;
 background:#03141cd9;border:2px solid var(--gold);border-radius:10px;
@@ -19,11 +19,11 @@ padding:3px 7px;font-size:14px;color:#fff;border:2px solid #fff9;
 border-radius:7px;box-shadow:0 4px 10px #0008;
 background:linear-gradient(#c94f38,#9c2f22);
 &.ward{background:linear-gradient(#2e7d6b,#1d5a4c)}&.steal{background:linear-gradient(#8a5aa0,#623d78)}&.wait{background:linear-gradient(#5a6a72,#3c4a51)}}
-.hp-bar{background:#000a;border:2px solid #f6ead2a6;border-radius:8px;height:15px;margin:5px 12px 2px;overflow:hidden;position:relative}
+.hp-bar{background:#000a;border:2px solid #f6ead2a6;border-radius:9px;height:19px;margin:5px 10px 2px;overflow:hidden;position:relative}
 .hp-ghost{background:linear-gradient(90deg,#f6d9a8,#fff3cf);height:100%;left:0;opacity:.85;position:absolute;top:0}
 .hp-fill{background:linear-gradient(90deg,#c0392b,#e05a41);height:100%;position:relative}
-.hp-text{color:#fff;display:grid;font-size:12px;inset:0;place-items:center;position:absolute;text-shadow:0 1px 2px #000}
-.wane-line{background:#3d2456cc;border:1.5px solid #c39ae0;border-radius:6px;color:#e6ccff;font-size:12.5px;margin:2px 8px 0;min-height:16px;padding:1px 4px;white-space:nowrap}
+.hp-text{color:#fff;display:grid;font-size:14.5px;font-weight:700;inset:0;place-items:center;position:absolute;text-shadow:0 1px 3px #000}
+.wane-line{background:#3d2456cc;border:1.5px solid #c39ae0;border-radius:6px;color:#e6ccff;font-size:13.5px;font-weight:700;margin:2px 6px 0;min-height:18px;padding:1px 4px;white-space:nowrap}
 .hero-hud{left:20px;position:absolute;text-align:center;top:190px;width:206px;z-index:19;.name-plate{white-space:nowrap}}
 .ward-line{color:var(--sky);font-size:19px;text-shadow:0 2px 4px #000}
 .combat-bottom{position:absolute;left:0;right:0;bottom:26px;z-index:22;
@@ -32,7 +32,7 @@ height:212px;padding:0 14px 8px 216px}
 .energy-orb{bottom:8px;left:4px;position:absolute;text-align:center;width:130px}
 .energy-ball{background:radial-gradient(circle at 35% 28%,#fff3cf,var(--gold) 58%,#a8741f);border:3px solid #6e4c12;border-radius:50%;box-shadow:0 0 26px #e8b64c66;color:#4a2f08;display:grid;font-size:41px;height:98px;margin:0 auto;place-items:center;width:98px}
 .energy-label{font-size:14px;margin-top:3px}
-.pile-line{font-size:11.5px;line-height:1.3;text-shadow:0 1px 3px #000;white-space:nowrap}
+.pile-line{font-size:12.5px;line-height:1.3;text-shadow:0 1px 3px #000;white-space:nowrap}
 .end-turn{width:134px;padding:9px 4px;font-size:15.5px;white-space:nowrap;
 color:var(--gold-soft);background:linear-gradient(#274b57,#12303b);
 border:3px solid var(--gold);border-radius:12px;

@@ -21,7 +21,7 @@ const classes=["card","fam-"+card.family.toLowerCase(),"rarity-"+card.rarity,
 large?"large":"",card.upgraded?"upgraded":"",playable?"":"unaffordable"]
 .filter(Boolean).join(" ")
 return[`<${tag} class="${classes}" ${attrs} aria-label="${esc(card.name)}, cost ${card.cost}, ${esc(card.text)}">`,
-`<span class="cost c${Math.min(card.cost,4)}">${card.cost}</span><span class=phase-pip title="Playing turns the moon">◐</span><span class=gem title=${card.rarity}></span>`,
+`<span class=cost title="Cost ${card.cost}">${card.cost}</span><span class=phase-pip title="Playing turns the moon">◐</span><span class=gem title=${card.rarity}></span>`,
 large?`<span class=fam-corner>${cardIcon(card.family,24)}</span>`:"",
 `<span class=card-name>${esc(card.name)}</span>`,
 `<span class=art-window><span class=glyph>${cardIcon(card.family)}</span><span class=amount>${card.amount}</span></span>`,

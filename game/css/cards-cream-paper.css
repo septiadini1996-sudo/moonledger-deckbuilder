@@ -1,16 +1,17 @@
-.fam-ember{--fam:#c2511f;--fam2:#ff9a3c}.fam-warden{--fam:#2e5f8a;--fam2:#7fb2d9}
-.fam-wane{--fam:#7a3fa0;--fam2:#c39ae0}.fam-moon{--fam:#45407e;--fam2:#a9a3e0}
-.fam-ledger{--fam:#8a6a1c;--fam2:#e8c96a}.fam-thorn{--fam:#2e7d3a;--fam2:#8fd07a}
-.fam-tide{--fam:#0e7d96;--fam2:#6fd4e8}.fam-tempo{--fam:#c9a00a;--fam2:#ffe066}
-.c0{--a:#e8f2e4;--b:#9db89a;--d:#5f7d5c}.c1{--a:#ffe9a8;--b:#e8b64c;--d:#a8761c}
-.c2{--a:#7fd4dc;--b:#2e8b96;--d:#14586e}.c3{--a:#d9b8f2;--b:#9a5fd0;--d:#5a2e8a}
-.c4{--a:#ffb0a0;--b:#d94f3a;--d:#8a2418}
+.fam-ember{--fam:#c2511f;--fam2:#ff9a3c;--famd:#7a2c0d}
+.fam-warden{--fam:#2e5f8a;--fam2:#7fb2d9;--famd:#173d5c}
+.fam-wane{--fam:#7a3fa0;--fam2:#c39ae0;--famd:#4a2166}
+.fam-moon{--fam:#45407e;--fam2:#a9a3e0;--famd:#27234d}
+.fam-ledger{--fam:#8a6a1c;--fam2:#e8c96a;--famd:#54400e}
+.fam-thorn{--fam:#2e7d3a;--fam2:#8fd07a;--famd:#174d20}
+.fam-tide{--fam:#0e7d96;--fam2:#6fd4e8;--famd:#074a5c}
+.fam-tempo{--fam:#c9a00a;--fam2:#ffe066;--famd:#7a5f04}
 .card{background:linear-gradient(#fbf2de,#eed9ae);border:3px solid var(--fam);border-radius:12px;box-shadow:0 14px 22px #0008,inset 0 0 0 2px var(--fam2);color:var(--ink);flex:none;height:196px;padding:26px 8px 8px;position:relative;text-align:center;transition:transform .16s;width:138px;
 &:hover{transform:translateY(-16px) scale(1.04);z-index:5}
 &.unaffordable{filter:saturate(.45) brightness(.82)}
 &.rarity-uncommon{box-shadow:0 0 0 2px #e8b64c99,inset 0 0 0 2px var(--fam2)}
 &.rarity-rare{box-shadow:0 0 0 2px #9a5fd0aa,0 0 18px #9a5fd066,inset 0 0 0 2px var(--fam2)}
-.cost{background:radial-gradient(circle at 35% 28%,var(--a),var(--b) 45%,var(--d) 80%);border:2px solid #fff3cf;border-radius:50%;box-shadow:0 4px 9px #0008;color:#fff;display:grid;font-size:22px;height:38px;left:-10px;place-items:center;position:absolute;text-shadow:0 1px 2px #0009;top:-10px;width:38px}
+.cost{background:radial-gradient(circle at 35% 28%,var(--fam2),var(--fam) 54%,var(--famd) 90%);border:2px solid #fff3cf;border-radius:50%;box-shadow:0 4px 9px #0008;color:#fff;display:grid;font-size:22px;font-weight:700;height:38px;left:-10px;place-items:center;position:absolute;text-shadow:0 1px 3px #000c,0 0 5px #0007;top:-10px;width:38px}
 .gem{border:1.5px solid #3a2413aa;box-shadow:0 2px 4px #0007;height:11px;position:absolute;right:8px;top:26px;transform:rotate(45deg);width:11px}
 .rarity-common .gem{background:linear-gradient(135deg,#f2f2f2,#9a9a9a)}
 .rarity-uncommon .gem{background:linear-gradient(135deg,#ffe9a8,#c9962a)}

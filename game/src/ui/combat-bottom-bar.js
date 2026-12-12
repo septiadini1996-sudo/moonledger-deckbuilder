@@ -21,7 +21,7 @@ return[`<div class=combat-bottom><div class=energy-orb>`,
 `<div class=energy-ball>${fight.energy}/${fight.maxEnergy}</div>`,
 `<div class=energy-label>ENERGY · PAYS FOR ${pays} MORE</div>`,
 `<div class=pile-line>DECK ${bk.deck.length} · DRAW ${fight.drawPile.length}<br>`+
-`RESHUFFLE IN ${reshuffle} TURNS</div></div>`,
+`RESHUFFLE IN ${reshuffle}</div></div>`,
 `<div class="pile-stack draw">DRAW<b>${fight.drawPile.length}</b></div>`,
 `<div class=hand-row>${hand}</div>`,
 `<div><div class="pile-stack discard">DISCARD<b>${fight.discard.length}</b></div>`,

@@ -15,7 +15,7 @@ const glow=card.upgraded
 ?' style="border-color:#c9962a;box-shadow:0 0 7px #e8b64c"':""
 return`<span class="mini-card fam-${card.family.toLowerCase()}"`+
 ` title="${card.name}"${glow}>${cardIcon(card.family,20)}`+
-`<i class="mini-cost c${Math.min(card.cost,4)}">${card.cost}</i>`+
+`<i class=mini-cost>${card.cost}</i>`+
 `<b>${card.amount}</b></span>`}).join("")
 const chips=run.charms.slice(0,6).map(id=>{
 const charm=CHARM_BY_ID.get(id)
